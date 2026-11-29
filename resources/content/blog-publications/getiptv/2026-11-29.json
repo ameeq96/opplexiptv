@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "site_key": "getiptv",
+  "publishing_date": "2026-11-29",
+  "topic": "Identify a Chromecast with Google TV Start pairing prompt and matching Voice Remote separately from Get IPTV player sign-in, provider access and recorded Opplex or Filex order/setup state.",
+  "primary_keyword": "Get IPTV remote pairing",
+  "slug": "getiptv-chromecast-start-pairing-prompt-and-matching-voice-remote",
+  "translations": {
+    "en": {
+      "title": "Get IPTV remote pairing: read the Chromecast setup prompt",
+      "excerpt": "Identify the matching Chromecast Voice Remote and its on-screen pairing prompt before a button combination. Keep remote setup separate from player access and the recorded order.",
+      "seo_title": "Get IPTV remote pairing: read the Chromecast setup prompt",
+      "seo_description": "Identify the matching Chromecast Voice Remote and its on-screen pairing prompt before a button combination. Keep remote setup separate from player access and the recorded order.",
+      "sections": [
+        {
+          "heading": "Identify the device and the requesting screen",
+          "paragraphs": [
+            "A Get IPTV remote pairing check begins with the television screen and the actual hardware. This guide concerns Chromecast with Google TV (HD or 4K) and its matching Chromecast Voice Remote, not a Google TV Streamer or every television remote. Record whether the screen asks to start pairing or whether an installed player asks for sign-in. Describe the prompt without sharing private setup codes."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Follow the condition before the button combination",
+          "paragraphs": [
+            "Google says the remote usually pairs automatically during this Chromecast setup. If the television specifically shows Start pairing, its documented instruction is to hold the remote’s Back and Home buttons until the remote light begins pulsing. Keep the handset buttons distinct from the button on the Chromecast device. Do not hold the device button or repeat this combination inside a player merely because playback stopped. This is not a factory-reset procedure."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Streaming Help",
+              "url": "https://support.google.com/chromecast/answer/10109990?hl=en-CA"
+            }
+          ]
+        },
+        {
+          "heading": "Separate working navigation from service access",
+          "paragraphs": [
+            "Once television menus respond, inspect any remaining player message separately rather than repeating pairing. Check the actual Opplex or Filex provider, selected duration and recorded Get IPTV order/setup state. Any player licence cost is separate, and an unstated Filex connection allowance needs confirmation. If pairing remains unsuccessful, record the exact device and remote models for the manufacturer’s guidance. Do not erase saved player data, reset the streaming device or repeat payment for this limited check."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "es": {
+      "title": "Emparejamiento del mando de Get IPTV: lee el aviso de Chromecast",
+      "excerpt": "Identifica el Chromecast Voice Remote correcto y su aviso de emparejamiento antes de combinar botones. Separa la configuración del mando del acceso al reproductor y del pedido registrado.",
+      "seo_title": "Emparejamiento del mando de Get IPTV: lee el aviso de Chromecast",
+      "seo_description": "Identifica el Chromecast Voice Remote correcto y su aviso de emparejamiento antes de combinar botones. Separa la configuración del mando del acceso al reproductor y del pedido registrado.",
+      "sections": [
+        {
+          "heading": "Identifica el dispositivo y la pantalla que solicita la acción",
+          "paragraphs": [
+            "La revisión del emparejamiento del mando de Get IPTV empieza por la pantalla del televisor y el equipo real. Esta guía trata del Chromecast con Google TV HD o 4K y su Chromecast Voice Remote correspondiente, no del Google TV Streamer ni de cualquier mando de televisión. Anota si la pantalla pide iniciar el emparejamiento o si un reproductor instalado solicita iniciar sesión. Describe el aviso sin compartir códigos privados de configuración."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Respeta la condición antes de combinar botones",
+          "paragraphs": [
+            "Google indica que el mando suele emparejarse automáticamente durante esta configuración de Chromecast. Si el televisor muestra específicamente Iniciar emparejamiento, la instrucción documentada es mantener pulsados Atrás e Inicio en el mando hasta que su luz empiece a pulsar. Distingue los botones del mando del botón del dispositivo Chromecast. No mantengas pulsado este último ni repitas la combinación dentro de un reproductor solo porque la reproducción se detuvo. No es un procedimiento de restablecimiento de fábrica."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Ayuda de Google para dispositivos de streaming",
+              "url": "https://support.google.com/chromecast/answer/10109990?hl=en-CA"
+            }
+          ]
+        },
+        {
+          "heading": "Separa la navegación funcional del acceso al servicio",
+          "paragraphs": [
+            "Cuando respondan los menús del televisor, revisa por separado cualquier mensaje restante del reproductor en vez de repetir el emparejamiento. Comprueba el proveedor real Opplex o Filex, la duración y el estado registrado del pedido y la configuración de Get IPTV. Cualquier coste de licencia del reproductor es independiente y un límite de conexiones Filex no indicado necesita confirmación. Si no se empareja, anota los modelos exactos para consultar al fabricante. No borres datos del reproductor, no restablezcas el dispositivo ni repitas el pago para esta comprobación limitada."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "fr": {
+      "title": "Association de la télécommande Get IPTV : lire l’invite Chromecast",
+      "excerpt": "Identifiez la Chromecast Voice Remote correspondante et son invite d’association avant une combinaison de boutons. Séparez la télécommande, l’accès au lecteur et la commande enregistrée.",
+      "seo_title": "Association de la télécommande Get IPTV : lire l’invite Chromecast",
+      "seo_description": "Identifiez la Chromecast Voice Remote correspondante et son invite d’association avant une combinaison de boutons. Séparez la télécommande, l’accès au lecteur et la commande enregistrée.",
+      "sections": [
+        {
+          "heading": "Identifier l’appareil et l’écran demandeur",
+          "paragraphs": [
+            "La vérification de l’association de la télécommande Get IPTV commence par l’écran du téléviseur et le matériel réel. Ce guide concerne Chromecast avec Google TV HD ou 4K et sa Chromecast Voice Remote correspondante, pas Google TV Streamer ni toutes les télécommandes de téléviseur. Notez si l’écran demande de commencer l’association ou si un lecteur installé demande une connexion au compte. Décrivez l’invite sans partager de codes privés de configuration."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Respecter la condition avant la combinaison de boutons",
+          "paragraphs": [
+            "Google indique que la télécommande s’associe généralement automatiquement pendant cette configuration Chromecast. Si le téléviseur affiche précisément Démarrer l’association, l’instruction documentée consiste à maintenir Retour et Accueil sur la télécommande jusqu’à ce que son voyant commence à pulser. Distinguez ses boutons du bouton de l’appareil Chromecast. Ne maintenez pas celui-ci et ne répétez pas la combinaison dans un lecteur simplement parce que la lecture s’est arrêtée. Ce n’est pas une procédure de réinitialisation d’usine."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Aide Google pour les appareils de streaming",
+              "url": "https://support.google.com/chromecast/answer/10109990?hl=en-CA"
+            }
+          ]
+        },
+        {
+          "heading": "Séparer la navigation fonctionnelle de l’accès au service",
+          "paragraphs": [
+            "Une fois les menus du téléviseur réactifs, examinez séparément tout message du lecteur au lieu de refaire l’association. Vérifiez le fournisseur réel Opplex ou Filex, la durée choisie et l’état enregistré de la commande et de la configuration Get IPTV. Les éventuels frais de licence du lecteur sont distincts et une limite de connexions Filex non précisée doit être confirmée. Si l’association échoue encore, notez les modèles exacts pour consulter le fabricant. N’effacez pas les données du lecteur, ne réinitialisez pas l’appareil et ne payez pas de nouveau pour cette vérification limitée."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "it": {
+      "title": "Associazione del telecomando Get IPTV: leggi il messaggio Chromecast",
+      "excerpt": "Identifica il Chromecast Voice Remote corretto e il messaggio di associazione prima di premere più pulsanti. Separa il telecomando dall’accesso al lettore e dall’ordine registrato.",
+      "seo_title": "Associazione del telecomando Get IPTV: leggi il messaggio Chromecast",
+      "seo_description": "Identifica il Chromecast Voice Remote corretto e il messaggio di associazione prima di premere più pulsanti. Separa il telecomando dall’accesso al lettore e dall’ordine registrato.",
+      "sections": [
+        {
+          "heading": "Identifica il dispositivo e la schermata che richiede l’azione",
+          "paragraphs": [
+            "Il controllo dell’associazione del telecomando Get IPTV parte dallo schermo del televisore e dall’hardware reale. Questa guida riguarda Chromecast con Google TV HD o 4K e il relativo Chromecast Voice Remote, non Google TV Streamer né qualsiasi telecomando TV. Annota se lo schermo chiede di avviare l’associazione o se un lettore installato richiede l’accesso all’account. Descrivi il messaggio senza condividere codici privati di configurazione."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Rispetta la condizione prima della combinazione di pulsanti",
+          "paragraphs": [
+            "Google indica che il telecomando di solito si associa automaticamente durante questa configurazione Chromecast. Se il televisore mostra proprio Avvia associazione, l’istruzione documentata è tenere premuti Indietro e Home sul telecomando finché la sua spia inizia a pulsare. Distingui i pulsanti del telecomando da quello del dispositivo Chromecast. Non tenere premuto quest’ultimo e non ripetere la combinazione dentro un lettore solo perché la riproduzione si è fermata. Non è una procedura di ripristino di fabbrica."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Guida Google ai dispositivi di streaming",
+              "url": "https://support.google.com/chromecast/answer/10109990?hl=en-CA"
+            }
+          ]
+        },
+        {
+          "heading": "Separa la navigazione funzionante dall’accesso al servizio",
+          "paragraphs": [
+            "Quando i menu TV rispondono, esamina separatamente gli eventuali messaggi del lettore invece di ripetere l’associazione. Controlla il vero fornitore Opplex o Filex, la durata scelta e lo stato registrato di ordine e configurazione Get IPTV. Gli eventuali costi di licenza del lettore sono distinti e un limite di connessioni Filex non dichiarato richiede conferma. Se l’associazione non riesce, annota i modelli esatti per consultare il produttore. Non cancellare dati del lettore, non ripristinare il dispositivo e non ripetere il pagamento per questo controllo limitato."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "nl": {
+      "title": "Get IPTV-afstandsbediening koppelen: lees de Chromecast-melding",
+      "excerpt": "Herken de juiste Chromecast Voice Remote en de koppelmelding voordat je knoppen combineert. Houd afstandsbedieningsinstellingen, spelertoegang en de vastgelegde bestelling gescheiden.",
+      "seo_title": "Get IPTV-afstandsbediening koppelen: lees de Chromecast-melding",
+      "seo_description": "Herken de juiste Chromecast Voice Remote en de koppelmelding voordat je knoppen combineert. Houd afstandsbedieningsinstellingen, spelertoegang en de vastgelegde bestelling gescheiden.",
+      "sections": [
+        {
+          "heading": "Herken het apparaat en het vragende scherm",
+          "paragraphs": [
+            "Een controle van het koppelen van de Get IPTV-afstandsbediening begint bij het televisiescherm en de echte hardware. Deze gids betreft Chromecast met Google TV HD of 4K en de bijbehorende Chromecast Voice Remote, niet Google TV Streamer of iedere televisieafstandsbediening. Noteer of het scherm vraagt om koppelen te starten of dat een geïnstalleerde speler om aanmelden vraagt. Beschrijf de melding zonder privé-instelcodes te delen."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Volg de voorwaarde vóór de toetsencombinatie",
+          "paragraphs": [
+            "Google vermeldt dat de afstandsbediening tijdens deze Chromecast-installatie meestal automatisch koppelt. Als de televisie specifiek Koppelen starten toont, is de gedocumenteerde instructie de knoppen Terug en Home op de afstandsbediening vast te houden totdat het lampje gaat pulseren. Onderscheid deze knoppen van de knop op het Chromecast-apparaat. Houd die apparaatknop niet vast en herhaal de combinatie niet in een speler alleen omdat afspelen stopte. Dit is geen fabrieksreset."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google-hulp voor streamingapparaten",
+              "url": "https://support.google.com/chromecast/answer/10109990?hl=en-CA"
+            }
+          ]
+        },
+        {
+          "heading": "Scheid werkende navigatie van toegang tot de dienst",
+          "paragraphs": [
+            "Zodra de televisiemenu’s reageren, bekijk je een resterende spelermelding apart in plaats van opnieuw te koppelen. Controleer de werkelijke aanbieder Opplex of Filex, gekozen looptijd en vastgelegde Get IPTV-bestel- en instelstatus. Eventuele kosten voor een spelerlicentie staan los hiervan en een niet vermelde Filex-verbindingslimiet vereist bevestiging. Lukt koppelen nog niet, noteer dan de exacte apparaat- en afstandsbedieningsmodellen voor de fabrikant. Wis geen spelergegevens, herstel het streamingapparaat niet naar fabrieksinstellingen en betaal niet opnieuw voor deze beperkte controle."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "pt": {
+      "title": "Emparelhar o comando Get IPTV: leia a mensagem do Chromecast",
+      "excerpt": "Identifique o Chromecast Voice Remote correspondente e a mensagem de emparelhamento antes de combinar botões. Separe o comando do acesso ao leitor e do pedido registado.",
+      "seo_title": "Emparelhar o comando Get IPTV: leia a mensagem do Chromecast",
+      "seo_description": "Identifique o Chromecast Voice Remote correspondente e a mensagem de emparelhamento antes de combinar botões. Separe o comando do acesso ao leitor e do pedido registado.",
+      "sections": [
+        {
+          "heading": "Identifique o dispositivo e o ecrã que pede a ação",
+          "paragraphs": [
+            "A verificação do emparelhamento do comando Get IPTV começa pelo ecrã do televisor e pelo equipamento real. Esta orientação refere-se ao Chromecast com Google TV HD ou 4K e ao Chromecast Voice Remote correspondente, não ao Google TV Streamer nem a qualquer comando de televisão. Anote se o ecrã pede para iniciar o emparelhamento ou se um leitor instalado solicita entrada na conta. Descreva a mensagem sem partilhar códigos privados de configuração."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Respeite a condição antes da combinação de botões",
+          "paragraphs": [
+            "O Google indica que o comando normalmente se emparelha automaticamente durante esta configuração do Chromecast. Se o televisor mostrar especificamente Iniciar emparelhamento, a instrução documentada é manter premidos Voltar e Início no comando até a luz começar a pulsar. Distinga esses botões do botão no dispositivo Chromecast. Não mantenha premido o botão do dispositivo nem repita a combinação dentro de um leitor só porque a reprodução parou. Isto não é uma reposição de fábrica."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Ajuda do Google para dispositivos de streaming",
+              "url": "https://support.google.com/chromecast/answer/10109990?hl=en-CA"
+            }
+          ]
+        },
+        {
+          "heading": "Separe a navegação funcional do acesso ao serviço",
+          "paragraphs": [
+            "Quando os menus do televisor responderem, examine separadamente qualquer mensagem restante do leitor em vez de repetir o emparelhamento. Confira o fornecedor real Opplex ou Filex, a duração e o estado registado do pedido e da configuração Get IPTV. Qualquer custo de licença do leitor é separado, e um limite de ligações Filex não indicado precisa de confirmação. Se continuar sem emparelhar, anote os modelos exatos para consultar o fabricante. Não apague dados do leitor, não reponha o dispositivo nem repita o pagamento nesta verificação limitada."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ru": {
+      "title": "Сопряжение пульта Get IPTV: прочитайте запрос настройки Chromecast",
+      "excerpt": "Определите подходящий Chromecast Voice Remote и запрос сопряжения до нажатия кнопок. Отделяйте настройку пульта от доступа к плееру и записанного состояния заказа.",
+      "seo_title": "Сопряжение пульта Get IPTV: прочитайте запрос настройки Chromecast",
+      "seo_description": "Определите подходящий Chromecast Voice Remote и запрос сопряжения до нажатия кнопок. Отделяйте настройку пульта от доступа к плееру и записанного состояния заказа.",
+      "sections": [
+        {
+          "heading": "Определите устройство и экран с запросом",
+          "paragraphs": [
+            "Проверку сопряжения пульта Get IPTV начинайте с экрана телевизора и фактического оборудования. Это руководство относится к Chromecast с Google TV HD или 4K и соответствующему Chromecast Voice Remote, а не к Google TV Streamer или любому пульту телевизора. Запишите, просит ли экран начать сопряжение или установленный плеер требует входа в аккаунт. Опишите запрос, не раскрывая личные коды настройки."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Сначала проверьте условие для сочетания кнопок",
+          "paragraphs": [
+            "Google указывает, что во время этой настройки Chromecast пульт обычно сопрягается автоматически. Если телевизор прямо показывает запрос начать сопряжение, документированная инструкция — удерживать кнопки «Назад» и «Главная» на пульте, пока его индикатор не начнёт пульсировать. Отличайте кнопки пульта от кнопки самого Chromecast. Не удерживайте кнопку устройства и не повторяйте сочетание внутри плеера только из-за остановки воспроизведения. Это не процедура сброса к заводским настройкам."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Справка Google по устройствам потокового воспроизведения",
+              "url": "https://support.google.com/chromecast/answer/10109990?hl=en-CA"
+            }
+          ]
+        },
+        {
+          "heading": "Разделяйте работающую навигацию и доступ к услуге",
+          "paragraphs": [
+            "Когда меню телевизора реагирует, отдельно проверьте оставшееся сообщение плеера, а не повторяйте сопряжение. Уточните реального поставщика Opplex или Filex, выбранный срок и записанное состояние заказа и настройки Get IPTV. Возможная стоимость лицензии плеера рассматривается отдельно, а неуказанный лимит подключений Filex требует подтверждения. Если сопряжение не удалось, запишите точные модели для обращения к документации производителя. Не стирайте данные плеера, не сбрасывайте устройство и не платите повторно ради этой ограниченной проверки."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ur": {
+      "title": "Get IPTV کے ریموٹ کی جوڑی: Chromecast کی سیٹ اپ ہدایت پڑھیں",
+      "excerpt": "بٹن ملانے سے پہلے متعلقہ Chromecast Voice Remote اور اسکرین کی جوڑی بنانے کی ہدایت پہچانیں۔ ریموٹ کی ترتیب، پلیئر کی رسائی اور درج شدہ آرڈر الگ رکھیں۔",
+      "seo_title": "Get IPTV کے ریموٹ کی جوڑی: Chromecast کی سیٹ اپ ہدایت پڑھیں",
+      "seo_description": "بٹن ملانے سے پہلے متعلقہ Chromecast Voice Remote اور اسکرین کی جوڑی بنانے کی ہدایت پہچانیں۔ ریموٹ کی ترتیب، پلیئر کی رسائی اور درج شدہ آرڈر الگ رکھیں۔",
+      "sections": [
+        {
+          "heading": "آلہ اور ہدایت دینے والی اسکرین پہچانیں",
+          "paragraphs": [
+            "Get IPTV کے ریموٹ کی جوڑی کی جانچ ٹیلی وژن کی اسکرین اور اصل آلات سے شروع ہوتی ہے۔ یہ رہنمائی Chromecast with Google TV کے HD یا 4K ماڈل اور اس کے متعلقہ Chromecast Voice Remote کے لیے ہے، Google TV Streamer یا ہر ٹیلی وژن ریموٹ کے لیے نہیں۔ لکھیں کہ اسکرین جوڑی بنانا شروع کرنے کو کہتی ہے یا نصب پلیئر لاگ اِن مانگتا ہے۔ نجی سیٹ اپ کوڈ بتائے بغیر پیغام کی وضاحت کریں۔"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "بٹن ملانے سے پہلے شرط دیکھیں",
+          "paragraphs": [
+            "Google کے مطابق اس Chromecast سیٹ اپ میں ریموٹ عموماً خود جڑ جاتا ہے۔ صرف جب ٹیلی وژن خاص طور پر جوڑی بنانا شروع کرنے کا پیغام دکھائے، تب دستاویزی ہدایت ریموٹ کے واپسی اور ہوم بٹن دبائے رکھنے کی ہے، یہاں تک کہ ریموٹ کی روشنی دھڑکنے لگے۔ ریموٹ کے بٹن کو Chromecast آلے کے بٹن سے الگ سمجھیں۔ صرف پلے بیک رکنے پر نہ آلے کا بٹن دبائے رکھیں اور نہ پلیئر کے اندر یہ بٹن دوبارہ ملائیں۔ یہ فیکٹری ری سیٹ کا طریقہ نہیں ہے۔"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google کی اسٹریمنگ آلات کی مدد",
+              "url": "https://support.google.com/chromecast/answer/10109990?hl=en-CA"
+            }
+          ]
+        },
+        {
+          "heading": "چلتے ہوئے مینو کو سروس کی رسائی سے الگ رکھیں",
+          "paragraphs": [
+            "ٹیلی وژن کے مینو جواب دینے لگیں تو جوڑی دوبارہ بنانے کے بجائے پلیئر کا باقی پیغام الگ دیکھیں۔ اصل Opplex یا Filex فراہم کنندہ، منتخب مدت اور درج شدہ Get IPTV آرڈر و سیٹ اپ کی حالت جانچیں۔ پلیئر کے کسی بھی لائسنس کی قیمت الگ ہے؛ Filex کی غیر درج شدہ کنکشن حد کی تصدیق چاہیے۔ جوڑی نہ بنے تو تیار کنندہ کی رہنمائی کے لیے آلے اور ریموٹ کے عین ماڈل لکھیں۔ اس محدود جانچ کے لیے نہ محفوظ پلیئر ڈیٹا مٹائیں، نہ اسٹریمنگ آلہ ری سیٹ کریں، اور نہ دوبارہ ادائیگی کریں۔"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ar": {
+      "title": "إقران جهاز تحكم Get IPTV: اقرأ رسالة إعداد Chromecast",
+      "excerpt": "تعرّف على Chromecast Voice Remote المطابق ورسالة الإقران على الشاشة قبل جمع الأزرار. افصل إعداد التحكم عن دخول المشغّل وحالة الطلب المسجلة.",
+      "seo_title": "إقران جهاز تحكم Get IPTV: اقرأ رسالة إعداد Chromecast",
+      "seo_description": "تعرّف على Chromecast Voice Remote المطابق ورسالة الإقران على الشاشة قبل جمع الأزرار. افصل إعداد التحكم عن دخول المشغّل وحالة الطلب المسجلة.",
+      "sections": [
+        {
+          "heading": "حدّد الجهاز والشاشة التي تطلب الإجراء",
+          "paragraphs": [
+            "ابدأ فحص إقران جهاز تحكم Get IPTV من شاشة التلفزيون والمعدات الفعلية. يخص هذا الدليل Chromecast مع Google TV بإصدار HD أو 4K وجهاز Chromecast Voice Remote المطابق، وليس Google TV Streamer أو كل أجهزة تحكم التلفزيون. سجّل هل تطلب الشاشة بدء الإقران أم يطلب مشغّل مثبت تسجيل الدخول. صف الرسالة من دون مشاركة رموز إعداد خاصة."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "تحقّق من الشرط قبل جمع الأزرار",
+          "paragraphs": [
+            "تقول Google إن جهاز التحكم يقترن عادة تلقائياً أثناء إعداد Chromecast هذا. إذا عرض التلفزيون تحديداً بدء الإقران، فالتعليمات الموثقة هي الضغط المستمر على زري الرجوع والشاشة الرئيسية في جهاز التحكم حتى يبدأ ضوؤه بالنبض. ميّز أزرار جهاز التحكم عن الزر الموجود على جهاز Chromecast نفسه. لا تضغط مطولاً زر الجهاز، ولا تكرر الجمع بين الأزرار داخل مشغّل لمجرد توقف التشغيل. هذه ليست طريقة لإعادة ضبط المصنع."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "مساعدة Google لأجهزة البث",
+              "url": "https://support.google.com/chromecast/answer/10109990?hl=en-CA"
+            }
+          ]
+        },
+        {
+          "heading": "افصل عمل القوائم عن الوصول إلى الخدمة",
+          "paragraphs": [
+            "عندما تستجيب قوائم التلفزيون، افحص رسالة المشغّل المتبقية بشكل منفصل بدلاً من تكرار الإقران. تحقّق من المزوّد الحقيقي Opplex أو Filex والمدة المختارة وحالة طلب Get IPTV وإعداده المسجلة. أي تكلفة لترخيص المشغّل منفصلة، وحد اتصالات Filex غير المذكور يحتاج إلى تأكيد. إذا استمر فشل الإقران، فسجّل طرازي الجهاز والتحكم بدقة للرجوع إلى إرشادات الشركة المصنّعة. لا تمسح بيانات المشغّل، ولا تعِد ضبط جهاز البث، ولا تكرر الدفع لهذه المراجعة المحدودة."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "hi": {
+      "title": "Get IPTV रिमोट की पेयरिंग: Chromecast का सेटअप संदेश पढ़ें",
+      "excerpt": "बटन साथ दबाने से पहले सही Chromecast Voice Remote और स्क्रीन का पेयरिंग संदेश पहचानें। रिमोट सेटअप, प्लेयर की पहुँच और दर्ज ऑर्डर की स्थिति अलग रखें।",
+      "seo_title": "Get IPTV रिमोट की पेयरिंग: Chromecast का सेटअप संदेश पढ़ें",
+      "seo_description": "बटन साथ दबाने से पहले सही Chromecast Voice Remote और स्क्रीन का पेयरिंग संदेश पहचानें। रिमोट सेटअप, प्लेयर की पहुँच और दर्ज ऑर्डर की स्थिति अलग रखें।",
+      "sections": [
+        {
+          "heading": "डिवाइस और निर्देश देने वाली स्क्रीन पहचानें",
+          "paragraphs": [
+            "Get IPTV रिमोट की पेयरिंग की जाँच टेलीविज़न स्क्रीन और वास्तविक उपकरण से शुरू होती है। यह गाइड Chromecast with Google TV के HD या 4K मॉडल और उसके संबंधित Chromecast Voice Remote के लिए है, Google TV Streamer या हर टीवी रिमोट के लिए नहीं। लिखें कि स्क्रीन पेयरिंग शुरू करने को कहती है या स्थापित प्लेयर लॉगिन माँगता है। निजी सेटअप कोड साझा किए बिना संदेश का वर्णन करें।"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "बटन साथ दबाने से पहले शर्त देखें",
+          "paragraphs": [
+            "Google के अनुसार इस Chromecast सेटअप में रिमोट आम तौर पर अपने आप पेयर हो जाता है। केवल जब टेलीविज़न खास तौर पर पेयरिंग शुरू करने का संदेश दिखाए, तब दर्ज निर्देश रिमोट के वापस और होम बटन दबाए रखने का है, जब तक रिमोट की रोशनी धड़कने न लगे। रिमोट के बटन को Chromecast डिवाइस के बटन से अलग पहचानें। केवल प्लेबैक रुकने पर न डिवाइस का बटन दबाए रखें और न ही प्लेयर में यह संयोजन दोहराएँ। यह फ़ैक्टरी रीसेट का तरीका नहीं है।"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google स्ट्रीमिंग डिवाइस सहायता",
+              "url": "https://support.google.com/chromecast/answer/10109990?hl=en-CA"
+            }
+          ]
+        },
+        {
+          "heading": "चलते मेनू और सेवा की पहुँच अलग रखें",
+          "paragraphs": [
+            "टेलीविज़न के मेनू जवाब देने लगें तो पेयरिंग दोहराने के बजाय प्लेयर का बचा संदेश अलग जाँचें। वास्तविक Opplex या Filex प्रदाता, चुनी अवधि और दर्ज Get IPTV ऑर्डर तथा सेटअप स्थिति देखें। प्लेयर के किसी लाइसेंस की लागत अलग है; Filex की अनकही कनेक्शन सीमा की पुष्टि चाहिए। पेयरिंग न हो तो निर्माता की गाइड के लिए डिवाइस और रिमोट के सही मॉडल लिखें। इस सीमित जाँच के लिए न सहेजे प्लेयर डेटा मिटाएँ, न स्ट्रीमिंग डिवाइस रीसेट करें और न दोबारा भुगतान करें।"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "label": "Google Streaming Help",
+      "url": "https://support.google.com/chromecast/answer/10109990?hl=en-CA"
+    }
+  ]
+}

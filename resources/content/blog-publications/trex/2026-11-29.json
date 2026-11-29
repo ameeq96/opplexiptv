@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "site_key": "trex",
+  "publishing_date": "2026-11-29",
+  "topic": "Read VLC for Android’s completed-video marker preference separately from Trex IPTV provider access, catalogue availability and payment state without deleting saved player information.",
+  "primary_keyword": "Trex IPTV watched marker",
+  "slug": "trex-vlc-android-seen-video-marker-and-completion-badge",
+  "translations": {
+    "en": {
+      "title": "Trex IPTV watched marker: understand VLC’s completed-video badge",
+      "excerpt": "Read VLC for Android’s seen-video marker before interpreting a tile badge as an account message. Keep the display preference separate from provider access and payment state.",
+      "seo_title": "Trex IPTV watched marker: understand VLC’s completed-video badge",
+      "seo_description": "Read VLC for Android’s seen-video marker before interpreting a tile badge as an account message. Keep the display preference separate from provider access and payment state.",
+      "sections": [
+        {
+          "heading": "Locate the badge before changing settings",
+          "paragraphs": [
+            "A Trex IPTV watched marker check begins in the actual VLC for Android library view. Note whether a small completion badge appears on a video tile, rather than treating every tick as a subscription message. Record the installed version and whether the relevant video was played to its end. An interface marker does not establish viewing rights, provider catalogue availability or a completed payment."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Read the documented display preference",
+          "paragraphs": [
+            "VideoLAN’s Interface guide describes Show seen video marker under Video. When this preference is enabled, VLC shows an orange badge with a white tick at the top-right of a video after it is played to the end. Read the existing preference before changing it. This is a VLC interface feature, not a promise that every player or provider list uses the same badge."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN interface guide",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+            }
+          ]
+        },
+        {
+          "heading": "Compare without clearing saved information",
+          "paragraphs": [
+            "If the owner wants a comparison and this version offers the option, use a permitted short video and change only that display preference. Note the result and restore the earlier choice if unhelpful. Trex IPTV 8K permits one simultaneous connection; keep one playback session. Do not delete history, erase player data or buy another plan to investigate a badge. Report the version, setting and tile appearance without credentials or private media addresses. A missing badge alone does not prove a service fault."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "es": {
+      "title": "Marca de vídeos vistos en Trex IPTV: interpreta la insignia de VLC",
+      "excerpt": "Revisa la marca de vídeos vistos de VLC para Android antes de confundir una insignia con un aviso de cuenta. Separa esta preferencia del acceso al proveedor y del pago.",
+      "seo_title": "Marca de vídeos vistos en Trex IPTV: interpreta la insignia de VLC",
+      "seo_description": "Revisa la marca de vídeos vistos de VLC para Android antes de confundir una insignia con un aviso de cuenta. Separa esta preferencia del acceso al proveedor y del pago.",
+      "sections": [
+        {
+          "heading": "Localiza la insignia antes de cambiar ajustes",
+          "paragraphs": [
+            "La revisión de la marca de vídeos vistos de Trex IPTV empieza en la biblioteca de la instalación real de VLC para Android. Observa si aparece una pequeña insignia de finalización en la ficha de un vídeo, sin interpretar cualquier marca como un mensaje de suscripción. Anota la versión instalada y si el vídeo se reprodujo hasta el final. Una marca de la interfaz no confirma derechos de visualización, disponibilidad en el catálogo del proveedor ni un pago completado."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lee la preferencia de visualización documentada",
+          "paragraphs": [
+            "La guía de interfaz de VideoLAN describe la opción de mostrar la marca de vídeo visto en el apartado Vídeo. Al activarla, VLC muestra una insignia naranja con una marca blanca en la esquina superior derecha del vídeo cuando se ha reproducido hasta el final. Lee el estado actual antes de cambiarlo. Es una función de la interfaz de VLC, no una promesa de que todos los reproductores o listas del proveedor utilicen esa insignia."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Guía de interfaz de VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+            }
+          ]
+        },
+        {
+          "heading": "Compara sin borrar información guardada",
+          "paragraphs": [
+            "Si el propietario quiere comparar y la versión ofrece la opción, utiliza un vídeo corto autorizado y cambia solo esa preferencia visual. Anota el resultado y restaura la selección anterior si no ayuda. Trex IPTV 8K permite una conexión simultánea; mantén una sola sesión de reproducción. No borres el historial ni los datos del reproductor, ni compres otro plan para investigar una insignia. Comunica versión, ajuste y aspecto de la ficha sin credenciales ni direcciones privadas. La ausencia de la insignia por sí sola no demuestra un fallo del servicio."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "fr": {
+      "title": "Marqueur de vidéos vues Trex IPTV : comprendre le badge de VLC",
+      "excerpt": "Consultez le marqueur de vidéos vues de VLC pour Android avant de confondre un badge avec un message de compte. Distinguez cet affichage de l’accès au fournisseur et du paiement.",
+      "seo_title": "Marqueur de vidéos vues Trex IPTV : comprendre le badge de VLC",
+      "seo_description": "Consultez le marqueur de vidéos vues de VLC pour Android avant de confondre un badge avec un message de compte. Distinguez cet affichage de l’accès au fournisseur et du paiement.",
+      "sections": [
+        {
+          "heading": "Repérer le badge avant de modifier les réglages",
+          "paragraphs": [
+            "La vérification du marqueur de vidéos vues Trex IPTV commence dans la bibliothèque de l’installation réelle de VLC pour Android. Regardez si un petit badge de fin de lecture apparaît sur la vignette, sans interpréter toute coche comme un message d’abonnement. Notez la version installée et si la vidéo a été lue jusqu’à la fin. Un marqueur d’interface ne confirme ni les droits de visionnage, ni la disponibilité au catalogue du fournisseur, ni un paiement effectué."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lire la préférence d’affichage documentée",
+          "paragraphs": [
+            "Le guide d’interface de VideoLAN décrit l’affichage du marqueur de vidéo vue dans la rubrique Vidéo. Lorsque cette préférence est activée, VLC affiche un badge orange avec une coche blanche dans l’angle supérieur droit d’une vidéo lue jusqu’à la fin. Lisez son état actuel avant de le modifier. Il s’agit d’une fonction d’interface de VLC, sans garantie que tous les lecteurs ou toutes les listes du fournisseur utilisent ce badge."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Guide d’interface de VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+            }
+          ]
+        },
+        {
+          "heading": "Comparer sans effacer les informations enregistrées",
+          "paragraphs": [
+            "Si le propriétaire souhaite comparer et que cette version propose l’option, utilisez une courte vidéo autorisée et modifiez uniquement cette préférence d’affichage. Notez le résultat et rétablissez le choix précédent si cela n’aide pas. Trex IPTV 8K autorise une connexion simultanée ; gardez une seule session de lecture. N’effacez ni l’historique ni les données du lecteur et n’achetez pas un autre forfait pour examiner un badge. Indiquez version, réglage et apparence de la vignette sans identifiants ni adresses privées. Un badge absent ne prouve pas à lui seul une panne du service."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "it": {
+      "title": "Indicatore dei video visti di Trex IPTV: capire il simbolo di VLC",
+      "excerpt": "Controlla l’indicatore dei video visti di VLC per Android prima di confondere un simbolo con un avviso dell’account. Distingui l’aspetto della libreria da accesso e pagamento.",
+      "seo_title": "Indicatore dei video visti di Trex IPTV: capire il simbolo di VLC",
+      "seo_description": "Controlla l’indicatore dei video visti di VLC per Android prima di confondere un simbolo con un avviso dell’account. Distingui l’aspetto della libreria da accesso e pagamento.",
+      "sections": [
+        {
+          "heading": "Individua il simbolo prima di cambiare impostazioni",
+          "paragraphs": [
+            "Il controllo dell’indicatore dei video visti di Trex IPTV parte dalla libreria dell’effettiva installazione di VLC per Android. Osserva se sulla miniatura compare un piccolo simbolo di riproduzione completata, senza interpretare ogni spunta come un messaggio sull’abbonamento. Annota la versione installata e se il video è stato riprodotto fino alla fine. Un indicatore dell’interfaccia non conferma diritti di visione, disponibilità nel catalogo del fornitore o un pagamento completato."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leggi la preferenza visiva documentata",
+          "paragraphs": [
+            "La guida all’interfaccia di VideoLAN descrive l’opzione per mostrare l’indicatore dei video visti nella sezione Video. Se attiva, VLC mostra un simbolo arancione con una spunta bianca nell’angolo superiore destro di un video riprodotto fino alla fine. Leggi prima lo stato attuale. È una funzione dell’interfaccia di VLC, non una promessa che ogni lettore o elenco del fornitore utilizzi lo stesso simbolo."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Guida all’interfaccia di VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+            }
+          ]
+        },
+        {
+          "heading": "Confronta senza cancellare le informazioni salvate",
+          "paragraphs": [
+            "Se il proprietario desidera un confronto e la versione offre l’opzione, usa un breve video autorizzato e cambia soltanto quella preferenza visiva. Annota il risultato e ripristina la scelta precedente se non serve. Trex IPTV 8K consente una connessione simultanea: mantieni una sola sessione di riproduzione. Non cancellare cronologia o dati del lettore e non comprare un altro piano per esaminare un simbolo. Comunica versione, impostazione e aspetto della miniatura senza credenziali né indirizzi privati. L’assenza del simbolo, da sola, non prova un guasto del servizio."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "nl": {
+      "title": "Bekekenmarkering van Trex IPTV: begrijp de videobadge van VLC",
+      "excerpt": "Bekijk de markering voor bekeken video’s in VLC voor Android voordat je een badge als accountmelding uitlegt. Houd deze weergavekeuze apart van toegang en betaling.",
+      "seo_title": "Bekekenmarkering van Trex IPTV: begrijp de videobadge van VLC",
+      "seo_description": "Bekijk de markering voor bekeken video’s in VLC voor Android voordat je een badge als accountmelding uitlegt. Houd deze weergavekeuze apart van toegang en betaling.",
+      "sections": [
+        {
+          "heading": "Zoek de badge voordat je instellingen verandert",
+          "paragraphs": [
+            "Een controle van de bekekenmarkering bij Trex IPTV begint in de bibliotheek van de werkelijk geïnstalleerde VLC voor Android. Kijk of een kleine voltooiingsbadge op een videominiatuur staat en beschouw niet ieder vinkje als een abonnementsmelding. Noteer de geïnstalleerde versie en of de betreffende video tot het einde is afgespeeld. Een markering in de interface bevestigt geen kijkrechten, beschikbaarheid in de catalogus van de aanbieder of voltooide betaling."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lees de beschreven weergavevoorkeur",
+          "paragraphs": [
+            "De interfacehandleiding van VideoLAN beschrijft het tonen van een bekekenmarkering onder Video. Wanneer deze voorkeur aanstaat, toont VLC rechtsboven op een tot het einde afgespeelde video een oranje badge met een wit vinkje. Lees eerst de huidige keuze voordat je die wijzigt. Dit is een interfacefunctie van VLC, geen belofte dat iedere speler of aanbiederslijst dezelfde badge gebruikt."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Interfacehandleiding van VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+            }
+          ]
+        },
+        {
+          "heading": "Vergelijk zonder opgeslagen informatie te wissen",
+          "paragraphs": [
+            "Als de eigenaar wil vergelijken en deze versie de optie biedt, gebruik dan een korte toegestane video en wijzig alleen die weergavevoorkeur. Noteer het resultaat en herstel de vorige keuze als het niet helpt. Trex IPTV 8K staat één gelijktijdige verbinding toe; houd één afspeelsessie aan. Wis geen geschiedenis of spelergegevens en koop geen ander pakket om een badge te onderzoeken. Meld versie, instelling en uiterlijk van de miniatuur zonder inloggegevens of privé-adressen. Een ontbrekende badge bewijst op zichzelf geen storing bij de dienst."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "pt": {
+      "title": "Marcador de vídeos vistos da Trex IPTV: entenda o símbolo do VLC",
+      "excerpt": "Confira o marcador de vídeos vistos do VLC para Android antes de tratar um símbolo como aviso da conta. Separe essa preferência visual do acesso ao fornecedor e do pagamento.",
+      "seo_title": "Marcador de vídeos vistos da Trex IPTV: entenda o símbolo do VLC",
+      "seo_description": "Confira o marcador de vídeos vistos do VLC para Android antes de tratar um símbolo como aviso da conta. Separe essa preferência visual do acesso ao fornecedor e do pagamento.",
+      "sections": [
+        {
+          "heading": "Localize o símbolo antes de alterar ajustes",
+          "paragraphs": [
+            "A verificação do marcador de vídeos vistos da Trex IPTV começa na biblioteca da instalação real do VLC para Android. Observe se há um pequeno símbolo de reprodução concluída na miniatura, sem interpretar todo visto como mensagem de assinatura. Anote a versão instalada e se o vídeo foi reproduzido até o fim. Um marcador da interface não confirma direitos de exibição, disponibilidade no catálogo do fornecedor ou pagamento concluído."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leia a preferência visual documentada",
+          "paragraphs": [
+            "O guia da interface da VideoLAN descreve a exibição do marcador de vídeo visto na seção Vídeo. Com essa preferência ativada, o VLC mostra um símbolo laranja com um visto branco no canto superior direito de um vídeo reproduzido até o fim. Leia o estado atual antes de alterá-lo. É uma função da interface do VLC, não uma promessa de que todo reprodutor ou lista do fornecedor use o mesmo símbolo."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Guia da interface da VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+            }
+          ]
+        },
+        {
+          "heading": "Compare sem apagar informações salvas",
+          "paragraphs": [
+            "Se o proprietário quiser comparar e a versão oferecer a opção, use um vídeo curto autorizado e altere apenas essa preferência visual. Anote o resultado e restaure a escolha anterior se não ajudar. A Trex IPTV 8K permite uma conexão simultânea; mantenha uma única sessão de reprodução. Não apague o histórico nem os dados do reprodutor, e não compre outro plano para investigar um símbolo. Informe versão, ajuste e aparência da miniatura sem credenciais nem endereços privados. A ausência do símbolo, sozinha, não prova uma falha do serviço."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ru": {
+      "title": "Отметка просмотренного в Trex IPTV: что означает значок VLC",
+      "excerpt": "Проверьте отметку просмотренных видео в VLC для Android, прежде чем считать значок сообщением об учётной записи. Отделяйте настройку вида от доступа и оплаты.",
+      "seo_title": "Отметка просмотренного в Trex IPTV: что означает значок VLC",
+      "seo_description": "Проверьте отметку просмотренных видео в VLC для Android, прежде чем считать значок сообщением об учётной записи. Отделяйте настройку вида от доступа и оплаты.",
+      "sections": [
+        {
+          "heading": "Найдите значок перед изменением настроек",
+          "paragraphs": [
+            "Проверку отметки просмотренного в Trex IPTV начните с библиотеки установленного VLC для Android. Посмотрите, есть ли на миниатюре небольшой значок завершённого воспроизведения, не принимая любую галочку за сообщение о подписке. Запишите версию приложения и воспроизводилось ли это видео до конца. Отметка интерфейса не подтверждает права просмотра, наличие материала в каталоге поставщика или завершённый платёж."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Прочитайте описание настройки отображения",
+          "paragraphs": [
+            "Руководство VideoLAN по интерфейсу описывает показ отметки просмотренного видео в разделе «Видео». Когда настройка включена, VLC показывает оранжевый значок с белой галочкой в правом верхнем углу видео, воспроизведённого до конца. Перед изменением запишите текущее состояние. Это функция интерфейса VLC, а не обещание, что каждый проигрыватель или список поставщика использует такой же значок."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Руководство VideoLAN по интерфейсу",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+            }
+          ]
+        },
+        {
+          "heading": "Сравните, сохранив записанную информацию",
+          "paragraphs": [
+            "Если владелец хочет сравнить поведение и версия предлагает этот параметр, используйте короткое разрешённое видео и меняйте только настройку отображения. Запишите результат и верните прежний выбор, если пользы нет. Trex IPTV 8K допускает одно одновременное подключение; оставьте один сеанс воспроизведения. Не удаляйте историю или данные проигрывателя и не покупайте другой тариф ради проверки значка. Сообщите версию, настройку и вид миниатюры без паролей и частных адресов. Отсутствие значка само по себе не доказывает сбой сервиса."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ur": {
+      "title": "Trex IPTV میں دیکھی گئی ویڈیو کا نشان: VLC کا بیج سمجھیں",
+      "excerpt": "VLC برائے Android میں ویڈیو مکمل ہونے کا نشان دیکھیں؛ ہر بیج کو اکاؤنٹ کا پیغام نہ سمجھیں۔ ظاہری ترجیح، فراہم کنندہ کی رسائی اور ادائیگی الگ ہیں۔",
+      "seo_title": "Trex IPTV میں دیکھی گئی ویڈیو کا نشان: VLC کا بیج سمجھیں",
+      "seo_description": "VLC برائے Android میں ویڈیو مکمل ہونے کا نشان دیکھیں؛ ہر بیج کو اکاؤنٹ کا پیغام نہ سمجھیں۔ ظاہری ترجیح، فراہم کنندہ کی رسائی اور ادائیگی الگ ہیں۔",
+      "sections": [
+        {
+          "heading": "ترتیب بدلنے سے پہلے نشان پہچانیں",
+          "paragraphs": [
+            "Trex IPTV میں دیکھی گئی ویڈیو کے نشان کی جانچ اصل نصب شدہ VLC برائے Android کی لائبریری سے شروع کریں۔ دیکھیں کہ ویڈیو کے چھوٹے خانے پر مکمل پلے بیک کا بیج ہے یا نہیں؛ ہر درست کے نشان کو سبسکرپشن کا پیغام نہ سمجھیں۔ نصب ورژن اور یہ بات لکھیں کہ متعلقہ ویڈیو آخر تک چلی تھی یا نہیں۔ ظاہری نشان سے نہ دیکھنے کے حقوق ثابت ہوتے ہیں، نہ فراہم کنندہ کے کیٹلاگ میں دستیابی، اور نہ ادائیگی مکمل ہونا۔"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "دستاویزی ظاہری ترجیح پڑھیں",
+          "paragraphs": [
+            "VideoLAN کی انٹرفیس گائیڈ ویڈیو کے حصے میں دیکھی گئی ویڈیو کا نشان دکھانے کا اختیار بیان کرتی ہے۔ یہ ترجیح فعال ہو تو VLC آخر تک چلائی گئی ویڈیو کے اوپر دائیں طرف نارنجی بیج میں سفید درست کا نشان دکھاتا ہے۔ بدلنے سے پہلے موجودہ انتخاب پڑھیں۔ یہ VLC کی ظاہری خصوصیت ہے؛ اس کا مطلب یہ نہیں کہ ہر پلیئر یا فراہم کنندہ کی فہرست بھی یہی بیج استعمال کرے گی۔"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN کی انٹرفیس رہنمائی",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+            }
+          ]
+        },
+        {
+          "heading": "محفوظ معلومات مٹائے بغیر موازنہ کریں",
+          "paragraphs": [
+            "مالک موازنہ چاہے اور ورژن میں اختیار موجود ہو تو ایک مختصر مجاز ویڈیو استعمال کریں اور صرف یہی ظاہری ترجیح بدلیں۔ نتیجہ لکھیں اور فائدہ نہ ہو تو پچھلا انتخاب بحال کریں۔ Trex IPTV 8K میں ایک وقت میں ایک کنکشن کی اجازت ہے؛ ایک ہی پلے بیک سیشن رکھیں۔ بیج جانچنے کے لیے نہ پلے بیک کی ہسٹری مٹائیں، نہ پلیئر کا ڈیٹا صاف کریں، اور نہ دوسرا پلان خریدیں۔ ورژن، ترتیب اور خانے کی شکل بتائیں، لاگ اِن معلومات یا نجی میڈیا پتے نہیں۔ صرف بیج غائب ہونے سے سروس کی خرابی ثابت نہیں ہوتی۔"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ar": {
+      "title": "علامة المشاهدة في Trex IPTV: فهم شارة الفيديو المكتمل في VLC",
+      "excerpt": "راجع علامة الفيديو المشاهَد في VLC لأندرويد قبل اعتبار الشارة رسالة عن الحساب. افصل تفضيل العرض عن وصول المزوّد وحالة الدفع.",
+      "seo_title": "علامة المشاهدة في Trex IPTV: فهم شارة الفيديو المكتمل في VLC",
+      "seo_description": "راجع علامة الفيديو المشاهَد في VLC لأندرويد قبل اعتبار الشارة رسالة عن الحساب. افصل تفضيل العرض عن وصول المزوّد وحالة الدفع.",
+      "sections": [
+        {
+          "heading": "حدّد الشارة قبل تغيير الإعدادات",
+          "paragraphs": [
+            "ابدأ فحص علامة المشاهدة في Trex IPTV من مكتبة نسخة VLC لأندرويد المثبتة فعلياً. لاحظ هل تظهر شارة صغيرة لاكتمال التشغيل على صورة الفيديو، ولا تعتبر كل إشارة صح رسالة اشتراك. سجّل الإصدار المثبت وما إذا كان الفيديو المعني قد شُغّل حتى نهايته. لا تثبت علامة الواجهة حقوق المشاهدة أو توافر المحتوى في قائمة المزوّد أو اكتمال الدفع."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "اقرأ تفضيل العرض الموثّق",
+          "paragraphs": [
+            "يصف دليل واجهة VideoLAN خيار إظهار علامة الفيديو المشاهَد ضمن قسم الفيديو. عند تفعيل هذا التفضيل، يعرض VLC شارة برتقالية بعلامة صح بيضاء أعلى يمين الفيديو الذي شُغّل حتى نهايته. اقرأ الحالة الحالية قبل تغييرها. هذه ميزة في واجهة VLC، وليست وعداً بأن كل مشغّل أو قائمة لدى المزوّد تستخدم الشارة نفسها."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "دليل واجهة VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+            }
+          ]
+        },
+        {
+          "heading": "قارن دون مسح المعلومات المحفوظة",
+          "paragraphs": [
+            "إذا أراد المالك المقارنة وكان الخيار موجوداً في هذا الإصدار، فاستخدم فيديو قصيراً مسموحاً وغيّر تفضيل العرض وحده. سجّل النتيجة وأعد الاختيار السابق إن لم يفد. تتيح Trex IPTV 8K اتصالاً متزامناً واحداً؛ احتفظ بجلسة تشغيل واحدة. لا تحذف السجل أو بيانات المشغّل ولا تشترِ خطة أخرى لفحص شارة. أبلغ عن الإصدار والإعداد ومظهر الصورة المصغرة دون بيانات الدخول أو عناوين الوسائط الخاصة. غياب الشارة وحده لا يثبت وجود عطل في الخدمة."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "hi": {
+      "title": "Trex IPTV में देखे गए वीडियो का निशान: VLC का बैज समझें",
+      "excerpt": "Android के VLC में देखे गए वीडियो का निशान जाँचें; हर बैज को खाते का संदेश न समझें। दृश्य पसंद, प्रदाता की पहुँच और भुगतान की स्थिति अलग हैं।",
+      "seo_title": "Trex IPTV में देखे गए वीडियो का निशान: VLC का बैज समझें",
+      "seo_description": "Android के VLC में देखे गए वीडियो का निशान जाँचें; हर बैज को खाते का संदेश न समझें। दृश्य पसंद, प्रदाता की पहुँच और भुगतान की स्थिति अलग हैं।",
+      "sections": [
+        {
+          "heading": "सेटिंग बदलने से पहले निशान पहचानें",
+          "paragraphs": [
+            "Trex IPTV में देखे गए वीडियो के निशान की जाँच वास्तव में स्थापित Android के VLC की लाइब्रेरी से शुरू करें। देखें कि वीडियो की छोटी तस्वीर पर पूरा चलने का बैज है या नहीं; हर सही के निशान को सदस्यता का संदेश न समझें। स्थापित संस्करण और यह बात लिखें कि संबंधित वीडियो अंत तक चला था या नहीं। इंटरफ़ेस का निशान देखने के अधिकार, प्रदाता की सूची में उपलब्धता या पूरा भुगतान साबित नहीं करता।"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "दस्तावेज़ में दी गई दृश्य पसंद पढ़ें",
+          "paragraphs": [
+            "VideoLAN की इंटरफ़ेस गाइड वीडियो भाग में देखे गए वीडियो का निशान दिखाने का विकल्प बताती है। यह पसंद चालू हो तो VLC अंत तक चले वीडियो के ऊपर दाईं ओर नारंगी बैज में सफेद सही का निशान दिखाता है। बदलने से पहले मौजूदा चुनाव पढ़ें। यह VLC के इंटरफ़ेस की सुविधा है; इसका अर्थ यह नहीं कि हर प्लेयर या प्रदाता की सूची भी यही बैज उपयोग करेगी।"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN की इंटरफ़ेस गाइड",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+            }
+          ]
+        },
+        {
+          "heading": "सहेजी जानकारी मिटाए बिना तुलना करें",
+          "paragraphs": [
+            "मालिक तुलना चाहे और संस्करण में विकल्प हो तो एक छोटा अनुमति वाला वीडियो उपयोग करें और केवल यही दृश्य पसंद बदलें। परिणाम लिखें और लाभ न हो तो पुराना चुनाव वापस करें। Trex IPTV 8K एक समय में एक कनेक्शन की अनुमति देता है; एक ही प्लेबैक सत्र रखें। बैज की जाँच के लिए न इतिहास मिटाएँ, न प्लेयर का डेटा साफ करें और न दूसरा प्लान खरीदें। संस्करण, सेटिंग और छोटी तस्वीर का रूप बताएँ, लॉगिन जानकारी या निजी मीडिया पते नहीं। केवल बैज न दिखना सेवा की खराबी साबित नहीं करता।"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "label": "VideoLAN interface guide",
+      "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+    }
+  ]
+}

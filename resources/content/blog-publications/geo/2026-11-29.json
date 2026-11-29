@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "site_key": "geo",
+  "publishing_date": "2026-11-29",
+  "topic": "Distinguish Apple TV 4K TV Provider single sign-on from a Geo IPTV player login without implying a confirmed Apple listing or changing household accounts.",
+  "primary_keyword": "Geo IPTV sign-in options",
+  "slug": "geo-apple-tv-provider-menu-and-separate-player-sign-in",
+  "translations": {
+    "en": {
+      "title": "Geo IPTV sign-in options: read Apple TV’s TV Provider menu",
+      "excerpt": "Read Apple TV’s TV Provider menu separately from a Geo IPTV player login. No listing or partnership is confirmed; preserve household accounts and saved setup.",
+      "seo_title": "Geo IPTV sign-in options: read Apple TV’s TV Provider menu",
+      "seo_description": "Read Apple TV’s TV Provider menu separately from a Geo IPTV player login. No listing or partnership is confirmed; preserve household accounts and saved setup.",
+      "sections": [
+        {
+          "heading": "Identify the exact sign-in screen",
+          "paragraphs": [
+            "A Geo IPTV sign-in options check begins with the exact screen. Apple TV 4K’s system TV Provider menu and an installed player’s account fields are different interfaces. Record the software version and app name before entering anything. An empty or unfamiliar provider list does not establish that a Geo IPTV plan expired. This article does not confirm that Geo IPTV appears in Apple’s list."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Read the supported-provider feature",
+          "paragraphs": [
+            "Apple’s guide describes single sign-on for supported apps using a participating cable or satellite pay-TV account. Its documented path is Settings, Profiles and Accounts, TV Provider, then Sign In, followed by selecting the relevant provider. This is not a general field for a playlist address or arbitrary player credentials. Names and availability can vary by software and region. Read the displayed provider name and use only an account eligible for that feature."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple TV single sign-on guide",
+              "url": "https://support.apple.com/en-mide/guide/tv/atvb1f4f617c/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Keep the account and order separate",
+          "paragraphs": [
+            "If the intended provider or eligibility is unclear, stop and ask the relevant provider or player developer which sign-in method applies. Do not select an unrelated company, remove a household TV Provider or share passwords to get past the screen. Preserve saved player setup. A system sign-in does not buy a player licence or establish a new Geo IPTV order; check those states with the actual seller before repeating payment."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "es": {
+      "title": "Opciones de acceso a Geo IPTV: revisa Proveedor de TV en Apple TV",
+      "excerpt": "Distingue Proveedor de TV de Apple TV del acceso al reproductor de Geo IPTV. No se confirma su inclusión ni una asociación; conserva las cuentas y la configuración.",
+      "seo_title": "Opciones de acceso a Geo IPTV: revisa Proveedor de TV en Apple TV",
+      "seo_description": "Distingue Proveedor de TV de Apple TV del acceso al reproductor de Geo IPTV. No se confirma su inclusión ni una asociación; conserva las cuentas y la configuración.",
+      "sections": [
+        {
+          "heading": "Identifica la pantalla exacta de acceso",
+          "paragraphs": [
+            "La revisión de las opciones de acceso a Geo IPTV empieza por la pantalla exacta. El menú del sistema Proveedor de TV de Apple TV 4K y los campos de cuenta de un reproductor instalado son interfaces distintas. Anota la versión del software y el nombre de la app antes de introducir datos. Una lista vacía o desconocida no demuestra que el plan haya vencido. Este artículo no confirma que Geo IPTV figure en la lista de Apple."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lee la función para proveedores compatibles",
+          "paragraphs": [
+            "La guía de Apple describe el inicio de sesión único para apps compatibles mediante una cuenta participante de televisión de pago por cable o satélite. La ruta documentada es Ajustes, Perfiles y cuentas, Proveedor de TV e Iniciar sesión, seguida de la selección del proveedor correspondiente. No es un campo general para una dirección de lista de reproducción ni credenciales de cualquier reproductor. Los nombres y la disponibilidad pueden variar según software y región. Lee el proveedor mostrado y utiliza solo una cuenta apta para esa función."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Guía de inicio de sesión único de Apple TV",
+              "url": "https://support.apple.com/en-mide/guide/tv/atvb1f4f617c/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Separa la cuenta y el pedido",
+          "paragraphs": [
+            "Si el proveedor previsto o la elegibilidad no están claros, detente y pregunta al proveedor o al desarrollador del reproductor qué método corresponde. No selecciones una empresa ajena, no elimines el proveedor del hogar ni compartas contraseñas para superar la pantalla. Conserva la configuración guardada. Acceder al sistema no compra una licencia del reproductor ni crea un pedido nuevo de Geo IPTV; comprueba esas situaciones con el vendedor real antes de volver a pagar."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "fr": {
+      "title": "Connexion à Geo IPTV : lire le menu Fournisseur TV sur Apple TV",
+      "excerpt": "Distinguez le menu Fournisseur TV d’Apple TV de la connexion au lecteur Geo IPTV. Aucune présence ni association n’est confirmée ; conservez comptes et réglages.",
+      "seo_title": "Connexion à Geo IPTV : lire le menu Fournisseur TV sur Apple TV",
+      "seo_description": "Distinguez le menu Fournisseur TV d’Apple TV de la connexion au lecteur Geo IPTV. Aucune présence ni association n’est confirmée ; conservez comptes et réglages.",
+      "sections": [
+        {
+          "heading": "Identifier l’écran de connexion exact",
+          "paragraphs": [
+            "La vérification des options de connexion à Geo IPTV commence par l’écran précis. Le menu système Fournisseur TV de l’Apple TV 4K et les champs de compte d’un lecteur installé sont deux interfaces différentes. Notez la version logicielle et le nom de l’app avant toute saisie. Une liste vide ou inconnue ne prouve pas l’expiration du forfait. Cet article ne confirme pas la présence de Geo IPTV dans la liste d’Apple."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lire la fonction des fournisseurs compatibles",
+          "paragraphs": [
+            "Le guide Apple décrit l’authentification unique des apps compatibles avec un compte de télévision payante par câble ou satellite participant. Le chemin indiqué est Réglages, Profils et comptes, Fournisseur TV, puis Se connecter et choisir le fournisseur concerné. Ce n’est pas un champ générique pour une adresse de liste de lecture ou des identifiants de lecteur quelconques. Les noms et la disponibilité varient selon logiciel et région. Lisez le fournisseur affiché et utilisez uniquement un compte admissible à cette fonction."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Guide Apple TV de l’authentification unique",
+              "url": "https://support.apple.com/en-mide/guide/tv/atvb1f4f617c/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Séparer le compte et la commande",
+          "paragraphs": [
+            "Si le fournisseur attendu ou l’admissibilité restent incertains, arrêtez-vous et demandez au fournisseur concerné ou au développeur du lecteur quel accès convient. Ne choisissez pas une société sans rapport, ne supprimez pas le fournisseur du foyer et ne partagez pas de mot de passe pour franchir cet écran. Conservez les réglages enregistrés. La connexion système n’achète pas de licence du lecteur et ne crée pas de commande Geo IPTV ; vérifiez ces états auprès du vendeur réel avant de repayer."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "it": {
+      "title": "Accesso a Geo IPTV: leggi il menu Provider TV di Apple TV",
+      "excerpt": "Distingui Provider TV di Apple TV dall’accesso al lettore Geo IPTV. Presenza nell’elenco e collaborazione non sono confermate; conserva account e configurazione.",
+      "seo_title": "Accesso a Geo IPTV: leggi il menu Provider TV di Apple TV",
+      "seo_description": "Distingui Provider TV di Apple TV dall’accesso al lettore Geo IPTV. Presenza nell’elenco e collaborazione non sono confermate; conserva account e configurazione.",
+      "sections": [
+        {
+          "heading": "Identifica la schermata precisa di accesso",
+          "paragraphs": [
+            "La verifica delle opzioni di accesso a Geo IPTV parte dalla schermata esatta. Il menu di sistema Provider TV di Apple TV 4K e i campi dell’account di un lettore installato sono interfacce diverse. Annota versione software e nome dell’app prima di inserire dati. Un elenco vuoto o sconosciuto non dimostra che il piano sia scaduto. Questo articolo non conferma che Geo IPTV compaia nell’elenco Apple."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leggi la funzione dei provider supportati",
+          "paragraphs": [
+            "La guida Apple descrive l’accesso singolo alle app supportate con un account di televisione a pagamento via cavo o satellite aderente. Il percorso documentato è Impostazioni, Profili e account, Provider TV, quindi Accedi e selezione del provider pertinente. Non è un campo generico per l’indirizzo di una playlist o credenziali di un lettore qualsiasi. Nomi e disponibilità variano secondo software e area geografica. Leggi il provider mostrato e usa solo un account idoneo a quella funzione."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Guida Apple TV all’accesso singolo",
+              "url": "https://support.apple.com/en-mide/guide/tv/atvb1f4f617c/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Tieni separati account e ordine",
+          "paragraphs": [
+            "Se il provider previsto o l’idoneità non sono chiari, fermati e chiedi al provider interessato o allo sviluppatore del lettore quale metodo usare. Non selezionare un’azienda estranea, non rimuovere il provider della famiglia e non condividere password per superare la schermata. Conserva la configurazione salvata. L’accesso di sistema non acquista una licenza del lettore né crea un nuovo ordine Geo IPTV; verifica questi stati con il venditore effettivo prima di pagare ancora."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "nl": {
+      "title": "Geo IPTV aanmelden: lees TV-aanbieder op de Apple TV",
+      "excerpt": "Houd TV-aanbieder op Apple TV en aanmelden bij een Geo IPTV-speler uit elkaar. Vermelding of samenwerking is niet bevestigd; behoud accounts en instellingen.",
+      "seo_title": "Geo IPTV aanmelden: lees TV-aanbieder op de Apple TV",
+      "seo_description": "Houd TV-aanbieder op Apple TV en aanmelden bij een Geo IPTV-speler uit elkaar. Vermelding of samenwerking is niet bevestigd; behoud accounts en instellingen.",
+      "sections": [
+        {
+          "heading": "Herken het juiste aanmeldscherm",
+          "paragraphs": [
+            "Een controle van de aanmeldopties voor Geo IPTV begint bij het precieze scherm. Het systeemmenu TV-aanbieder op Apple TV 4K en de accountvelden van een geïnstalleerde speler zijn verschillende interfaces. Noteer softwareversie en appnaam voordat je gegevens invoert. Een lege of onbekende aanbiederslijst bewijst niet dat een abonnement is verlopen. Dit artikel bevestigt niet dat Geo IPTV in Apples lijst staat."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lees de functie voor ondersteunde aanbieders",
+          "paragraphs": [
+            "Apples handleiding beschrijft eenmalige aanmelding bij ondersteunde apps met een deelnemend account voor betaaltelevisie via kabel of satelliet. De beschreven route is Instellingen, Profielen en accounts, TV-aanbieder, daarna Log in en de betreffende aanbieder kiezen. Dit is geen algemeen veld voor een afspeellijstadres of willekeurige spelergegevens. Namen en beschikbaarheid verschillen per software en regio. Lees de getoonde aanbieder en gebruik alleen een account dat voor die functie in aanmerking komt."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple TV-handleiding voor eenmalige aanmelding",
+              "url": "https://support.apple.com/en-mide/guide/tv/atvb1f4f617c/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Houd account en bestelling apart",
+          "paragraphs": [
+            "Stop als de bedoelde aanbieder of geschiktheid onduidelijk is en vraag de betreffende aanbieder of spelerontwikkelaar welke aanmelding past. Kies geen ander bedrijf, verwijder geen huishoudelijke tv-aanbieder en deel geen wachtwoorden om dit scherm te passeren. Behoud opgeslagen spelerinstellingen. Een systeemaanmelding koopt geen spelerlicentie en maakt geen nieuwe Geo IPTV-bestelling; controleer die staten bij de werkelijke verkoper voordat je opnieuw betaalt."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "pt": {
+      "title": "Acesso ao Geo IPTV: leia o menu Provedor de TV da Apple TV",
+      "excerpt": "Separe Provedor de TV da Apple TV e acesso ao reprodutor Geo IPTV. Não há confirmação de inclusão ou parceria; preserve contas e configuração.",
+      "seo_title": "Acesso ao Geo IPTV: leia o menu Provedor de TV da Apple TV",
+      "seo_description": "Separe Provedor de TV da Apple TV e acesso ao reprodutor Geo IPTV. Não há confirmação de inclusão ou parceria; preserve contas e configuração.",
+      "sections": [
+        {
+          "heading": "Identifique a tela exata de acesso",
+          "paragraphs": [
+            "A verificação das opções de acesso ao Geo IPTV começa pela tela exata. O menu do sistema Provedor de TV da Apple TV 4K e os campos de conta de um reprodutor instalado são interfaces diferentes. Anote a versão do software e o nome do app antes de inserir dados. Uma lista vazia ou desconhecida não demonstra que o plano venceu. Este artigo não confirma a presença do Geo IPTV na lista da Apple."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leia a função dos provedores compatíveis",
+          "paragraphs": [
+            "O guia da Apple descreve o início de sessão único para apps compatíveis usando uma conta participante de TV paga por cabo ou satélite. O caminho documentado é Ajustes, Perfis e Contas, Provedor de TV, depois Iniciar Sessão e selecionar o provedor correspondente. Não é um campo genérico para endereço de playlist nem credenciais de qualquer reprodutor. Nomes e disponibilidade podem variar conforme software e região. Leia o provedor exibido e use apenas uma conta elegível para essa função."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Guia da Apple TV para início de sessão único",
+              "url": "https://support.apple.com/en-mide/guide/tv/atvb1f4f617c/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Separe a conta e o pedido",
+          "paragraphs": [
+            "Se o provedor pretendido ou a elegibilidade não estiverem claros, pare e pergunte ao provedor relevante ou ao desenvolvedor do reprodutor qual acesso se aplica. Não escolha uma empresa sem relação, não remova o provedor da casa e não compartilhe senhas para passar pela tela. Preserve a configuração salva. Entrar no sistema não compra uma licença do reprodutor nem cria um pedido Geo IPTV; verifique esses estados com o vendedor real antes de pagar novamente."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ru": {
+      "title": "Вход в Geo IPTV: проверьте меню «Телепровайдер» на Apple TV",
+      "excerpt": "Отличайте меню телепровайдера Apple TV от входа в плеер Geo IPTV. Включение в список или партнёрство не подтверждено; сохраните учётные записи и настройки.",
+      "seo_title": "Вход в Geo IPTV: проверьте меню «Телепровайдер» на Apple TV",
+      "seo_description": "Отличайте меню телепровайдера Apple TV от входа в плеер Geo IPTV. Включение в список или партнёрство не подтверждено; сохраните учётные записи и настройки.",
+      "sections": [
+        {
+          "heading": "Определите точный экран входа",
+          "paragraphs": [
+            "Проверка вариантов входа в Geo IPTV начинается с конкретного экрана. Системное меню «Телепровайдер» на Apple TV 4K и поля учётной записи установленного плеера — разные интерфейсы. До ввода данных запишите версию ПО и название приложения. Пустой или незнакомый список не доказывает истечение тарифа. Эта статья не подтверждает наличие Geo IPTV в списке Apple."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Прочитайте условия функции поддерживаемых провайдеров",
+          "paragraphs": [
+            "Руководство Apple описывает единый вход в поддерживаемые приложения через участвующую учётную запись платного кабельного или спутникового телевидения. Указанный путь: «Настройки», «Профили и учётные записи», «Телепровайдер», затем «Войти» и выбор соответствующего провайдера. Это не универсальное поле для адреса плейлиста или произвольных данных плеера. Названия и доступность зависят от ПО и региона. Прочитайте показанное название и используйте только учётную запись, подходящую для этой функции."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Руководство Apple TV по единому входу",
+              "url": "https://support.apple.com/en-mide/guide/tv/atvb1f4f617c/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Разделяйте учётную запись и заказ",
+          "paragraphs": [
+            "Если нужный провайдер или право использования неясны, остановитесь и уточните способ входа у соответствующего провайдера или разработчика плеера. Не выбирайте постороннюю компанию, не удаляйте домашнего телепровайдера и не передавайте пароли ради обхода экрана. Сохраните настройки плеера. Системный вход не покупает лицензию плеера и не создаёт новый заказ Geo IPTV; перед повторной оплатой проверьте эти состояния у фактического продавца."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ur": {
+      "title": "Geo IPTV میں داخلے کے اختیارات: Apple TV کا ٹی وی فراہم کنندہ مینو دیکھیں",
+      "excerpt": "Apple TV کے ٹی وی فراہم کنندہ مینو کو Geo IPTV پلیئر کے لاگ اِن سے الگ سمجھیں۔ فہرست میں شمولیت یا شراکت کی تصدیق نہیں؛ اکاؤنٹ اور ترتیب محفوظ رکھیں۔",
+      "seo_title": "Geo IPTV میں داخلے کے اختیارات: Apple TV کا ٹی وی فراہم کنندہ مینو دیکھیں",
+      "seo_description": "Apple TV کے ٹی وی فراہم کنندہ مینو کو Geo IPTV پلیئر کے لاگ اِن سے الگ سمجھیں۔ فہرست میں شمولیت یا شراکت کی تصدیق نہیں؛ اکاؤنٹ اور ترتیب محفوظ رکھیں۔",
+      "sections": [
+        {
+          "heading": "داخلے کی اصل اسکرین پہچانیں",
+          "paragraphs": [
+            "Geo IPTV میں داخلے کے اختیارات کی جانچ اصل اسکرین سے شروع ہوتی ہے۔ Apple TV 4K کا نظامی ٹی وی فراہم کنندہ مینو اور نصب پلیئر کے اکاؤنٹ خانے الگ طریقے ہیں۔ کچھ درج کرنے سے پہلے سافٹ ویئر ورژن اور ایپ کا نام لکھیں۔ خالی یا غیر مانوس فہرست سے پلان کی میعاد ختم ہونا ثابت نہیں ہوتا۔ یہ مضمون Apple کی فہرست میں Geo IPTV کی موجودگی کی تصدیق نہیں کرتا۔"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "متعلقہ فراہم کنندگان کی خصوصیت پڑھیں",
+          "paragraphs": [
+            "Apple کی رہنمائی متعلقہ کیبل یا سیٹلائٹ کی ادا شدہ ٹی وی سروس کے اکاؤنٹ سے معاون ایپس میں یک بار داخلہ بیان کرتی ہے۔ درج راستہ ترتیبات، پروفائلز اور اکاؤنٹس، ٹی وی فراہم کنندہ، پھر داخلہ اور متعلقہ فراہم کنندہ کا انتخاب ہے۔ یہ کسی بھی پلے لسٹ پتے یا پلیئر کی لاگ اِن معلومات کا عمومی خانہ نہیں۔ نام اور دستیابی سافٹ ویئر اور علاقے کے مطابق بدل سکتے ہیں۔ دکھایا گیا فراہم کنندہ پڑھیں اور صرف اس خصوصیت کے لیے اہل اکاؤنٹ استعمال کریں۔"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple TV کی یک بار داخلے کی رہنمائی",
+              "url": "https://support.apple.com/en-mide/guide/tv/atvb1f4f617c/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "اکاؤنٹ اور آرڈر الگ رکھیں",
+          "paragraphs": [
+            "متعلقہ فراہم کنندہ یا اہلیت واضح نہ ہو تو رکیں اور اسی فراہم کنندہ یا پلیئر ڈویلپر سے درست طریقہ پوچھیں۔ اسکرین سے آگے بڑھنے کے لیے نہ غیر متعلقہ کمپنی چنیں، نہ گھر کا ٹی وی فراہم کنندہ ہٹائیں، اور نہ پاس ورڈ شیئر کریں۔ پلیئر کی محفوظ ترتیب برقرار رکھیں۔ نظام میں داخلہ پلیئر کا لائسنس نہیں خریدتا اور نہ نیا Geo IPTV آرڈر بناتا ہے؛ دوبارہ ادائیگی سے پہلے اصل فروخت کنندہ سے ان حالتوں کی تصدیق کریں۔"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ar": {
+      "title": "خيارات تسجيل الدخول إلى Geo IPTV: اقرأ قائمة موفر التلفزيون في Apple TV",
+      "excerpt": "افصل قائمة موفر التلفزيون في Apple TV عن دخول مشغل Geo IPTV. لا تأكيد للإدراج أو الشراكة؛ حافظ على الحسابات والإعدادات المحفوظة.",
+      "seo_title": "خيارات تسجيل الدخول إلى Geo IPTV: اقرأ قائمة موفر التلفزيون في Apple TV",
+      "seo_description": "افصل قائمة موفر التلفزيون في Apple TV عن دخول مشغل Geo IPTV. لا تأكيد للإدراج أو الشراكة؛ حافظ على الحسابات والإعدادات المحفوظة.",
+      "sections": [
+        {
+          "heading": "حدّد شاشة تسجيل الدخول بدقة",
+          "paragraphs": [
+            "تبدأ مراجعة خيارات الدخول إلى Geo IPTV بتحديد الشاشة نفسها. تختلف قائمة موفر التلفزيون في نظام Apple TV 4K عن حقول حساب المشغل المثبت. دوّن إصدار البرنامج واسم التطبيق قبل إدخال أي شيء. لا تثبت قائمة فارغة أو غير مألوفة انتهاء الخطة. لا تؤكد هذه المقالة ظهور Geo IPTV في قائمة Apple."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "اقرأ ميزة موفري الخدمة المدعومين",
+          "paragraphs": [
+            "يصف دليل Apple تسجيل الدخول الموحّد للتطبيقات المدعومة باستخدام حساب مؤهل لدى خدمة تلفزيون مدفوعة مشاركة عبر الكابل أو الأقمار الصناعية. المسار الموثق هو الإعدادات، ثم الملفات الشخصية والحسابات، ثم موفر التلفزيون، ثم تسجيل الدخول واختيار الموفر المعني. ليس هذا حقلًا عامًا لعنوان قائمة تشغيل أو بيانات أي مشغل. قد تختلف الأسماء والتوفر حسب البرنامج والمنطقة. اقرأ اسم الموفر المعروض واستخدم حسابًا مؤهلًا لهذه الميزة فقط."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "دليل Apple TV لتسجيل الدخول الموحّد",
+              "url": "https://support.apple.com/en-mide/guide/tv/atvb1f4f617c/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "افصل الحساب عن الطلب",
+          "paragraphs": [
+            "إذا لم يتضح الموفر المقصود أو الاستحقاق، فتوقف واسأل الموفر المعني أو مطور المشغل عن طريقة الدخول المناسبة. لا تختر شركة غير ذات صلة، ولا تزل موفر تلفزيون المنزل، ولا تشارك كلمات المرور لتجاوز الشاشة. حافظ على إعداد المشغل المحفوظ. لا يشتري دخول النظام ترخيص المشغل ولا ينشئ طلب Geo IPTV جديدًا؛ تحقق من الحالتين لدى البائع الفعلي قبل تكرار الدفع."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "hi": {
+      "title": "Geo IPTV में साइन इन के विकल्प: Apple TV का टीवी प्रदाता मेनू पढ़ें",
+      "excerpt": "Apple TV के टीवी प्रदाता मेनू को Geo IPTV प्लेयर के लॉगिन से अलग समझें। सूची में मौजूदगी या साझेदारी की पुष्टि नहीं है; खाते और सेटिंग सुरक्षित रखें।",
+      "seo_title": "Geo IPTV में साइन इन के विकल्प: Apple TV का टीवी प्रदाता मेनू पढ़ें",
+      "seo_description": "Apple TV के टीवी प्रदाता मेनू को Geo IPTV प्लेयर के लॉगिन से अलग समझें। सूची में मौजूदगी या साझेदारी की पुष्टि नहीं है; खाते और सेटिंग सुरक्षित रखें।",
+      "sections": [
+        {
+          "heading": "साइन इन की सही स्क्रीन पहचानें",
+          "paragraphs": [
+            "Geo IPTV में साइन इन के विकल्पों की जाँच सही स्क्रीन से शुरू होती है। Apple TV 4K का सिस्टम टीवी प्रदाता मेनू और स्थापित प्लेयर के खाता खाने अलग इंटरफ़ेस हैं। कुछ भरने से पहले सॉफ़्टवेयर संस्करण और ऐप का नाम लिखें। खाली या अपरिचित सूची से प्लान समाप्त होना साबित नहीं होता। यह लेख Apple की सूची में Geo IPTV की मौजूदगी की पुष्टि नहीं करता।"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "समर्थित प्रदाताओं की सुविधा पढ़ें",
+          "paragraphs": [
+            "Apple की गाइड भाग लेने वाली केबल या सैटेलाइट की सशुल्क टीवी सेवा के खाते से समर्थित ऐप में एकल साइन इन बताती है। दर्ज रास्ता सेटिंग, प्रोफ़ाइल और खाते, टीवी प्रदाता, फिर साइन इन और संबंधित प्रदाता का चयन है। यह किसी भी प्लेलिस्ट पते या प्लेयर के लॉगिन विवरण का सामान्य खाना नहीं है। नाम और उपलब्धता सॉफ़्टवेयर तथा क्षेत्र के अनुसार बदल सकते हैं। दिखाया गया प्रदाता पढ़ें और केवल इस सुविधा के योग्य खाते का उपयोग करें।"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "एकल साइन इन की Apple TV गाइड",
+              "url": "https://support.apple.com/en-mide/guide/tv/atvb1f4f617c/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "खाते और ऑर्डर को अलग रखें",
+          "paragraphs": [
+            "संबंधित प्रदाता या योग्यता स्पष्ट न हो तो रुकें और उस प्रदाता या प्लेयर डेवलपर से सही तरीका पूछें। स्क्रीन पार करने के लिए न असंबंधित कंपनी चुनें, न घर का टीवी प्रदाता हटाएँ और न पासवर्ड साझा करें। प्लेयर की सहेजी सेटिंग बनाए रखें। सिस्टम में साइन इन प्लेयर लाइसेंस नहीं खरीदता और न नया Geo IPTV ऑर्डर बनाता है; फिर भुगतान करने से पहले वास्तविक विक्रेता से इन स्थितियों की पुष्टि करें।"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "label": "Apple TV single sign-on guide",
+      "url": "https://support.apple.com/en-mide/guide/tv/atvb1f4f617c/tvos"
+    }
+  ]
+}

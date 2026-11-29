@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "site_key": "iptvsubscription",
+  "publishing_date": "2026-11-29",
+  "topic": "Identify desktop Chrome caret browsing on a public IPTV Subscription plan page separately from editable fields, provider terms and recorded Opplex or Filex order/setup state.",
+  "primary_keyword": "IPTV Subscription text cursor",
+  "slug": "iptvsubscription-chrome-caret-browsing-and-public-page-text-cursor",
+  "translations": {
+    "en": {
+      "title": "IPTV Subscription text cursor: recognise Chrome caret browsing",
+      "excerpt": "Identify Chrome’s page-navigation cursor separately from editable fields and changed plan text. Compare only a public paragraph and preserve useful accessibility preferences.",
+      "seo_title": "IPTV Subscription text cursor: recognise Chrome caret browsing",
+      "seo_description": "Identify Chrome’s page-navigation cursor separately from editable fields and changed plan text. Compare only a public paragraph and preserve useful accessibility preferences.",
+      "sections": [
+        {
+          "heading": "Start with an ordinary public paragraph",
+          "paragraphs": [
+            "An IPTV Subscription text cursor check starts on a verified public plan page, not an account or checkout form. Note whether a blinking insertion-style marker appears inside ordinary page text while you navigate with the keyboard. A navigation cursor is different from an editable field, a changed offer or an order confirmation. Do not type private details just to test the display."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Read the existing accessibility preference",
+          "paragraphs": [
+            "Google calls this feature caret browsing. In desktop Chrome, open More, Settings, then Accessibility and read Navigate pages with a text cursor. It allows keyboard navigation, selection and link activation on web pages. Record the existing preference before any owner-approved comparison in one harmless public paragraph. Keep useful accessibility support; do not switch it off simply because the marker looks unfamiliar. Menu wording can vary."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Accessibility Help",
+              "url": "https://support.google.com/accessibility/answer/10129654?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Keep text selection and the order separate",
+          "paragraphs": [
+            "If the owner changes the preference for that comparison, restore the earlier choice afterwards. Selecting text does not edit the website or reserve a price. Confirm the actual Opplex or Filex provider, duration and recorded order/setup state separately. Player licence costs are distinct, and an unstated Filex connection allowance needs confirmation. Do not repeat payment, submit a form or erase player data merely to investigate the cursor."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "es": {
+      "title": "Cursor de texto de IPTV Subscription: reconoce la navegación por cursor en Chrome",
+      "excerpt": "Distingue el cursor de navegación de Chrome de los campos editables y los cambios de un plan. Compara solo un párrafo público y conserva las ayudas de accesibilidad útiles.",
+      "seo_title": "Cursor de texto de IPTV Subscription: reconoce la navegación por cursor en Chrome",
+      "seo_description": "Distingue el cursor de navegación de Chrome de los campos editables y los cambios de un plan. Compara solo un párrafo público y conserva las ayudas de accesibilidad útiles.",
+      "sections": [
+        {
+          "heading": "Empieza por un párrafo público normal",
+          "paragraphs": [
+            "La revisión del cursor de texto de IPTV Subscription empieza en una página pública de planes cuya dirección has verificado, no en un formulario de cuenta o pago. Observa si aparece un marcador intermitente dentro del texto normal al navegar con el teclado. Un cursor de navegación no es un campo editable, una oferta modificada ni la confirmación de un pedido. No escribas datos privados solo para probar la pantalla."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lee la preferencia de accesibilidad actual",
+          "paragraphs": [
+            "Google llama a esta función navegación por cursor. En Chrome para ordenador, abre Más, Configuración y Accesibilidad, y consulta Navegar por páginas con un cursor de texto. Permite navegar, seleccionar y activar enlaces mediante el teclado. Anota la preferencia antes de una comparación autorizada por el propietario en un párrafo público inofensivo. Conserva la accesibilidad útil; no la desactives solo porque el marcador resulte desconocido. Los nombres del menú pueden variar."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Ayuda de Accesibilidad de Google",
+              "url": "https://support.google.com/accessibility/answer/10129654?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Separa la selección de texto del pedido",
+          "paragraphs": [
+            "Si el propietario cambia la preferencia para comparar, restaura después la elección anterior. Seleccionar texto no edita el sitio ni reserva un precio. Confirma por separado el proveedor real, Opplex o Filex, la duración y el estado registrado del pedido y la configuración. El coste de la licencia del reproductor es independiente y un límite de conexiones de Filex no indicado necesita confirmación. No repitas el pago, no envíes formularios ni borres datos del reproductor solo para investigar el cursor."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "fr": {
+      "title": "Curseur de texte IPTV Subscription : reconnaître la navigation au clavier dans Chrome",
+      "excerpt": "Distinguez le curseur de navigation de Chrome des champs modifiables et des changements de forfait. Comparez un paragraphe public et préservez les aides d’accessibilité utiles.",
+      "seo_title": "Curseur de texte IPTV Subscription : reconnaître la navigation au clavier dans Chrome",
+      "seo_description": "Distinguez le curseur de navigation de Chrome des champs modifiables et des changements de forfait. Comparez un paragraphe public et préservez les aides d’accessibilité utiles.",
+      "sections": [
+        {
+          "heading": "Commencer par un paragraphe public ordinaire",
+          "paragraphs": [
+            "La vérification du curseur de texte IPTV Subscription commence sur une page publique de forfaits dont l’adresse a été vérifiée, sans utiliser de formulaire de compte ou de paiement. Notez si un repère clignotant apparaît dans le texte ordinaire pendant la navigation au clavier. Ce curseur n’est ni un champ modifiable, ni une offre modifiée, ni une confirmation de commande. Ne saisissez pas de données privées pour tester l’affichage."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lire la préférence d’accessibilité existante",
+          "paragraphs": [
+            "Google appelle cette fonction la navigation au curseur. Dans Chrome sur ordinateur, ouvrez Plus, Paramètres, puis Accessibilité et consultez Naviguer sur les pages à l’aide d’un curseur de texte. Elle permet de naviguer, sélectionner et activer des liens au clavier. Notez le réglage avant une comparaison autorisée par le propriétaire dans un paragraphe public sans risque. Préservez les aides utiles ; ne les désactivez pas parce que le repère paraît inhabituel. Les libellés peuvent varier."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Aide Accessibilité Google",
+              "url": "https://support.google.com/accessibility/answer/10129654?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Séparer la sélection du texte et la commande",
+          "paragraphs": [
+            "Si le propriétaire change ce réglage pour comparer, rétablissez ensuite son choix initial. Sélectionner du texte ne modifie pas le site et ne réserve aucun prix. Vérifiez séparément le fournisseur réel Opplex ou Filex, la durée et l’état enregistré de la commande et de la configuration. La licence du lecteur a un coût distinct et une limite de connexions Filex non précisée doit être confirmée. Ne payez pas de nouveau, n’envoyez pas de formulaire et n’effacez pas les données du lecteur pour examiner ce curseur."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "it": {
+      "title": "Cursore di testo IPTV Subscription: riconosci la navigazione con cursore in Chrome",
+      "excerpt": "Distingui il cursore di navigazione di Chrome dai campi modificabili e dai cambiamenti del piano. Confronta solo un paragrafo pubblico e conserva le funzioni di accessibilità utili.",
+      "seo_title": "Cursore di testo IPTV Subscription: riconosci la navigazione con cursore in Chrome",
+      "seo_description": "Distingui il cursore di navigazione di Chrome dai campi modificabili e dai cambiamenti del piano. Confronta solo un paragrafo pubblico e conserva le funzioni di accessibilità utili.",
+      "sections": [
+        {
+          "heading": "Parti da un normale paragrafo pubblico",
+          "paragraphs": [
+            "Il controllo del cursore di testo IPTV Subscription parte da una pagina pubblica dei piani con indirizzo verificato, non da un modulo dell’account o di pagamento. Nota se nel testo normale compare un indicatore lampeggiante mentre navighi con la tastiera. Un cursore di navigazione è diverso da un campo modificabile, un’offerta cambiata o una conferma d’ordine. Non digitare dati privati solo per provare la schermata."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leggi la preferenza di accessibilità esistente",
+          "paragraphs": [
+            "Google chiama questa funzione navigazione con cursore. In Chrome per computer apri Altro, Impostazioni, quindi Accessibilità e consulta Naviga nelle pagine con un cursore di testo. Permette navigazione, selezione e attivazione dei link da tastiera. Annota la preferenza prima di un confronto approvato dal proprietario in un paragrafo pubblico innocuo. Mantieni gli aiuti utili; non disattivarli solo perché l’indicatore sembra insolito. Le etichette dei menu possono variare."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Guida all’accessibilità di Google",
+              "url": "https://support.google.com/accessibility/answer/10129654?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Separa la selezione del testo dall’ordine",
+          "paragraphs": [
+            "Se il proprietario cambia la preferenza per il confronto, ripristina poi la scelta precedente. Selezionare testo non modifica il sito e non riserva un prezzo. Conferma separatamente il vero fornitore Opplex o Filex, la durata e lo stato registrato di ordine e configurazione. Il costo della licenza del lettore è distinto e un limite di connessioni Filex non dichiarato richiede conferma. Non ripetere il pagamento, non inviare moduli e non cancellare i dati del lettore soltanto per esaminare il cursore."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "nl": {
+      "title": "Tekstcursor bij IPTV Subscription: herken cursornavigatie in Chrome",
+      "excerpt": "Onderscheid de navigatiecursor van Chrome van bewerkbare velden en gewijzigde abonnementstekst. Vergelijk alleen een openbare alinea en behoud nuttige toegankelijkheidsvoorkeuren.",
+      "seo_title": "Tekstcursor bij IPTV Subscription: herken cursornavigatie in Chrome",
+      "seo_description": "Onderscheid de navigatiecursor van Chrome van bewerkbare velden en gewijzigde abonnementstekst. Vergelijk alleen een openbare alinea en behoud nuttige toegankelijkheidsvoorkeuren.",
+      "sections": [
+        {
+          "heading": "Begin bij een gewone openbare alinea",
+          "paragraphs": [
+            "Een controle van de tekstcursor bij IPTV Subscription begint op een openbare abonnementspagina met een gecontroleerd adres, niet in een account- of betaalformulier. Kijk of er tijdens toetsenbordnavigatie een knipperend invoegachtig teken in gewone tekst verschijnt. Een navigatiecursor verschilt van een bewerkbaar veld, een gewijzigde aanbieding of een orderbevestiging. Typ geen privégegevens om alleen de weergave te testen."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lees de bestaande toegankelijkheidsvoorkeur",
+          "paragraphs": [
+            "Google noemt deze functie cursornavigatie. Open in Chrome op een computer Meer, Instellingen en Toegankelijkheid en bekijk Door pagina’s navigeren met een tekstcursor. Hiermee kun je met het toetsenbord navigeren, selecteren en links activeren. Noteer de voorkeur vóór een door de eigenaar goedgekeurde vergelijking in een onschuldige openbare alinea. Behoud nuttige toegankelijkheid; schakel die niet uit omdat de cursor onbekend lijkt. Menunamen kunnen verschillen."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Toegankelijkheidshulp van Google",
+              "url": "https://support.google.com/accessibility/answer/10129654?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Houd tekstselectie en bestelling gescheiden",
+          "paragraphs": [
+            "Als de eigenaar de voorkeur voor deze vergelijking wijzigt, herstel dan daarna de eerdere keuze. Tekst selecteren bewerkt de website niet en reserveert geen prijs. Controleer de werkelijke aanbieder Opplex of Filex, looptijd en vastgelegde bestel- en instelstatus apart. Een spelerlicentie heeft afzonderlijke kosten en een niet vermelde Filex-verbindingslimiet moet worden bevestigd. Betaal niet opnieuw, verstuur geen formulier en wis geen spelergegevens om alleen de cursor te onderzoeken."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "pt": {
+      "title": "Cursor de texto na IPTV Subscription: reconheça a navegação por cursor no Chrome",
+      "excerpt": "Distinga o cursor de navegação do Chrome dos campos editáveis e de alterações no plano. Compare apenas um parágrafo público e preserve os recursos úteis de acessibilidade.",
+      "seo_title": "Cursor de texto na IPTV Subscription: reconheça a navegação por cursor no Chrome",
+      "seo_description": "Distinga o cursor de navegação do Chrome dos campos editáveis e de alterações no plano. Compare apenas um parágrafo público e preserve os recursos úteis de acessibilidade.",
+      "sections": [
+        {
+          "heading": "Comece por um parágrafo público comum",
+          "paragraphs": [
+            "A verificação do cursor de texto na IPTV Subscription começa numa página pública de planos com endereço confirmado, não num formulário de conta ou pagamento. Observe se aparece um marcador intermitente no texto comum ao navegar com o teclado. Um cursor de navegação é diferente de um campo editável, uma oferta alterada ou uma confirmação de pedido. Não digite dados privados apenas para testar a apresentação."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leia a preferência de acessibilidade atual",
+          "paragraphs": [
+            "O Google chama este recurso de navegação por cursor. No Chrome para computador, abra Mais, Definições ou Configurações, depois Acessibilidade e consulte Navegar nas páginas com um cursor de texto. Permite navegar, selecionar e ativar ligações pelo teclado. Anote a preferência antes de uma comparação aprovada pelo proprietário num parágrafo público inofensivo. Preserve a acessibilidade útil; não a desligue só porque o marcador parece estranho. Os nomes dos menus podem variar."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Ajuda de Acessibilidade do Google",
+              "url": "https://support.google.com/accessibility/answer/10129654?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Separe a seleção de texto do pedido",
+          "paragraphs": [
+            "Se o proprietário alterar a preferência para comparar, restaure depois a escolha anterior. Selecionar texto não modifica o site nem reserva um preço. Confirme separadamente o fornecedor real Opplex ou Filex, a duração e o estado registado do pedido e da configuração. A licença do leitor tem custo distinto, e um limite de ligações Filex não indicado exige confirmação. Não repita o pagamento, não envie formulários nem apague dados do leitor apenas para investigar o cursor."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ru": {
+      "title": "Текстовый курсор IPTV Subscription: распознайте навигацию в Chrome",
+      "excerpt": "Отличайте курсор навигации Chrome от редактируемых полей и изменений тарифа. Сравнивайте только открытый абзац и сохраняйте полезные специальные возможности.",
+      "seo_title": "Текстовый курсор IPTV Subscription: распознайте навигацию в Chrome",
+      "seo_description": "Отличайте курсор навигации Chrome от редактируемых полей и изменений тарифа. Сравнивайте только открытый абзац и сохраняйте полезные специальные возможности.",
+      "sections": [
+        {
+          "heading": "Начните с обычного открытого абзаца",
+          "paragraphs": [
+            "Проверку текстового курсора IPTV Subscription начинайте на открытой странице тарифов с проверенным адресом, а не в форме аккаунта или оплаты. Отметьте, появляется ли в обычном тексте мигающий указатель при навигации с клавиатуры. Такой курсор отличается от редактируемого поля, изменённого предложения или подтверждения заказа. Не вводите личные данные только ради проверки отображения."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Прочитайте текущую настройку специальных возможностей",
+          "paragraphs": [
+            "Google называет эту функцию навигацией с текстовым курсором. В Chrome на компьютере откройте меню «Ещё», «Настройки», затем «Специальные возможности» и найдите навигацию по страницам с текстовым курсором. Она позволяет перемещаться, выделять текст и открывать ссылки с клавиатуры. Запишите настройку до разрешённого владельцем сравнения на безобидном открытом абзаце. Сохраняйте полезные специальные возможности; не отключайте их лишь из-за непривычного указателя. Названия меню могут отличаться."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Справка Google по специальным возможностям",
+              "url": "https://support.google.com/accessibility/answer/10129654?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Разделяйте выделение текста и состояние заказа",
+          "paragraphs": [
+            "Если владелец меняет настройку для сравнения, затем восстановите прежний выбор. Выделение текста не редактирует сайт и не закрепляет цену. Отдельно проверьте фактического поставщика Opplex или Filex, срок и записанное состояние заказа и настройки. Лицензия плеера оплачивается отдельно, а неуказанный лимит подключений Filex требует подтверждения. Не платите повторно, не отправляйте формы и не стирайте данные плеера только ради проверки курсора."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ur": {
+      "title": "IPTV Subscription کا متنی کرسر: Chrome کی کرسر نیویگیشن پہچانیں",
+      "excerpt": "Chrome کے صفحے پر چلنے والے کرسر کو قابل ترمیم خانے اور پلان کی تبدیلی سے الگ پہچانیں۔ صرف عوامی پیراگراف کا موازنہ کریں اور مفید رسائی کی ترجیحات برقرار رکھیں۔",
+      "seo_title": "IPTV Subscription کا متنی کرسر: Chrome کی کرسر نیویگیشن پہچانیں",
+      "seo_description": "Chrome کے صفحے پر چلنے والے کرسر کو قابل ترمیم خانے اور پلان کی تبدیلی سے الگ پہچانیں۔ صرف عوامی پیراگراف کا موازنہ کریں اور مفید رسائی کی ترجیحات برقرار رکھیں۔",
+      "sections": [
+        {
+          "heading": "عام عوامی پیراگراف سے شروع کریں",
+          "paragraphs": [
+            "IPTV Subscription کے متنی کرسر کی جانچ تصدیق شدہ عوامی پلان صفحے پر شروع کریں، اکاؤنٹ یا ادائیگی کے فارم میں نہیں۔ نوٹ کریں کہ کی بورڈ سے چلتے وقت عام متن میں ٹمٹماتا نشان نظر آتا ہے یا نہیں۔ نیویگیشن کا کرسر، قابل ترمیم خانے، بدلی ہوئی پیشکش یا آرڈر کی تصدیق سے الگ چیز ہے۔ محض ظاہری جانچ کے لیے نجی معلومات مت لکھیں۔"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "موجودہ رسائی کی ترجیح پڑھیں",
+          "paragraphs": [
+            "Google اسے کرسر کے ذریعے نیویگیشن کہتا ہے۔ کمپیوٹر کے Chrome میں مزید، ترتیبات، پھر رسائی کھولیں اور متنی کرسر سے صفحات پر چلنے کا اختیار دیکھیں۔ اس سے کی بورڈ کے ذریعے چلنا، متن منتخب کرنا اور روابط کھولنا ممکن ہوتا ہے۔ مالک کی اجازت سے کسی بے ضرر عوامی پیراگراف میں موازنہ کرنے سے پہلے موجودہ انتخاب لکھیں۔ مفید رسائی برقرار رکھیں؛ صرف نشان اجنبی لگنے پر اسے بند نہ کریں۔ مینو کے الفاظ مختلف ہو سکتے ہیں۔"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google کی رسائی کی رہنمائی",
+              "url": "https://support.google.com/accessibility/answer/10129654?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "متن کا انتخاب اور آرڈر الگ رکھیں",
+          "paragraphs": [
+            "مالک موازنے کے لیے ترجیح بدلے تو بعد میں پچھلا انتخاب بحال کریں۔ متن منتخب کرنے سے ویب سائٹ تبدیل نہیں ہوتی اور قیمت محفوظ نہیں ہوتی۔ اصل Opplex یا Filex فراہم کنندہ، مدت اور درج شدہ آرڈر و سیٹ اپ کی حالت الگ تصدیق کریں۔ پلیئر لائسنس کی قیمت الگ ہے؛ Filex کی غیر درج شدہ کنکشن حد کی تصدیق چاہیے۔ صرف کرسر جانچنے کے لیے نہ دوبارہ ادائیگی کریں، نہ فارم بھیجیں، اور نہ پلیئر کا ڈیٹا مٹائیں۔"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ar": {
+      "title": "مؤشر النص في IPTV Subscription: تعرّف على تصفح Chrome بالمؤشر",
+      "excerpt": "ميّز مؤشر التنقل في Chrome عن الحقول القابلة للتحرير وتغيّر الخطة. قارن فقرة عامة فقط وحافظ على تفضيلات تسهيل الاستخدام المفيدة.",
+      "seo_title": "مؤشر النص في IPTV Subscription: تعرّف على تصفح Chrome بالمؤشر",
+      "seo_description": "ميّز مؤشر التنقل في Chrome عن الحقول القابلة للتحرير وتغيّر الخطة. قارن فقرة عامة فقط وحافظ على تفضيلات تسهيل الاستخدام المفيدة.",
+      "sections": [
+        {
+          "heading": "ابدأ بفقرة عامة عادية",
+          "paragraphs": [
+            "ابدأ فحص مؤشر النص في IPTV Subscription من صفحة خطط عامة تحققت من عنوانها، لا من نموذج الحساب أو الدفع. لاحظ هل تظهر علامة وامضة داخل النص العادي أثناء التنقل بلوحة المفاتيح. مؤشر التنقل مختلف عن حقل قابل للتحرير أو عرض تغيّر أو تأكيد طلب. لا تكتب بيانات خاصة لمجرد اختبار طريقة العرض."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "اقرأ تفضيل تسهيل الاستخدام الحالي",
+          "paragraphs": [
+            "تسمّي Google هذه الميزة التصفح بمؤشر النص. في Chrome على الكمبيوتر افتح المزيد ثم الإعدادات ثم تسهيل الاستخدام، واقرأ خيار التنقل في الصفحات باستخدام مؤشر نص. يتيح التنقل والتحديد وتفعيل الروابط بلوحة المفاتيح. سجّل التفضيل الحالي قبل مقارنة يوافق عليها المالك داخل فقرة عامة غير حساسة. حافظ على وسائل المساعدة المفيدة؛ لا توقفها لمجرد أن العلامة غير مألوفة. قد تختلف أسماء القوائم."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "مساعدة Google بشأن تسهيل الاستخدام",
+              "url": "https://support.google.com/accessibility/answer/10129654?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "افصل تحديد النص عن حالة الطلب",
+          "paragraphs": [
+            "إذا غيّر المالك التفضيل للمقارنة، فأعد الاختيار السابق بعدها. تحديد النص لا يعدّل الموقع ولا يحجز سعراً. تحقّق بشكل منفصل من المزوّد الفعلي Opplex أو Filex والمدة وحالة الطلب والإعداد المسجلة. تكلفة ترخيص المشغّل منفصلة، وأي حد غير مذكور لاتصالات Filex يحتاج إلى تأكيد. لا تكرر الدفع، ولا ترسل نموذجاً، ولا تمسح بيانات المشغّل لمجرد فحص المؤشر."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "hi": {
+      "title": "IPTV Subscription का टेक्स्ट कर्सर: Chrome में कर्सर से नेविगेशन पहचानें",
+      "excerpt": "Chrome के नेविगेशन कर्सर को संपादन वाले फ़ील्ड और प्लान में बदलाव से अलग पहचानें। केवल सार्वजनिक अनुच्छेद की तुलना करें और उपयोगी सुलभता पसंद बनाए रखें।",
+      "seo_title": "IPTV Subscription का टेक्स्ट कर्सर: Chrome में कर्सर से नेविगेशन पहचानें",
+      "seo_description": "Chrome के नेविगेशन कर्सर को संपादन वाले फ़ील्ड और प्लान में बदलाव से अलग पहचानें। केवल सार्वजनिक अनुच्छेद की तुलना करें और उपयोगी सुलभता पसंद बनाए रखें।",
+      "sections": [
+        {
+          "heading": "साधारण सार्वजनिक अनुच्छेद से शुरू करें",
+          "paragraphs": [
+            "IPTV Subscription के टेक्स्ट कर्सर की जाँच सत्यापित सार्वजनिक प्लान पेज पर शुरू करें, खाते या भुगतान के फ़ॉर्म में नहीं। लिखें कि कीबोर्ड से नेविगेशन के दौरान सामान्य पाठ में टिमटिमाता निशान दिखता है या नहीं। नेविगेशन कर्सर, संपादन योग्य फ़ील्ड, बदला हुआ ऑफ़र और ऑर्डर की पुष्टि अलग चीज़ें हैं। केवल दृश्य जाँच के लिए निजी जानकारी न लिखें।"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "मौजूदा सुलभता पसंद पढ़ें",
+          "paragraphs": [
+            "Google इसे टेक्स्ट कर्सर से नेविगेशन कहता है। कंप्यूटर के Chrome में ज़्यादा, सेटिंग और फिर सुलभता खोलें तथा टेक्स्ट कर्सर से पेज पर नेविगेट करने का विकल्प देखें। इससे कीबोर्ड से चलना, पाठ चुनना और लिंक खोलना संभव होता है। मालिक की मंजूरी से किसी हानिरहित सार्वजनिक अनुच्छेद की तुलना करने से पहले मौजूदा पसंद लिखें। उपयोगी सुलभता बनाए रखें; केवल निशान अपरिचित लगने पर उसे बंद न करें। मेनू के शब्द अलग हो सकते हैं।"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google सुलभता सहायता",
+              "url": "https://support.google.com/accessibility/answer/10129654?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "पाठ चुनने और ऑर्डर को अलग रखें",
+          "paragraphs": [
+            "मालिक तुलना के लिए पसंद बदले तो बाद में पुराना चुनाव बहाल करें। पाठ चुनने से वेबसाइट संपादित नहीं होती और कीमत सुरक्षित नहीं होती। वास्तविक Opplex या Filex प्रदाता, अवधि और दर्ज ऑर्डर तथा सेटअप स्थिति अलग सत्यापित करें। प्लेयर लाइसेंस की लागत अलग है; Filex की अनकही कनेक्शन सीमा की पुष्टि चाहिए। केवल कर्सर जाँचने के लिए न दोबारा भुगतान करें, न फ़ॉर्म भेजें और न ही प्लेयर का डेटा मिटाएँ।"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "label": "Google Accessibility Help",
+      "url": "https://support.google.com/accessibility/answer/10129654?hl=en"
+    }
+  ]
+}
