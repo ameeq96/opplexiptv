@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "site_key": "getiptv",
+  "publishing_date": "2026-11-30",
+  "topic": "Compare Google streaming frame-rate matching for motion judder while separating display preferences, player support and Get IPTV plan access.",
+  "primary_keyword": "Get IPTV frame-rate matching",
+  "slug": "getiptv-google-streaming-frame-rate-matching-and-motion",
+  "translations": {
+    "en": {
+      "title": "Get IPTV frame-rate matching: compare motion without changing the plan",
+      "excerpt": "Read the Google streaming device’s frame-rate option before changing several picture controls. Keep motion observations separate from network pauses and access.",
+      "seo_title": "Get IPTV frame-rate matching: compare motion without changing the plan",
+      "seo_description": "Read the Google streaming device’s frame-rate option before changing several picture controls. Keep motion observations separate from network pauses and access.",
+      "sections": [
+        {
+          "heading": "Describe motion precisely",
+          "paragraphs": [
+            "A Get IPTV frame-rate matching check begins with the symptom. Does a moving scene appear uneven while playback continues, or does the player repeatedly stop to load? Record the streaming device, television, player and software versions. Those observations describe different behaviours; neither alone establishes a service-wide outage. Use an existing permitted clip and avoid changing multiple settings before recording the original result."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Locate the documented display option",
+          "paragraphs": [
+            "Google lists Match content frame rate under All settings, Display and Sound for Google TV Streamer and Chromecast with Google TV. Available choices depend on the television’s features. This option concerns matching the source’s frame rate, not increasing the original resolution or proving that every player supports the same behaviour. Read the choices actually available on the connected equipment."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chromecast/answer/10117046?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Compare one preference and preserve access",
+          "paragraphs": [
+            "If the owner agrees, record the original preference, change only frame-rate matching and compare the same clip. Restore the previous value if unhelpful; leave HDR, resolution and other settings unchanged. Note the result without private media addresses. A display comparison does not confirm an Opplex or Filex order or completed setup. Check the actual provider and duration separately; player licence costs may be separate. Filex connection allowances remain unconfirmed. Do not reset the device or buy another plan merely to investigate motion timing."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "es": {
+      "title": "Sincronización de fotogramas de Get IPTV: compara el movimiento sin cambiar el plan",
+      "excerpt": "Lee la opción de fotogramas del dispositivo Google antes de tocar varios controles. Separa el movimiento irregular de pausas de red y problemas de acceso.",
+      "seo_title": "Sincronización de fotogramas de Get IPTV: compara el movimiento sin cambiar el plan",
+      "seo_description": "Lee la opción de fotogramas del dispositivo Google antes de tocar varios controles. Separa el movimiento irregular de pausas de red y problemas de acceso.",
+      "sections": [
+        {
+          "heading": "Describe el movimiento con precisión",
+          "paragraphs": [
+            "La revisión de sincronización de fotogramas de Get IPTV empieza por el síntoma. ¿Una escena en movimiento parece irregular aunque continúa, o el reproductor se detiene para cargar? Anota dispositivo, televisor, reproductor y versiones. Son comportamientos distintos; ninguno demuestra por sí solo una caída general. Usa un vídeo permitido existente y registra el resultado original antes de cambiar varias opciones."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Localiza la opción documentada",
+          "paragraphs": [
+            "Google incluye Ajustar frecuencia de fotogramas del contenido en Todos los ajustes, Pantalla y sonido de Google TV Streamer y Chromecast con Google TV. Las opciones dependen del televisor. El control adapta la frecuencia de la fuente; no aumenta la resolución original ni demuestra compatibilidad idéntica en todos los reproductores. Lee las opciones reales del equipo conectado."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chromecast/answer/10117046?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Compara una preferencia y conserva el acceso",
+          "paragraphs": [
+            "Con permiso del propietario, anota el ajuste inicial y cambia solo la sincronización para comparar el mismo vídeo. Restáuralo si no ayuda y conserva HDR, resolución y demás ajustes. Anota el resultado sin direcciones privadas. La comparación no confirma un pedido Opplex o Filex ni su configuración. Revisa proveedor y duración aparte; la licencia del reproductor puede costar por separado. Las conexiones de Filex siguen sin confirmarse. Investigar el movimiento no requiere restablecer el dispositivo ni comprar otro plan."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "fr": {
+      "title": "Cadence d’images Get IPTV : comparer le mouvement sans changer d’offre",
+      "excerpt": "Lisez l’option de cadence du lecteur Google avant de toucher plusieurs réglages. Distinguez mouvement irrégulier, pauses réseau et accès au service.",
+      "seo_title": "Cadence d’images Get IPTV : comparer le mouvement sans changer d’offre",
+      "seo_description": "Lisez l’option de cadence du lecteur Google avant de toucher plusieurs réglages. Distinguez mouvement irrégulier, pauses réseau et accès au service.",
+      "sections": [
+        {
+          "heading": "Décrire précisément le mouvement",
+          "paragraphs": [
+            "La vérification de cadence d’images Get IPTV commence par le symptôme. Une scène semble-t-elle saccadée tout en continuant, ou le lecteur s’arrête-t-il pour charger ? Notez l’appareil, le téléviseur, le lecteur et leurs versions. Ces comportements diffèrent ; aucun ne prouve seul une panne générale. Utilisez un extrait déjà autorisé et notez le résultat initial avant de modifier plusieurs paramètres."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Trouver l’option documentée",
+          "paragraphs": [
+            "Google présente Adapter la fréquence d’images du contenu dans Tous les paramètres, Affichage et son sur Google TV Streamer et Chromecast avec Google TV. Les choix dépendent des fonctions du téléviseur. Cette option adapte la cadence à la source ; elle n’augmente pas la résolution d’origine et ne prouve pas une prise en charge identique par tous les lecteurs. Lisez les options réellement présentes sur le matériel connecté."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chromecast/answer/10117046?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Comparer un réglage en préservant l’accès",
+          "paragraphs": [
+            "Avec l’accord du propriétaire, notez la préférence initiale et ne modifiez que cette adaptation pour comparer le même extrait. Rétablissez-la si elle est inutile ; conservez HDR, résolution et autres paramètres. Notez le résultat sans adresses privées. Cette comparaison ne confirme ni commande Opplex ou Filex ni configuration achevée. Vérifiez fournisseur et durée à part ; la licence du lecteur peut coûter séparément. Les connexions Filex restent non confirmées. N’effectuez ni réinitialisation ni nouvel achat pour examiner seulement le mouvement."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "it": {
+      "title": "Frequenza fotogrammi Get IPTV: confronta il movimento senza cambiare piano",
+      "excerpt": "Leggi l’opzione del dispositivo Google prima di modificare più controlli. Distingui movimento irregolare, pause della rete e accesso al servizio.",
+      "seo_title": "Frequenza fotogrammi Get IPTV: confronta il movimento senza cambiare piano",
+      "seo_description": "Leggi l’opzione del dispositivo Google prima di modificare più controlli. Distingui movimento irregolare, pause della rete e accesso al servizio.",
+      "sections": [
+        {
+          "heading": "Descrivi il movimento con precisione",
+          "paragraphs": [
+            "La verifica della frequenza fotogrammi Get IPTV parte dal sintomo. Una scena appare irregolare ma continua, oppure il lettore si ferma per caricare? Annota dispositivo, televisore, lettore e versioni. Sono comportamenti diversi; nessuno dimostra da solo un disservizio generale. Usa un filmato già consentito e registra il risultato iniziale prima di modificare più impostazioni."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Trova l’opzione documentata",
+          "paragraphs": [
+            "Google elenca Adatta frequenza fotogrammi dei contenuti in Tutte le impostazioni, Display e audio su Google TV Streamer e Chromecast con Google TV. Le scelte dipendono dalle funzioni del televisore. L’opzione adatta la frequenza alla sorgente; non aumenta la risoluzione originale né dimostra un supporto identico in ogni lettore. Leggi le opzioni realmente disponibili sull’attrezzatura collegata."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chromecast/answer/10117046?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Confronta una preferenza preservando l’accesso",
+          "paragraphs": [
+            "Con il consenso del proprietario, annota l’impostazione originale e cambia solo l’adattamento per confrontare lo stesso filmato. Ripristinala se non aiuta; lascia invariati HDR, risoluzione e altri controlli. Registra il risultato senza indirizzi privati. Il confronto non conferma un ordine Opplex o Filex né la configurazione completata. Verifica separatamente fornitore e durata; la licenza del lettore può costare a parte. Le connessioni Filex restano non confermate. Non ripristinare il dispositivo né acquistare un altro piano soltanto per esaminare il movimento."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "nl": {
+      "title": "Get IPTV-beeldfrequentie afstemmen: vergelijk beweging zonder ander plan",
+      "excerpt": "Lees de beeldfrequentieoptie van het Google-apparaat voordat je meerdere instellingen wijzigt. Onderscheid onregelmatige beweging, netwerkpauzes en toegang.",
+      "seo_title": "Get IPTV-beeldfrequentie afstemmen: vergelijk beweging zonder ander plan",
+      "seo_description": "Lees de beeldfrequentieoptie van het Google-apparaat voordat je meerdere instellingen wijzigt. Onderscheid onregelmatige beweging, netwerkpauzes en toegang.",
+      "sections": [
+        {
+          "heading": "Beschrijf de beweging nauwkeurig",
+          "paragraphs": [
+            "Een controle van Get IPTV-beeldfrequentie begint bij het verschijnsel. Beweegt een scène onregelmatig terwijl het afspelen doorgaat, of stopt de speler steeds om te laden? Noteer streamingapparaat, televisie, speler en softwareversies. Dit zijn verschillende gedragingen; geen van beide bewijst op zichzelf een algemene storing. Gebruik een bestaand toegestaan fragment en noteer het oorspronkelijke resultaat voordat je meerdere instellingen verandert."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Zoek de beschreven beeldoptie",
+          "paragraphs": [
+            "Google vermeldt Contentframesnelheid matchen onder Alle instellingen, Scherm en geluid voor Google TV Streamer en Chromecast met Google TV. De keuzes hangen af van televisiefuncties. Deze optie stemt de beeldfrequentie af op de bron; zij verhoogt de oorspronkelijke resolutie niet en bewijst geen gelijke ondersteuning door iedere speler. Lees de opties die op de aangesloten apparatuur beschikbaar zijn."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chromecast/answer/10117046?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Vergelijk één voorkeur en behoud toegang",
+          "paragraphs": [
+            "Noteer met toestemming van de eigenaar de oorspronkelijke voorkeur en verander alleen deze afstemming bij hetzelfde fragment. Herstel die als het niet helpt; laat HDR, resolutie en andere instellingen staan. Noteer het resultaat zonder privémedia-adressen. Een beeldvergelijking bevestigt geen Opplex- of Filex-bestelling of voltooide installatie. Controleer aanbieder en looptijd apart; de spelerlicentie kan afzonderlijk kosten. Filex-verbindingslimieten blijven onbevestigd. Reset niets en koop geen extra plan alleen om bewegingstiming te onderzoeken."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "pt": {
+      "title": "Frequência de imagem Get IPTV: compare movimento sem mudar de plano",
+      "excerpt": "Leia a opção do aparelho Google antes de alterar vários controlos. Distinga movimento irregular, pausas de rede e acesso ao serviço.",
+      "seo_title": "Frequência de imagem Get IPTV: compare movimento sem mudar de plano",
+      "seo_description": "Leia a opção do aparelho Google antes de alterar vários controlos. Distinga movimento irregular, pausas de rede e acesso ao serviço.",
+      "sections": [
+        {
+          "heading": "Descreva o movimento com precisão",
+          "paragraphs": [
+            "A verificação da frequência de imagem Get IPTV começa pelo sintoma. Uma cena parece irregular enquanto continua, ou o leitor para repetidamente para carregar? Anote aparelho, televisor, leitor e versões. São comportamentos diferentes; nenhum prova, por si só, uma falha geral. Use um vídeo já permitido e registe o resultado original antes de alterar várias definições."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Localize a opção documentada",
+          "paragraphs": [
+            "A Google apresenta Corresponder à frequência de imagem do conteúdo em Todas as definições, Ecrã e som no Google TV Streamer e Chromecast com Google TV. As escolhas dependem das funções do televisor. A opção adapta a frequência à fonte; não aumenta a resolução original nem prova suporte igual em todos os leitores. Leia as escolhas realmente disponíveis no equipamento ligado."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chromecast/answer/10117046?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Compare uma preferência e preserve o acesso",
+          "paragraphs": [
+            "Com autorização do proprietário, registe a opção inicial e altere apenas essa adaptação para comparar o mesmo vídeo. Restaure-a se não ajudar; mantenha HDR, resolução e outros controlos. Registe o resultado sem endereços privados. A comparação não confirma uma encomenda Opplex ou Filex nem configuração concluída. Verifique fornecedor e duração separadamente; a licença do leitor pode ter custo à parte. As ligações Filex continuam sem confirmação. Não reponha o aparelho nem compre outro plano apenas para investigar o movimento."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ru": {
+      "title": "Частота кадров Get IPTV: сравните движение без смены плана",
+      "excerpt": "Изучите настройку частоты кадров устройства Google до изменения других параметров. Отличайте неровное движение от сетевых остановок и проблем доступа.",
+      "seo_title": "Частота кадров Get IPTV: сравните движение без смены плана",
+      "seo_description": "Изучите настройку частоты кадров устройства Google до изменения других параметров. Отличайте неровное движение от сетевых остановок и проблем доступа.",
+      "sections": [
+        {
+          "heading": "Точно опишите движение",
+          "paragraphs": [
+            "Проверка частоты кадров Get IPTV начинается с симптома. Движение выглядит неровным, но воспроизведение продолжается, или проигрыватель постоянно останавливается для загрузки? Запишите устройство, телевизор, проигрыватель и версии системы. Это разные проявления; ни одно само по себе не доказывает общий сбой сервиса. Используйте уже разрешённый фрагмент и запишите исходный результат до изменения нескольких параметров."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Найдите описанную настройку",
+          "paragraphs": [
+            "Google указывает согласование частоты кадров контента в разделе всех настроек экрана и звука Google TV Streamer и Chromecast с Google TV. Выбор зависит от возможностей телевизора. Параметр согласует частоту с источником; он не повышает исходное разрешение и не доказывает одинаковую поддержку всеми проигрывателями. Изучите варианты на подключённом оборудовании."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chromecast/answer/10117046?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Сравните один параметр и сохраните доступ",
+          "paragraphs": [
+            "С согласия владельца запишите исходное значение и измените только согласование частоты для того же фрагмента. Верните прежнее значение, если пользы нет; оставьте HDR, разрешение и остальные настройки без изменений. Запишите результат без частных медиаадресов. Сравнение не подтверждает заказ Opplex или Filex либо завершение настройки. Отдельно проверьте поставщика и срок; лицензия проигрывателя может оплачиваться отдельно. Лимиты подключений Filex не подтверждены. Не сбрасывайте устройство и не покупайте другой план только ради проверки движения."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ur": {
+      "title": "Get IPTV میں فریم ریٹ کی مطابقت: پلان بدلے بغیر حرکت کا موازنہ",
+      "excerpt": "متعدد تصویری ترتیبات بدلنے سے پہلے Google آلے کا فریم ریٹ اختیار پڑھیں۔ حرکت کے فرق کو نیٹ ورک کے وقفوں اور رسائی سے الگ رکھیں۔",
+      "seo_title": "Get IPTV میں فریم ریٹ کی مطابقت: پلان بدلے بغیر حرکت کا موازنہ",
+      "seo_description": "متعدد تصویری ترتیبات بدلنے سے پہلے Google آلے کا فریم ریٹ اختیار پڑھیں۔ حرکت کے فرق کو نیٹ ورک کے وقفوں اور رسائی سے الگ رکھیں۔",
+      "sections": [
+        {
+          "heading": "حرکت واضح طور پر بیان کریں",
+          "paragraphs": [
+            "Get IPTV میں فریم ریٹ کی مطابقت کی جانچ علامت سے شروع ہوتی ہے۔ کیا منظر کی حرکت ناہموار ہے مگر ویڈیو چلتی رہتی ہے، یا پلیئر بار بار لوڈ کرنے کے لیے رک جاتا ہے؟ اسٹریمنگ آلہ، ٹی وی، پلیئر اور نظام کے ورژن لکھیں۔ یہ مختلف رویے ہیں؛ ان میں سے کوئی اکیلا پوری سروس کی بندش ثابت نہیں کرتا۔ پہلے سے مجاز کلپ استعمال کریں اور متعدد ترتیبات بدلنے سے پہلے اصل نتیجہ لکھیں۔"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "دستاویزی اختیار تلاش کریں",
+          "paragraphs": [
+            "Google TV Streamer اور Google TV والے Chromecast میں Google تمام ترتیبات، ڈسپلے اور آواز کے تحت مواد سے فریم ریٹ ملانے کا اختیار بیان کرتا ہے۔ دستیاب انتخاب ٹی وی کی خصوصیات پر منحصر ہیں۔ یہ ماخذ سے فریم کی رفتار ملاتا ہے؛ اصل ریزولوشن نہیں بڑھاتا اور ہر پلیئر میں یکساں تعاون ثابت نہیں کرتا۔ منسلک آلات پر موجود اصل اختیارات پڑھیں۔"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chromecast/answer/10117046?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "ایک ترجیح بدلیں، رسائی محفوظ رکھیں",
+          "paragraphs": [
+            "مالک کی رضامندی سے اصل انتخاب لکھیں، صرف فریم ریٹ کی مطابقت بدلیں اور اسی کلپ کا موازنہ کریں۔ فائدہ نہ ہو تو سابقہ قدر بحال کریں؛ HDR، ریزولوشن اور دوسری ترتیبات نہ بدلیں۔ نجی میڈیا پتے دیے بغیر نتیجہ لکھیں۔ تصویری موازنہ Opplex یا Filex آرڈر یا مکمل ترتیب کی تصدیق نہیں۔ اصل فراہم کنندہ اور مدت الگ دیکھیں؛ پلیئر لائسنس کا خرچ الگ ہو سکتا ہے۔ Filex کے کنکشن کی اجازت غیر تصدیق شدہ ہے۔ صرف حرکت جانچنے کے لیے آلہ ری سیٹ یا دوسرا پلان نہ خریدیں۔"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ar": {
+      "title": "مطابقة معدل الإطارات في Get IPTV: قارن الحركة دون تغيير الخطة",
+      "excerpt": "اقرأ خيار معدل الإطارات في جهاز Google قبل تعديل عدة ضوابط. افصل ملاحظات الحركة عن توقف الشبكة وعن الوصول إلى الخدمة.",
+      "seo_title": "مطابقة معدل الإطارات في Get IPTV: قارن الحركة دون تغيير الخطة",
+      "seo_description": "اقرأ خيار معدل الإطارات في جهاز Google قبل تعديل عدة ضوابط. افصل ملاحظات الحركة عن توقف الشبكة وعن الوصول إلى الخدمة.",
+      "sections": [
+        {
+          "heading": "صف الحركة بدقة",
+          "paragraphs": [
+            "يبدأ فحص مطابقة معدل الإطارات في Get IPTV بالعَرَض. هل تبدو الحركة غير منتظمة مع استمرار التشغيل، أم يتوقف المشغل مراراً للتحميل؟ سجّل جهاز البث والتلفاز والمشغل وإصدارات النظام. هذه سلوكيات مختلفة؛ ولا يثبت أي منها وحده انقطاع الخدمة بالكامل. استخدم مقطعاً مسموحاً موجوداً وسجّل النتيجة الأصلية قبل تغيير عدة إعدادات."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "اعثر على الخيار الموثق",
+          "paragraphs": [
+            "تدرج Google مطابقة معدل إطارات المحتوى ضمن جميع الإعدادات، العرض والصوت لجهازي Google TV Streamer وChromecast مع Google TV. تعتمد الخيارات على ميزات التلفاز. يطابق الخيار معدل المصدر؛ ولا يرفع دقته الأصلية أو يثبت دعم كل مشغل للسلوك نفسه. اقرأ الخيارات الفعلية المتاحة على المعدات المتصلة."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chromecast/answer/10117046?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "قارن تفضيلاً واحداً واحفظ الوصول",
+          "paragraphs": [
+            "بموافقة المالك، سجّل التفضيل الأصلي وغيّر مطابقة الإطارات وحدها وقارن المقطع نفسه. أعد القيمة السابقة إن لم تفد؛ اترك HDR والدقة وسائر الإعدادات كما هي. سجّل النتيجة دون عناوين وسائط خاصة. المقارنة لا تؤكد طلب Opplex أو Filex أو اكتمال الإعداد. تحقق من المزود والمدة بصورة منفصلة؛ قد تكون رخصة المشغل بتكلفة إضافية. حدود اتصالات Filex غير مؤكدة. لا تعد ضبط الجهاز ولا تشتر خطة أخرى لمجرد فحص توقيت الحركة."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "hi": {
+      "title": "Get IPTV में फ़्रेम दर मिलान: प्लान बदले बिना गति की तुलना करें",
+      "excerpt": "कई चित्र नियंत्रण बदलने से पहले Google उपकरण का फ़्रेम दर विकल्प पढ़ें। गति की समस्या को नेटवर्क विराम और पहुँच से अलग रखें।",
+      "seo_title": "Get IPTV में फ़्रेम दर मिलान: प्लान बदले बिना गति की तुलना करें",
+      "seo_description": "कई चित्र नियंत्रण बदलने से पहले Google उपकरण का फ़्रेम दर विकल्प पढ़ें। गति की समस्या को नेटवर्क विराम और पहुँच से अलग रखें।",
+      "sections": [
+        {
+          "heading": "गति का सही वर्णन करें",
+          "paragraphs": [
+            "Get IPTV में फ़्रेम दर मिलान की जाँच लक्षण से शुरू होती है। क्या दृश्य की गति असमान लगती है मगर वीडियो चलता रहता है, या प्लेयर बार-बार लोड करने को रुकता है? स्ट्रीमिंग उपकरण, टीवी, प्लेयर और सॉफ़्टवेयर संस्करण लिखें। ये अलग व्यवहार हैं; कोई भी अकेला पूरी सेवा बंद होने का प्रमाण नहीं है। पहले से अनुमत क्लिप लें और कई सेटिंग बदलने से पहले मूल परिणाम लिखें।"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "दस्तावेज़ में बताया विकल्प खोजें",
+          "paragraphs": [
+            "Google, Google TV Streamer और Google TV वाले Chromecast में सभी सेटिंग, डिस्प्ले और ध्वनि के अंतर्गत सामग्री की फ़्रेम दर से मिलान बताता है। उपलब्ध विकल्प टीवी की सुविधाओं पर निर्भर हैं। यह स्रोत की फ़्रेम दर मिलाता है; मूल रिज़ॉल्यूशन नहीं बढ़ाता और हर प्लेयर में समान समर्थन सिद्ध नहीं करता। जुड़े उपकरण पर वास्तव में मौजूद विकल्प पढ़ें।"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chromecast/answer/10117046?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "एक प्राथमिकता बदलें और पहुँच बचाएँ",
+          "paragraphs": [
+            "मालिक की सहमति से मूल विकल्प लिखें, केवल फ़्रेम दर मिलान बदलें और उसी क्लिप की तुलना करें। मदद न मिले तो पिछला मान बहाल करें; HDR, रिज़ॉल्यूशन और अन्य सेटिंग न बदलें। निजी मीडिया पते दिए बिना परिणाम लिखें। चित्र की तुलना Opplex या Filex ऑर्डर या पूरे सेटअप की पुष्टि नहीं है। वास्तविक प्रदाता और अवधि अलग जाँचें; प्लेयर लाइसेंस का शुल्क अलग हो सकता है। Filex की कनेक्शन अनुमति पुष्टि की गई नहीं है। केवल गति जाँचने के लिए उपकरण रीसेट न करें और दूसरा प्लान न खरीदें।"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "label": "Google Support",
+      "url": "https://support.google.com/chromecast/answer/10117046?hl=en"
+    }
+  ]
+}

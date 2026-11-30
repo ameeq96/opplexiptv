@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "site_key": "geo",
+  "publishing_date": "2026-11-30",
+  "topic": "Separate Apple TV menu appearance from programme picture settings when preparing a Geo IPTV support note.",
+  "primary_keyword": "Geo IPTV menu appearance",
+  "slug": "geo-apple-tv-light-dark-automatic-menu-appearance",
+  "translations": {
+    "en": {
+      "title": "Geo IPTV menu appearance: understand Apple TV light and dark backgrounds",
+      "excerpt": "Check Apple TV appearance before treating a different menu background as a video fault. Keep picture controls and saved player access separate.",
+      "seo_title": "Geo IPTV menu appearance: understand Apple TV light and dark backgrounds",
+      "seo_description": "Check Apple TV appearance before treating a different menu background as a video fault. Keep picture controls and saved player access separate.",
+      "sections": [
+        {
+          "heading": "Identify what changed",
+          "paragraphs": [
+            "A Geo IPTV menu appearance question should describe where the change appears. Are system menus brighter while the programme picture looks the same? Note the Apple TV model, software version and selected player. A background change alone does not establish a provider outage, a different subscription or a problem with the video source. Keep the owner’s existing accessibility preferences in mind."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Read the appearance choices",
+          "paragraphs": [
+            "Apple documents Light, Dark and Automatic under Settings, General, Appearance on Apple TV 4K. Automatic changes menu appearance between daytime and nighttime. Availability and labels can depend on software, hardware and region. This control concerns backgrounds and menus; do not treat it as a replacement for investigating programme brightness, colour or HDR. Read the installed device’s choices before making a comparison."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-mide/guide/tv/atvb46af4f11/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Keep the comparison reversible",
+          "paragraphs": [
+            "With the owner’s agreement, record the original choice and compare one appearance option on the same menu. Restore it if the change is unhelpful. Leave picture calibration and saved player details alone. If the issue is inside one app, record that distinction rather than assuming every screen follows the system preference. Share the menu name and result without account details; a reset, player reinstall or repeat order is unnecessary merely to compare backgrounds."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "es": {
+      "title": "Apariencia de menús de Geo IPTV: fondos claros y oscuros en Apple TV",
+      "excerpt": "Comprueba la apariencia de Apple TV antes de considerar un fondo distinto como fallo de vídeo. Separa los controles de imagen del acceso guardado.",
+      "seo_title": "Apariencia de menús de Geo IPTV: fondos claros y oscuros en Apple TV",
+      "seo_description": "Comprueba la apariencia de Apple TV antes de considerar un fondo distinto como fallo de vídeo. Separa los controles de imagen del acceso guardado.",
+      "sections": [
+        {
+          "heading": "Identifica qué cambió",
+          "paragraphs": [
+            "Una consulta sobre la apariencia de menús de Geo IPTV debe indicar dónde aparece el cambio. ¿Los menús del sistema son más claros mientras el programa se ve igual? Anota el modelo de Apple TV, la versión del sistema y el reproductor elegido. Un fondo diferente no demuestra una caída del proveedor, otra suscripción ni un fallo de la fuente. Respeta las preferencias de accesibilidad del propietario."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lee las opciones de apariencia",
+          "paragraphs": [
+            "Apple documenta las opciones Claro, Oscuro y Automático en Ajustes, General, Apariencia de Apple TV 4K. Automático cambia la apariencia de los menús entre el día y la noche. La disponibilidad y los nombres dependen del sistema, equipo y región. Este control afecta a fondos y menús; no sustituye la investigación del brillo, color o HDR del programa. Lee las opciones del dispositivo instalado antes de comparar."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-mide/guide/tv/atvb46af4f11/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Haz una comparación reversible",
+          "paragraphs": [
+            "Con permiso del propietario, anota la opción original y compara una sola en el mismo menú. Restáurala si no ayuda. Conserva la calibración de imagen y los datos guardados del reproductor. Si el problema aparece dentro de una aplicación, anótalo sin suponer que todas las pantallas siguen el ajuste del sistema. Comparte el nombre del menú y el resultado sin datos de cuenta; comparar fondos no requiere reiniciar de fábrica, reinstalar ni repetir el pedido."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "fr": {
+      "title": "Apparence des menus Geo IPTV : fonds clairs et sombres sur Apple TV",
+      "excerpt": "Vérifiez l’apparence d’Apple TV avant de confondre un fond différent avec une panne vidéo. Séparez les réglages d’image et les accès enregistrés.",
+      "seo_title": "Apparence des menus Geo IPTV : fonds clairs et sombres sur Apple TV",
+      "seo_description": "Vérifiez l’apparence d’Apple TV avant de confondre un fond différent avec une panne vidéo. Séparez les réglages d’image et les accès enregistrés.",
+      "sections": [
+        {
+          "heading": "Décrire le changement",
+          "paragraphs": [
+            "Une question sur l’apparence des menus Geo IPTV doit préciser où le changement apparaît. Les menus système sont-ils plus clairs alors que le programme reste identique ? Notez le modèle Apple TV, la version du système et le lecteur choisi. Un changement de fond ne prouve ni une panne du fournisseur, ni un autre abonnement, ni un défaut de la source. Respectez les préférences d’accessibilité du propriétaire."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lire les choix proposés",
+          "paragraphs": [
+            "Apple décrit les modes Clair, Sombre et Automatique dans Réglages, Général, Apparence sur Apple TV 4K. Automatique adapte les menus au jour et à la nuit. La disponibilité et les intitulés dépendent du logiciel, du matériel et de la région. Cette commande concerne les fonds et les menus ; elle ne remplace pas l’examen de la luminosité, des couleurs ou du HDR du programme. Consultez les choix de l’appareil installé avant toute comparaison."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-mide/guide/tv/atvb46af4f11/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Garder une comparaison réversible",
+          "paragraphs": [
+            "Avec l’accord du propriétaire, notez le choix initial et comparez une seule option sur le même menu. Rétablissez-la si elle est inutile. Conservez l’étalonnage et les accès enregistrés du lecteur. Si le problème concerne une application, précisez-le au lieu de supposer que chaque écran suit le système. Partagez le nom du menu et le résultat sans données de compte ; comparer les fonds ne nécessite ni réinitialisation, ni réinstallation, ni nouvelle commande."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "it": {
+      "title": "Aspetto dei menu Geo IPTV: sfondi chiari e scuri su Apple TV",
+      "excerpt": "Controlla l’aspetto di Apple TV prima di considerare uno sfondo diverso un guasto video. Separa regolazioni dell’immagine e accesso salvato.",
+      "seo_title": "Aspetto dei menu Geo IPTV: sfondi chiari e scuri su Apple TV",
+      "seo_description": "Controlla l’aspetto di Apple TV prima di considerare uno sfondo diverso un guasto video. Separa regolazioni dell’immagine e accesso salvato.",
+      "sections": [
+        {
+          "heading": "Individua il cambiamento",
+          "paragraphs": [
+            "Una domanda sull’aspetto dei menu Geo IPTV deve precisare dove compare il cambiamento. I menu di sistema sono più chiari mentre il programma resta uguale? Annota modello Apple TV, versione del sistema e lettore scelto. Uno sfondo diverso non dimostra un disservizio del fornitore, un altro abbonamento o un problema della sorgente. Rispetta le preferenze di accessibilità del proprietario."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leggi le opzioni disponibili",
+          "paragraphs": [
+            "Apple documenta Chiaro, Scuro e Automatico in Impostazioni, Generali, Aspetto su Apple TV 4K. Automatico modifica l’aspetto dei menu tra giorno e notte. Disponibilità e nomi dipendono da software, hardware e regione. Il controllo riguarda sfondi e menu; non sostituisce la verifica di luminosità, colori o HDR del programma. Leggi le opzioni del dispositivo installato prima di fare confronti."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-mide/guide/tv/atvb46af4f11/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Mantieni il confronto reversibile",
+          "paragraphs": [
+            "Con il consenso del proprietario, annota la scelta originale e confronta una sola opzione sullo stesso menu. Ripristinala se non aiuta. Lascia invariati calibrazione e dati salvati del lettore. Se il problema appare dentro un’app, segnalalo senza presumere che tutte le schermate seguano il sistema. Condividi nome del menu e risultato senza dati dell’account; confrontare gli sfondi non richiede ripristini, reinstallazioni o un nuovo ordine."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "nl": {
+      "title": "Geo IPTV-menuweergave: lichte en donkere achtergronden op Apple TV",
+      "excerpt": "Controleer de Apple TV-weergave voordat je een andere menuachtergrond als videofout ziet. Houd beeldinstellingen en opgeslagen toegang apart.",
+      "seo_title": "Geo IPTV-menuweergave: lichte en donkere achtergronden op Apple TV",
+      "seo_description": "Controleer de Apple TV-weergave voordat je een andere menuachtergrond als videofout ziet. Houd beeldinstellingen en opgeslagen toegang apart.",
+      "sections": [
+        {
+          "heading": "Beschrijf de verandering",
+          "paragraphs": [
+            "Vermeld bij een vraag over de Geo IPTV-menuweergave waar de verandering zichtbaar is. Zijn systeemmenu’s lichter terwijl het programma hetzelfde blijft? Noteer het Apple TV-model, de softwareversie en de gekozen speler. Een andere achtergrond bewijst geen storing bij de aanbieder, ander abonnement of probleem met de videobron. Houd rekening met de toegankelijkheidsvoorkeuren van de eigenaar."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lees de weergavekeuzes",
+          "paragraphs": [
+            "Apple beschrijft Licht, Donker en Automatisch onder Instellingen, Algemeen, Weergave op Apple TV 4K. Automatisch past menu’s aan tussen dag en nacht. Beschikbaarheid en benamingen kunnen verschillen per software, hardware en regio. Deze instelling betreft achtergronden en menu’s; zij vervangt geen onderzoek naar helderheid, kleur of HDR van het programma. Bekijk eerst de opties op het aanwezige apparaat."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-mide/guide/tv/atvb46af4f11/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Vergelijk op een omkeerbare manier",
+          "paragraphs": [
+            "Noteer met toestemming van de eigenaar de oorspronkelijke keuze en vergelijk één optie in hetzelfde menu. Zet die terug als het niet helpt. Laat beeldkalibratie en opgeslagen spelergegevens ongemoeid. Vermeld wanneer het probleem binnen één app zit; veronderstel niet dat ieder scherm de systeemvoorkeur volgt. Deel menunaam en resultaat zonder accountgegevens. Alleen om achtergronden te vergelijken zijn een fabrieksreset, herinstallatie of nieuwe bestelling niet nodig."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "pt": {
+      "title": "Aparência dos menus Geo IPTV: fundos claros e escuros na Apple TV",
+      "excerpt": "Verifique a aparência da Apple TV antes de tratar um fundo diferente como falha de vídeo. Separe ajustes de imagem e acesso guardado.",
+      "seo_title": "Aparência dos menus Geo IPTV: fundos claros e escuros na Apple TV",
+      "seo_description": "Verifique a aparência da Apple TV antes de tratar um fundo diferente como falha de vídeo. Separe ajustes de imagem e acesso guardado.",
+      "sections": [
+        {
+          "heading": "Identifique o que mudou",
+          "paragraphs": [
+            "Uma dúvida sobre a aparência dos menus Geo IPTV deve indicar onde surge a mudança. Os menus do sistema ficaram mais claros enquanto o programa continua igual? Anote o modelo da Apple TV, a versão do sistema e o leitor escolhido. Um fundo diferente não comprova falha do fornecedor, outra assinatura nem problema na fonte. Respeite as preferências de acessibilidade do proprietário."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leia as opções de aparência",
+          "paragraphs": [
+            "A Apple documenta Claro, Escuro e Automático em Definições, Geral, Aparência na Apple TV 4K. Automático altera os menus entre o dia e a noite. Disponibilidade e nomes podem depender do sistema, equipamento e região. Este controlo diz respeito a fundos e menus; não substitui a investigação do brilho, cor ou HDR do programa. Leia as opções do aparelho instalado antes de comparar."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-mide/guide/tv/atvb46af4f11/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Faça uma comparação reversível",
+          "paragraphs": [
+            "Com autorização do proprietário, registe a escolha original e compare apenas uma opção no mesmo menu. Restaure-a se não ajudar. Preserve a calibração de imagem e os dados guardados do leitor. Se o problema estiver numa aplicação, indique isso sem presumir que todas as páginas seguem o sistema. Partilhe o nome do menu e o resultado sem dados da conta; comparar fundos não exige reposição, reinstalação nem repetição da encomenda."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ru": {
+      "title": "Вид меню Geo IPTV: светлый и тёмный фон на Apple TV",
+      "excerpt": "Проверьте оформление Apple TV, прежде чем считать другой фон меню неисправностью видео. Не смешивайте настройки изображения и сохранённый доступ.",
+      "seo_title": "Вид меню Geo IPTV: светлый и тёмный фон на Apple TV",
+      "seo_description": "Проверьте оформление Apple TV, прежде чем считать другой фон меню неисправностью видео. Не смешивайте настройки изображения и сохранённый доступ.",
+      "sections": [
+        {
+          "heading": "Опишите изменение",
+          "paragraphs": [
+            "Вопрос об оформлении меню Geo IPTV должен уточнять место изменения. Меню системы стало светлее, а изображение передачи осталось прежним? Запишите модель Apple TV, версию системы и выбранный проигрыватель. Изменение фона само по себе не доказывает сбой поставщика, смену подписки или проблему источника видео. Учитывайте предпочтения владельца в настройках универсального доступа."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Прочитайте доступные варианты",
+          "paragraphs": [
+            "Apple описывает светлый, тёмный и автоматический режимы в разделе настроек Apple TV 4K «Основные», «Оформление». Автоматический режим меняет вид меню днём и ночью. Доступность и названия зависят от системы, оборудования и региона. Этот параметр касается фона и меню; он не заменяет проверку яркости, цветов или HDR передачи. Сначала изучите варианты на установленном устройстве."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-mide/guide/tv/atvb46af4f11/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Сравнивайте с возможностью возврата",
+          "paragraphs": [
+            "С согласия владельца запишите исходный вариант и сравните только один параметр в том же меню. Верните прежнее значение, если пользы нет. Не меняйте калибровку и сохранённые данные проигрывателя. Если проблема возникает внутри приложения, отметьте это: не каждый экран обязательно следует настройке системы. Передавайте название меню и результат без данных аккаунта; для сравнения фона не нужны сброс устройства, переустановка или повторный заказ."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ur": {
+      "title": "Geo IPTV کے مینو کی شکل: Apple TV پر ہلکے اور گہرے پس منظر",
+      "excerpt": "مینو کے بدلے ہوئے پس منظر کو ویڈیو کی خرابی سمجھنے سے پہلے Apple TV کی ظاہری ترتیب دیکھیں۔ تصویر اور محفوظ رسائی کی ترتیبات الگ رکھیں۔",
+      "seo_title": "Geo IPTV کے مینو کی شکل: Apple TV پر ہلکے اور گہرے پس منظر",
+      "seo_description": "مینو کے بدلے ہوئے پس منظر کو ویڈیو کی خرابی سمجھنے سے پہلے Apple TV کی ظاہری ترتیب دیکھیں۔ تصویر اور محفوظ رسائی کی ترتیبات الگ رکھیں۔",
+      "sections": [
+        {
+          "heading": "بتائیں تبدیلی کہاں ہے",
+          "paragraphs": [
+            "Geo IPTV کے مینو کی شکل سے متعلق سوال میں واضح کریں کہ فرق کہاں نظر آتا ہے۔ کیا نظام کے مینو روشن ہوئے ہیں مگر پروگرام کی تصویر ویسی ہی ہے؟ Apple TV کا ماڈل، نظام کا ورژن اور منتخب پلیئر لکھیں۔ صرف پس منظر بدلنے سے فراہم کنندہ کی بندش، دوسری سبسکرپشن یا ویڈیو کے ماخذ کی خرابی ثابت نہیں ہوتی۔ مالک کی رسائی آسان بنانے والی موجودہ ترجیحات کا خیال رکھیں۔"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "دستیاب اختیارات پڑھیں",
+          "paragraphs": [
+            "Apple کی ہدایت میں Apple TV 4K کی ترتیبات، عمومی، ظاہری شکل کے اندر ہلکا، گہرا اور خودکار انتخاب بیان ہیں۔ خودکار انتخاب دن اور رات کے لحاظ سے مینو بدلتا ہے۔ دستیابی اور نام نظام، آلے اور خطے کے مطابق مختلف ہو سکتے ہیں۔ یہ اختیار پس منظر اور مینو کے لیے ہے؛ پروگرام کی روشنی، رنگ یا HDR کی جانچ کا متبادل نہیں۔ موازنہ کرنے سے پہلے اپنے آلے کے اختیارات پڑھیں۔"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-mide/guide/tv/atvb46af4f11/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "واپسی کی گنجائش رکھیں",
+          "paragraphs": [
+            "مالک کی رضامندی سے اصل انتخاب لکھیں اور اسی مینو پر صرف ایک اختیار کا موازنہ کریں۔ فائدہ نہ ہو تو سابقہ انتخاب بحال کریں۔ تصویر کی درستی اور پلیئر کی محفوظ معلومات نہ بدلیں۔ اگر مسئلہ صرف ایک ایپ میں ہے تو یہی بات لکھیں؛ ہر صفحے پر نظام کی ترجیح لاگو ہونے کا فرض نہ کریں۔ اکاؤنٹ کی تفصیلات کے بغیر مینو کا نام اور نتیجہ دیں۔ محض پس منظر دیکھنے کے لیے آلہ ری سیٹ، پلیئر دوبارہ نصب یا آرڈر دوبارہ کرنا ضروری نہیں۔"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ar": {
+      "title": "مظهر قوائم Geo IPTV: الخلفيات الفاتحة والداكنة على Apple TV",
+      "excerpt": "تحقق من مظهر Apple TV قبل اعتبار خلفية مختلفة عطلاً في الفيديو. افصل إعدادات الصورة عن بيانات الوصول المحفوظة في المشغل.",
+      "seo_title": "مظهر قوائم Geo IPTV: الخلفيات الفاتحة والداكنة على Apple TV",
+      "seo_description": "تحقق من مظهر Apple TV قبل اعتبار خلفية مختلفة عطلاً في الفيديو. افصل إعدادات الصورة عن بيانات الوصول المحفوظة في المشغل.",
+      "sections": [
+        {
+          "heading": "حدّد موضع التغيير",
+          "paragraphs": [
+            "ينبغي أن يوضح السؤال عن مظهر قوائم Geo IPTV موضع التغيير. هل أصبحت قوائم النظام أفتح بينما صورة البرنامج كما هي؟ سجّل طراز Apple TV وإصدار النظام والمشغل المحدد. تغيير الخلفية وحده لا يثبت انقطاع المزود أو اختلاف الاشتراك أو خللاً في مصدر الفيديو. احترم تفضيلات تسهيلات الاستخدام الحالية للمالك."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "اقرأ خيارات المظهر",
+          "paragraphs": [
+            "توضح Apple خيارات فاتح وداكن وتلقائي ضمن الإعدادات، عام، المظهر على Apple TV 4K. يغير الوضع التلقائي مظهر القوائم بين النهار والليل. قد تختلف الأسماء والإتاحة بحسب النظام والجهاز والمنطقة. يتعلق هذا التحكم بالخلفيات والقوائم؛ ولا يحل محل فحص سطوع البرنامج أو ألوانه أو HDR. اقرأ الخيارات الموجودة على الجهاز قبل المقارنة."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-mide/guide/tv/atvb46af4f11/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "اجعل المقارنة قابلة للتراجع",
+          "paragraphs": [
+            "بموافقة المالك، دوّن الاختيار الأصلي وقارن خياراً واحداً في القائمة نفسها. أعده إذا لم يفد. اترك معايرة الصورة وبيانات المشغل المحفوظة كما هي. إن ظهرت المشكلة داخل تطبيق واحد فسجّل ذلك، ولا تفترض أن كل شاشة تتبع تفضيل النظام. شارك اسم القائمة والنتيجة دون بيانات الحساب؛ مقارنة الخلفيات وحدها لا تستلزم إعادة ضبط الجهاز أو تثبيت المشغل مجدداً أو تكرار الطلب."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "hi": {
+      "title": "Geo IPTV मेनू का रूप: Apple TV पर हल्की और गहरी पृष्ठभूमि",
+      "excerpt": "अलग मेनू पृष्ठभूमि को वीडियो की खराबी मानने से पहले Apple TV का रूप देखें। चित्र नियंत्रण और सहेजी गई पहुँच को अलग रखें।",
+      "seo_title": "Geo IPTV मेनू का रूप: Apple TV पर हल्की और गहरी पृष्ठभूमि",
+      "seo_description": "अलग मेनू पृष्ठभूमि को वीडियो की खराबी मानने से पहले Apple TV का रूप देखें। चित्र नियंत्रण और सहेजी गई पहुँच को अलग रखें।",
+      "sections": [
+        {
+          "heading": "बताएँ बदलाव कहाँ है",
+          "paragraphs": [
+            "Geo IPTV के मेनू के रूप से जुड़े सवाल में बताएँ कि बदलाव कहाँ दिखता है। क्या सिस्टम मेनू हल्का हुआ है जबकि कार्यक्रम का चित्र वैसा ही है? Apple TV का मॉडल, सिस्टम संस्करण और चुना प्लेयर लिखें। केवल पृष्ठभूमि बदलने से प्रदाता की सेवा बंद होना, अलग सदस्यता या वीडियो स्रोत की खराबी साबित नहीं होती। मालिक की मौजूदा सुलभता प्राथमिकताओं का ध्यान रखें।"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "रूप के विकल्प पढ़ें",
+          "paragraphs": [
+            "Apple, Apple TV 4K की सेटिंग्स, सामान्य, रूप में हल्का, गहरा और स्वचालित विकल्प बताता है। स्वचालित विकल्प दिन और रात के अनुसार मेनू बदलता है। उपलब्धता और नाम सॉफ़्टवेयर, उपकरण और क्षेत्र पर निर्भर हो सकते हैं। यह नियंत्रण पृष्ठभूमि और मेनू का है; कार्यक्रम की चमक, रंग या HDR की जाँच का विकल्प नहीं। तुलना से पहले अपने उपकरण के विकल्प पढ़ें।"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-mide/guide/tv/atvb46af4f11/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "तुलना वापस बदल सकें",
+          "paragraphs": [
+            "मालिक की सहमति से मूल विकल्प लिखें और उसी मेनू में केवल एक विकल्प की तुलना करें। मदद न मिले तो पिछला चयन बहाल करें। चित्र का अंशांकन और प्लेयर की सहेजी जानकारी न बदलें। समस्या एक ऐप के भीतर हो तो इसे स्पष्ट लिखें; हर स्क्रीन पर सिस्टम की पसंद लागू होने का अनुमान न लगाएँ। खाते की जानकारी के बिना मेनू का नाम और परिणाम साझा करें। केवल पृष्ठभूमि की तुलना के लिए रीसेट, दोबारा स्थापना या नया ऑर्डर जरूरी नहीं है।"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "label": "Apple Support",
+      "url": "https://support.apple.com/en-mide/guide/tv/atvb46af4f11/tvos"
+    }
+  ]
+}

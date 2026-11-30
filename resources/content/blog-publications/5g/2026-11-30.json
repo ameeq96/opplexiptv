@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "site_key": "5g",
+  "publishing_date": "2026-11-30",
+  "topic": "Distinguish a Pixel Wi-Fi hotspot password from player credentials without weakening network security.",
+  "primary_keyword": "5G Live IPTV hotspot password",
+  "slug": "5g-pixel-hotspot-password-versus-player-login",
+  "translations": {
+    "en": {
+      "title": "5G Live IPTV hotspot password: separate Wi-Fi access from player login",
+      "excerpt": "Identify which password a receiving device requests before changing saved player access. Keep hotspot security enabled and enter network details privately.",
+      "seo_title": "5G Live IPTV hotspot password: separate Wi-Fi access from player login",
+      "seo_description": "Identify which password a receiving device requests before changing saved player access. Keep hotspot security enabled and enter network details privately.",
+      "sections": [
+        {
+          "heading": "Read the requesting screen",
+          "paragraphs": [
+            "A 5G Live IPTV hotspot password question needs the screen name first. A television or other receiver joining a phone’s Wi-Fi network asks for network access; a player’s sign-in screen concerns a different account. Note the phone model, Android version and receiving device. Do not paste service credentials into an unfamiliar Wi-Fi prompt or assume a network password activates an IPTV plan."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Find the owner’s network settings",
+          "paragraphs": [
+            "Google’s Pixel guidance locates Wi-Fi hotspot settings under Network and internet, then Hotspot and tethering. The owner can inspect the hotspot name and password there. Menu labels and supported steps vary by Android version. Confirm the intended network name on the receiver and enter the password privately. Keep password protection enabled; do not publish passwords, connection QR codes or screenshots exposing them."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/pixelphone/answer/2812516?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Keep network and plan limits separate",
+          "paragraphs": [
+            "A carrier may restrict tethering or charge for mobile data. Check those terms before a lengthy viewing session. Network access does not establish player compatibility or provider access, and hotspot client capacity is not a subscription connection allowance. Keep the confirmed 5G Live IPTV limit of one simultaneous connection. Record whether the receiver joined the network without sharing secrets. Reinstalling a player or buying another plan is unnecessary merely to identify the correct network password."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "es": {
+      "title": "Contraseña del punto de acceso de 5G Live IPTV: Wi-Fi y acceso al reproductor",
+      "excerpt": "Identifica qué contraseña pide el receptor antes de cambiar el acceso guardado. Mantén la seguridad del punto de acceso e introduce los datos en privado.",
+      "seo_title": "Contraseña del punto de acceso de 5G Live IPTV: Wi-Fi y acceso al reproductor",
+      "seo_description": "Identifica qué contraseña pide el receptor antes de cambiar el acceso guardado. Mantén la seguridad del punto de acceso e introduce los datos en privado.",
+      "sections": [
+        {
+          "heading": "Lee la pantalla que la solicita",
+          "paragraphs": [
+            "Una pregunta sobre la contraseña del punto de acceso de 5G Live IPTV necesita primero el nombre de la pantalla. Un televisor u otro receptor que se une a la red Wi-Fi del teléfono pide acceso a la red; el inicio de sesión del reproductor pertenece a otra cuenta. Anota modelo del teléfono, versión de Android y receptor. No pegues credenciales del servicio en una petición Wi-Fi desconocida ni supongas que la contraseña activa un plan IPTV."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Busca los ajustes del propietario",
+          "paragraphs": [
+            "La guía de Google para Pixel sitúa el punto de acceso Wi-Fi en Redes e Internet y después Compartir conexión. Allí el propietario puede consultar nombre y contraseña. Los nombres y pasos compatibles varían según Android. Confirma la red correcta en el receptor e introduce la contraseña en privado. Mantén la protección por contraseña; no publiques contraseñas, códigos QR de conexión ni capturas que los revelen."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/pixelphone/answer/2812516?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Separa límites de red y del plan",
+          "paragraphs": [
+            "El operador puede limitar la conexión compartida o cobrar datos móviles. Revisa las condiciones antes de una sesión larga. Acceder a la red no demuestra compatibilidad del reproductor ni acceso del proveedor; la capacidad de dispositivos del punto de acceso no equivale al límite de la suscripción. Respeta una conexión simultánea confirmada para 5G Live IPTV. Anota si el receptor se conectó sin compartir secretos. Identificar la contraseña no requiere reinstalar ni comprar otro plan."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "fr": {
+      "title": "Mot de passe du point d’accès 5G Live IPTV : distinguer Wi-Fi et lecteur",
+      "excerpt": "Identifiez le mot de passe demandé par le récepteur avant de modifier les accès enregistrés. Gardez le réseau protégé et saisissez les données en privé.",
+      "seo_title": "Mot de passe du point d’accès 5G Live IPTV : distinguer Wi-Fi et lecteur",
+      "seo_description": "Identifiez le mot de passe demandé par le récepteur avant de modifier les accès enregistrés. Gardez le réseau protégé et saisissez les données en privé.",
+      "sections": [
+        {
+          "heading": "Lire l’écran demandeur",
+          "paragraphs": [
+            "Une question sur le mot de passe du point d’accès 5G Live IPTV doit d’abord préciser l’écran. Un téléviseur ou autre récepteur rejoignant le Wi-Fi du téléphone demande un accès réseau ; l’écran de connexion du lecteur concerne un autre compte. Notez le modèle du téléphone, la version Android et le récepteur. Ne collez pas les identifiants du service dans une demande Wi-Fi inconnue et ne supposez pas qu’un mot de passe réseau active un abonnement IPTV."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Consulter les réglages du propriétaire",
+          "paragraphs": [
+            "L’aide Google pour Pixel place le point d’accès Wi-Fi dans Réseau et Internet, puis Point d’accès et partage de connexion. Le propriétaire peut y consulter le nom et le mot de passe. Les intitulés et étapes disponibles varient selon Android. Confirmez le réseau voulu sur le récepteur et saisissez le mot de passe en privé. Conservez sa protection ; ne publiez ni mots de passe, ni codes QR de connexion, ni captures les révélant."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/pixelphone/answer/2812516?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Séparer limites réseau et abonnement",
+          "paragraphs": [
+            "L’opérateur peut limiter le partage ou facturer les données mobiles. Vérifiez ces conditions avant une longue séance. L’accès réseau ne prouve ni la compatibilité du lecteur ni l’accès du fournisseur ; la capacité du point d’accès ne définit pas les connexions autorisées de l’abonnement. Respectez l’unique connexion simultanée confirmée de 5G Live IPTV. Notez si le récepteur a rejoint le réseau sans divulguer de secrets. Identifier le mot de passe ne nécessite ni réinstallation ni achat supplémentaire."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "it": {
+      "title": "Password hotspot di 5G Live IPTV: distingui Wi-Fi e accesso al lettore",
+      "excerpt": "Identifica la password richiesta dal ricevitore prima di modificare gli accessi salvati. Mantieni protetto l’hotspot e inserisci i dati in privato.",
+      "seo_title": "Password hotspot di 5G Live IPTV: distingui Wi-Fi e accesso al lettore",
+      "seo_description": "Identifica la password richiesta dal ricevitore prima di modificare gli accessi salvati. Mantieni protetto l’hotspot e inserisci i dati in privato.",
+      "sections": [
+        {
+          "heading": "Leggi la schermata richiedente",
+          "paragraphs": [
+            "Una domanda sulla password hotspot di 5G Live IPTV richiede prima il nome della schermata. Un televisore o altro ricevitore che si collega al Wi-Fi del telefono chiede accesso alla rete; l’accesso del lettore riguarda un account diverso. Annota modello del telefono, versione Android e ricevitore. Non incollare credenziali del servizio in una richiesta Wi-Fi sconosciuta e non presumere che la password di rete attivi un piano IPTV."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Trova le impostazioni del proprietario",
+          "paragraphs": [
+            "La guida Google per Pixel colloca l’hotspot Wi-Fi in Rete e Internet, poi Hotspot e tethering. Il proprietario può consultarvi nome e password. Nomi e passaggi disponibili dipendono dalla versione Android. Conferma sul ricevitore la rete prevista e inserisci la password in privato. Mantieni attiva la protezione; non pubblicare password, codici QR di connessione o schermate che li mostrino."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/pixelphone/answer/2812516?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Separa limiti di rete e del piano",
+          "paragraphs": [
+            "L’operatore può limitare il tethering o addebitare i dati mobili. Controlla le condizioni prima di una visione lunga. L’accesso alla rete non dimostra compatibilità del lettore né accesso del fornitore; la capacità dell’hotspot non coincide con le connessioni dell’abbonamento. Rispetta l’unica connessione simultanea confermata di 5G Live IPTV. Annota se il ricevitore si è collegato senza rivelare segreti. Identificare la password non richiede reinstallazioni o un altro piano."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "nl": {
+      "title": "5G Live IPTV-hotspotwachtwoord: onderscheid Wi-Fi en spelerlogin",
+      "excerpt": "Bepaal welk wachtwoord de ontvanger vraagt voordat je opgeslagen toegang wijzigt. Houd de hotspot beveiligd en voer netwerkgegevens privé in.",
+      "seo_title": "5G Live IPTV-hotspotwachtwoord: onderscheid Wi-Fi en spelerlogin",
+      "seo_description": "Bepaal welk wachtwoord de ontvanger vraagt voordat je opgeslagen toegang wijzigt. Houd de hotspot beveiligd en voer netwerkgegevens privé in.",
+      "sections": [
+        {
+          "heading": "Lees het vragende scherm",
+          "paragraphs": [
+            "Noem bij een vraag over het 5G Live IPTV-hotspotwachtwoord eerst het scherm. Een televisie of andere ontvanger die met het Wi-Fi-netwerk van de telefoon verbindt vraagt netwerktoegang; het aanmeldscherm van de speler betreft een ander account. Noteer telefoonmodel, Android-versie en ontvanger. Plak geen inloggegevens van de dienst in een onbekende Wi-Fi-vraag en neem niet aan dat een netwerkwachtwoord een IPTV-abonnement activeert."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Zoek de instellingen van de eigenaar",
+          "paragraphs": [
+            "Google plaatst de Pixel-instellingen voor de Wi-Fi-hotspot onder Netwerk en internet, daarna Hotspot en tethering. De eigenaar kan daar naam en wachtwoord bekijken. Benamingen en beschikbare stappen verschillen per Android-versie. Controleer de bedoelde netwerknaam op de ontvanger en voer het wachtwoord privé in. Houd wachtwoordbeveiliging actief; publiceer geen wachtwoorden, verbindings-QR-codes of screenshots die ze tonen."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/pixelphone/answer/2812516?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Houd netwerk- en abonnementsgrenzen apart",
+          "paragraphs": [
+            "De mobiele aanbieder kan tethering beperken of datakosten rekenen. Controleer de voorwaarden voor langdurig kijken. Netwerktoegang bewijst geen spelercompatibiliteit of toegang bij de aanbieder; het aantal hotspotapparaten bepaalt geen abonnementsrechten. Houd de bevestigde limiet van één gelijktijdige 5G Live IPTV-verbinding aan. Noteer zonder geheimen of de ontvanger verbonden is. Alleen het juiste netwerkwachtwoord vaststellen vereist geen herinstallatie of extra abonnement."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "pt": {
+      "title": "Palavra-passe do hotspot 5G Live IPTV: separe Wi-Fi e acesso ao leitor",
+      "excerpt": "Identifique a palavra-passe pedida pelo recetor antes de alterar acessos guardados. Mantenha o hotspot protegido e introduza os dados em privado.",
+      "seo_title": "Palavra-passe do hotspot 5G Live IPTV: separe Wi-Fi e acesso ao leitor",
+      "seo_description": "Identifique a palavra-passe pedida pelo recetor antes de alterar acessos guardados. Mantenha o hotspot protegido e introduza os dados em privado.",
+      "sections": [
+        {
+          "heading": "Leia o ecrã que faz o pedido",
+          "paragraphs": [
+            "Uma dúvida sobre a palavra-passe do hotspot 5G Live IPTV precisa primeiro do nome do ecrã. Um televisor ou outro recetor que entra no Wi-Fi do telefone pede acesso à rede; o início de sessão do leitor refere-se a outra conta. Anote modelo do telefone, versão Android e recetor. Não cole credenciais do serviço num pedido Wi-Fi desconhecido nem suponha que uma palavra-passe de rede ativa um plano IPTV."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Consulte as definições do proprietário",
+          "paragraphs": [
+            "A ajuda Google para Pixel situa o hotspot Wi-Fi em Rede e Internet, depois Hotspot e ligação. O proprietário pode consultar aí o nome e a palavra-passe. Designações e passos disponíveis variam com o Android. Confirme a rede pretendida no recetor e introduza a palavra-passe em privado. Mantenha a proteção ativa; não publique palavras-passe, códigos QR de ligação ou capturas que os revelem."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/pixelphone/answer/2812516?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Separe limites de rede e do plano",
+          "paragraphs": [
+            "A operadora pode limitar a partilha ou cobrar dados móveis. Verifique as condições antes de uma sessão longa. Acesso à rede não comprova compatibilidade do leitor nem acesso do fornecedor; capacidade do hotspot não define ligações da assinatura. Respeite a única ligação simultânea confirmada de 5G Live IPTV. Registe se o recetor entrou na rede sem divulgar segredos. Identificar a palavra-passe não exige reinstalação nem outro plano."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ru": {
+      "title": "Пароль точки доступа 5G Live IPTV: Wi-Fi и вход в проигрыватель",
+      "excerpt": "Уточните, какой пароль запрашивает приёмник, прежде чем менять сохранённый доступ. Оставьте защиту точки доступа и вводите данные конфиденциально.",
+      "seo_title": "Пароль точки доступа 5G Live IPTV: Wi-Fi и вход в проигрыватель",
+      "seo_description": "Уточните, какой пароль запрашивает приёмник, прежде чем менять сохранённый доступ. Оставьте защиту точки доступа и вводите данные конфиденциально.",
+      "sections": [
+        {
+          "heading": "Прочитайте название экрана",
+          "paragraphs": [
+            "В вопросе о пароле точки доступа 5G Live IPTV сначала укажите экран. Телевизор или другой приёмник, подключающийся к Wi-Fi телефона, запрашивает доступ к сети; вход в проигрыватель относится к другому аккаунту. Запишите модель телефона, версию Android и приёмник. Не вставляйте данные сервиса в незнакомый запрос Wi-Fi и не считайте, что сетевой пароль активирует подписку IPTV."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Найдите настройки владельца",
+          "paragraphs": [
+            "В инструкции Google для Pixel параметры точки доступа Wi-Fi находятся в разделе «Сеть и Интернет», затем «Точка доступа и модем». Владелец может посмотреть там имя и пароль. Названия и доступные действия зависят от Android. Подтвердите нужное имя сети на приёмнике и введите пароль конфиденциально. Сохраните защиту паролем; не публикуйте пароли, QR-коды подключения или раскрывающие их снимки экрана."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/pixelphone/answer/2812516?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Разделяйте ограничения сети и подписки",
+          "paragraphs": [
+            "Оператор может ограничивать раздачу или взимать плату за мобильные данные. Проверьте условия перед длительным просмотром. Подключение к сети не доказывает совместимость проигрывателя или доступ поставщика; вместимость точки доступа не определяет разрешённые подключения подписки. Соблюдайте подтверждённый лимит 5G Live IPTV: одно одновременное подключение. Запишите факт подключения приёмника без секретов. Для определения сетевого пароля не нужны переустановка или покупка другого плана."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ur": {
+      "title": "5G Live IPTV کا ہاٹ اسپاٹ پاس ورڈ: وائی فائی اور پلیئر کا داخلہ الگ ہیں",
+      "excerpt": "محفوظ رسائی بدلنے سے پہلے معلوم کریں وصول کرنے والا آلہ کون سا پاس ورڈ مانگ رہا ہے۔ ہاٹ اسپاٹ کی حفاظت برقرار رکھیں اور معلومات نجی طور پر درج کریں۔",
+      "seo_title": "5G Live IPTV کا ہاٹ اسپاٹ پاس ورڈ: وائی فائی اور پلیئر کا داخلہ الگ ہیں",
+      "seo_description": "محفوظ رسائی بدلنے سے پہلے معلوم کریں وصول کرنے والا آلہ کون سا پاس ورڈ مانگ رہا ہے۔ ہاٹ اسپاٹ کی حفاظت برقرار رکھیں اور معلومات نجی طور پر درج کریں۔",
+      "sections": [
+        {
+          "heading": "درخواست کرنے والی اسکرین پڑھیں",
+          "paragraphs": [
+            "5G Live IPTV کے ہاٹ اسپاٹ پاس ورڈ کے سوال میں پہلے اسکرین کا نام بتائیں۔ فون کے وائی فائی سے جڑنے والا ٹی وی یا دوسرا آلہ نیٹ ورک کی رسائی مانگتا ہے؛ پلیئر کا داخلہ ایک الگ اکاؤنٹ سے متعلق ہے۔ فون کا ماڈل، Android ورژن اور وصول کرنے والا آلہ لکھیں۔ کسی غیر مانوس وائی فائی درخواست میں سروس کی اسناد نہ چسپاں کریں، اور یہ نہ سمجھیں کہ نیٹ ورک کا پاس ورڈ IPTV پلان فعال کرتا ہے۔"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "مالک کی نیٹ ورک ترتیبات دیکھیں",
+          "paragraphs": [
+            "Google کی Pixel ہدایت میں نیٹ ورک اور انٹرنیٹ، پھر ہاٹ اسپاٹ اور ٹیترنگ کے اندر وائی فائی ہاٹ اسپاٹ ہے۔ مالک وہاں نام اور پاس ورڈ دیکھ سکتا ہے۔ نام اور دستیاب طریقے Android ورژن کے مطابق مختلف ہوتے ہیں۔ وصول کرنے والے آلے پر مطلوبہ نیٹ ورک کا نام دیکھ کر پاس ورڈ نجی طور پر درج کریں۔ پاس ورڈ کی حفاظت برقرار رکھیں؛ پاس ورڈ، رابطے کا کیو آر کوڈ یا انہیں ظاہر کرنے والی تصویر شائع نہ کریں۔"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/pixelphone/answer/2812516?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "نیٹ ورک اور پلان کی حد الگ رکھیں",
+          "paragraphs": [
+            "موبائل کمپنی انٹرنیٹ کی شراکت محدود کر سکتی ہے یا ڈیٹا کا خرچ لے سکتی ہے۔ طویل مشاہدے سے پہلے شرائط پڑھیں۔ نیٹ ورک سے جڑنا پلیئر کی مطابقت یا فراہم کنندہ کی رسائی ثابت نہیں کرتا؛ ہاٹ اسپاٹ کے آلات کی گنجائش سبسکرپشن کی کنکشن حد نہیں۔ 5G Live IPTV کا تصدیق شدہ ایک بیک وقت کنکشن برقرار رکھیں۔ راز ظاہر کیے بغیر لکھیں کہ آلہ نیٹ ورک سے جڑا یا نہیں۔ درست پاس ورڈ پہچاننے کے لیے پلیئر دوبارہ نصب کرنا یا دوسرا پلان خریدنا ضروری نہیں۔"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ar": {
+      "title": "كلمة مرور نقطة اتصال 5G Live IPTV: افصل Wi-Fi عن دخول المشغل",
+      "excerpt": "حدّد كلمة المرور التي يطلبها الجهاز المستقبل قبل تعديل الوصول المحفوظ. أبق حماية نقطة الاتصال مفعلة وأدخل معلومات الشبكة بشكل خاص.",
+      "seo_title": "كلمة مرور نقطة اتصال 5G Live IPTV: افصل Wi-Fi عن دخول المشغل",
+      "seo_description": "حدّد كلمة المرور التي يطلبها الجهاز المستقبل قبل تعديل الوصول المحفوظ. أبق حماية نقطة الاتصال مفعلة وأدخل معلومات الشبكة بشكل خاص.",
+      "sections": [
+        {
+          "heading": "اقرأ الشاشة التي تطلبها",
+          "paragraphs": [
+            "يبدأ سؤال كلمة مرور نقطة اتصال 5G Live IPTV باسم الشاشة. التلفاز أو المستقبل الذي ينضم إلى شبكة الهاتف يطلب وصولاً للشبكة؛ شاشة دخول المشغل تخص حساباً مختلفاً. سجّل طراز الهاتف وإصدار Android والجهاز المستقبل. لا تلصق بيانات الخدمة في طلب Wi-Fi غير مألوف، ولا تفترض أن كلمة مرور الشبكة تفعل خطة IPTV."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "اعثر على إعدادات المالك",
+          "paragraphs": [
+            "تضع إرشادات Google لأجهزة Pixel نقطة اتصال Wi-Fi ضمن الشبكة والإنترنت، ثم نقطة الاتصال والتوصيل. يستطيع المالك الاطلاع على الاسم وكلمة المرور هناك. تختلف الأسماء والخطوات المتاحة بحسب إصدار Android. أكد اسم الشبكة المقصودة على المستقبل وأدخل الكلمة بشكل خاص. أبق الحماية بكلمة مرور؛ لا تنشر كلمات المرور أو رموز QR للاتصال أو لقطات تكشفها."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/pixelphone/answer/2812516?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "افصل حدود الشبكة عن الخطة",
+          "paragraphs": [
+            "قد تقيد شركة الهاتف مشاركة الاتصال أو تفرض رسوم بيانات. راجع الشروط قبل جلسة طويلة. الوصول للشبكة لا يثبت توافق المشغل أو وصول المزود؛ سعة أجهزة نقطة الاتصال ليست عدد اتصالات الاشتراك المسموح بها. التزم بحد 5G Live IPTV المؤكد، اتصال متزامن واحد. سجّل هل انضم المستقبل للشبكة دون كشف أسرار. لا تحتاج إعادة تثبيت المشغل أو شراء خطة أخرى لمجرد تحديد كلمة مرور الشبكة الصحيحة."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "hi": {
+      "title": "5G Live IPTV हॉटस्पॉट पासवर्ड: वाई-फ़ाई और प्लेयर लॉगिन अलग रखें",
+      "excerpt": "सहेजी हुई पहुँच बदलने से पहले पहचानें कि रिसीवर कौन सा पासवर्ड माँगता है। हॉटस्पॉट की सुरक्षा चालू रखें और नेटवर्क जानकारी निजी रूप से भरें।",
+      "seo_title": "5G Live IPTV हॉटस्पॉट पासवर्ड: वाई-फ़ाई और प्लेयर लॉगिन अलग रखें",
+      "seo_description": "सहेजी हुई पहुँच बदलने से पहले पहचानें कि रिसीवर कौन सा पासवर्ड माँगता है। हॉटस्पॉट की सुरक्षा चालू रखें और नेटवर्क जानकारी निजी रूप से भरें।",
+      "sections": [
+        {
+          "heading": "पासवर्ड माँगने वाली स्क्रीन पढ़ें",
+          "paragraphs": [
+            "5G Live IPTV हॉटस्पॉट पासवर्ड के सवाल में पहले स्क्रीन का नाम बताएँ। फ़ोन के वाई-फ़ाई से जुड़ता टीवी या अन्य रिसीवर नेटवर्क पहुँच माँगता है; प्लेयर का लॉगिन दूसरे खाते से जुड़ा है। फ़ोन मॉडल, Android संस्करण और रिसीवर लिखें। किसी अनजान वाई-फ़ाई अनुरोध में सेवा की पहचान जानकारी न चिपकाएँ और नेटवर्क पासवर्ड से IPTV प्लान सक्रिय होने का अनुमान न लगाएँ।"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "मालिक की नेटवर्क सेटिंग देखें",
+          "paragraphs": [
+            "Google की Pixel सहायता में नेटवर्क और इंटरनेट, फिर हॉटस्पॉट और टेथरिंग में वाई-फ़ाई हॉटस्पॉट मिलता है। मालिक वहाँ नाम और पासवर्ड देख सकता है। नाम और उपलब्ध चरण Android संस्करण के अनुसार अलग होते हैं। रिसीवर पर सही नेटवर्क नाम जाँचें और पासवर्ड निजी रूप से भरें। पासवर्ड सुरक्षा चालू रखें; पासवर्ड, जुड़ने का क्यूआर कोड या इन्हें दिखाते स्क्रीनशॉट प्रकाशित न करें।"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/pixelphone/answer/2812516?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "नेटवर्क और प्लान की सीमाएँ अलग रखें",
+          "paragraphs": [
+            "मोबाइल कंपनी टेथरिंग सीमित कर सकती है या डेटा का शुल्क ले सकती है। लंबा सत्र शुरू करने से पहले शर्तें देखें। नेटवर्क से जुड़ना प्लेयर की अनुकूलता या प्रदाता की पहुँच साबित नहीं करता; हॉटस्पॉट उपकरणों की क्षमता सदस्यता की कनेक्शन सीमा नहीं है। 5G Live IPTV की पुष्टि की गई एक साथ एक कनेक्शन की सीमा रखें। रहस्य बताए बिना लिखें कि रिसीवर नेटवर्क से जुड़ा या नहीं। सही नेटवर्क पासवर्ड पहचानने के लिए प्लेयर दोबारा स्थापित करना या नया प्लान खरीदना जरूरी नहीं।"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "label": "Google Support",
+      "url": "https://support.google.com/pixelphone/answer/2812516?hl=en"
+    }
+  ]
+}

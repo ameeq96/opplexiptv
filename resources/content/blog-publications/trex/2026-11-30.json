@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "site_key": "trex",
+  "publishing_date": "2026-11-30",
+  "topic": "Distinguish VLC for Android thumbnail visibility from missing files or Trex IPTV provider access, preserving existing library and account data.",
+  "primary_keyword": "Trex IPTV thumbnail display",
+  "slug": "trex-vlc-android-video-thumbnails-and-default-icons",
+  "translations": {
+    "en": {
+      "title": "Trex IPTV thumbnail display: distinguish pictures from missing videos",
+      "excerpt": "Read VLC’s thumbnail preference before treating default video icons as missing content. Preserve the library, saved access and the current viewing session.",
+      "seo_title": "Trex IPTV thumbnail display: distinguish pictures from missing videos",
+      "seo_description": "Read VLC’s thumbnail preference before treating default video icons as missing content. Preserve the library, saved access and the current viewing session.",
+      "sections": [
+        {
+          "heading": "Describe the list first",
+          "paragraphs": [
+            "A Trex IPTV thumbnail display check begins with the actual player and list. In VLC for Android, note whether video names remain visible while their preview pictures have become generic icons. Record the installed version and whether an existing permitted item still opens. A different tile image alone does not establish that a file was deleted or provider access ended."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Read the documented preference",
+          "paragraphs": [
+            "VideoLAN documents Video thumbnails in the Interface guide’s Video section. Disabling that preference replaces thumbnails with a default video icon. Read its current state before changing anything. This describes VLC’s presentation, not a promise that every provider catalogue supplies artwork. Do not confuse this preference with the separate completed-video marker or with a missing video entry."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+            }
+          ]
+        },
+        {
+          "heading": "Compare one display choice",
+          "paragraphs": [
+            "If the owner requests a comparison and the option exists, keep the same list and change only thumbnail visibility. Restore the previous choice if unhelpful. Trex IPTV 8K permits one simultaneous connection; keep one playback session. Record the setting and result without credentials or private media addresses. Do not clear the media database, delete files, reinstall the player or purchase another plan merely to investigate generic icons."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "es": {
+      "title": "Miniaturas de Trex IPTV: distingue imágenes de vídeos ausentes",
+      "excerpt": "Lee la preferencia de miniaturas de VLC antes de interpretar los iconos genéricos como contenido perdido. Conserva la biblioteca, el acceso guardado y una sesión.",
+      "seo_title": "Miniaturas de Trex IPTV: distingue imágenes de vídeos ausentes",
+      "seo_description": "Lee la preferencia de miniaturas de VLC antes de interpretar los iconos genéricos como contenido perdido. Conserva la biblioteca, el acceso guardado y una sesión.",
+      "sections": [
+        {
+          "heading": "Describe primero la lista",
+          "paragraphs": [
+            "La revisión de miniaturas de Trex IPTV empieza por el reproductor y la lista reales. En VLC para Android, observa si siguen los nombres de los vídeos mientras sus imágenes se vuelven iconos genéricos. Anota la versión instalada y si todavía se abre un elemento autorizado existente. Una imagen distinta no demuestra por sí sola que se borró un archivo o terminó el acceso al proveedor."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lee la preferencia documentada",
+          "paragraphs": [
+            "VideoLAN describe Miniaturas de vídeo en la sección Vídeo de su guía de interfaz. Desactivar esa preferencia sustituye las miniaturas por un icono de vídeo predeterminado. Lee su estado antes de cambiar nada. Se trata de la presentación de VLC, sin prometer imágenes para todos los catálogos. No confundas esta opción con la marca de vídeo terminado ni con una entrada ausente."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+            }
+          ]
+        },
+        {
+          "heading": "Compara una opción visual",
+          "paragraphs": [
+            "Si el propietario quiere comparar y existe la opción, conserva la misma lista y cambia solo la visibilidad de miniaturas. Restaura la elección anterior si no ayuda. Trex IPTV 8K permite una conexión simultánea; mantén una sesión. Anota el ajuste y resultado sin credenciales ni direcciones privadas. No vacíes la base multimedia, borres archivos, reinstales el reproductor ni compres otro plan solo por los iconos."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "fr": {
+      "title": "Miniatures Trex IPTV : distinguer les images des vidéos absentes",
+      "excerpt": "Lisez la préférence de miniatures de VLC avant de prendre des icônes génériques pour du contenu perdu. Conservez bibliothèque, accès enregistré et session unique.",
+      "seo_title": "Miniatures Trex IPTV : distinguer les images des vidéos absentes",
+      "seo_description": "Lisez la préférence de miniatures de VLC avant de prendre des icônes génériques pour du contenu perdu. Conservez bibliothèque, accès enregistré et session unique.",
+      "sections": [
+        {
+          "heading": "Décrire d’abord la liste",
+          "paragraphs": [
+            "Une vérification des miniatures Trex IPTV commence par le lecteur et la liste réellement utilisés. Dans VLC pour Android, observez si les noms restent visibles alors que les aperçus deviennent des icônes génériques. Notez la version et si un élément autorisé existant s’ouvre encore. Une image différente ne prouve pas à elle seule la suppression d’un fichier ou la fin de l’accès au fournisseur."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lire la préférence documentée",
+          "paragraphs": [
+            "VideoLAN décrit les miniatures vidéo dans la rubrique Vidéo du guide Interface. Désactiver cette préférence remplace les miniatures par une icône vidéo par défaut. Lisez son état avant toute modification. Cela décrit l’affichage de VLC, sans promettre des illustrations pour tous les catalogues. Ne confondez pas ce réglage avec le marqueur de vidéo terminée ou une entrée absente."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+            }
+          ]
+        },
+        {
+          "heading": "Comparer un choix d’affichage",
+          "paragraphs": [
+            "Si le propriétaire souhaite comparer et que l’option existe, gardez la même liste et changez uniquement les miniatures. Rétablissez le choix précédent si nécessaire. Trex IPTV 8K autorise une connexion simultanée ; gardez une session. Notez réglage et résultat sans identifiants ni adresses privées. Ne videz pas la base multimédia, ne supprimez pas de fichiers, ne réinstallez pas le lecteur et ne rachetez pas un forfait pour ces icônes."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "it": {
+      "title": "Miniature Trex IPTV: distingui le immagini dai video mancanti",
+      "excerpt": "Leggi l’impostazione delle miniature di VLC prima di interpretare le icone generiche come contenuti persi. Conserva libreria, accesso salvato e una sola sessione.",
+      "seo_title": "Miniature Trex IPTV: distingui le immagini dai video mancanti",
+      "seo_description": "Leggi l’impostazione delle miniature di VLC prima di interpretare le icone generiche come contenuti persi. Conserva libreria, accesso salvato e una sola sessione.",
+      "sections": [
+        {
+          "heading": "Descrivi prima l’elenco",
+          "paragraphs": [
+            "Il controllo delle miniature Trex IPTV parte dal lettore e dall’elenco effettivi. In VLC per Android verifica se i nomi restano visibili mentre le anteprime diventano icone generiche. Annota la versione e se un elemento autorizzato già presente si apre ancora. Un’immagine diversa, da sola, non dimostra che un file sia stato eliminato o che l’accesso al fornitore sia terminato."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leggi l’opzione documentata",
+          "paragraphs": [
+            "VideoLAN descrive le miniature video nella sezione Video della guida Interfaccia. Disattivando questa preferenza compare un’icona video predefinita al posto delle miniature. Leggi prima lo stato attuale. Si tratta della presentazione di VLC, senza garantire immagini per ogni catalogo. Non confondere l’opzione con il contrassegno dei video completati o con una voce mancante."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+            }
+          ]
+        },
+        {
+          "heading": "Confronta una preferenza visiva",
+          "paragraphs": [
+            "Se il proprietario vuole confrontare e l’opzione esiste, mantieni lo stesso elenco e cambia solo le miniature. Ripristina la scelta precedente se non aiuta. Trex IPTV 8K consente una connessione simultanea: mantieni una sessione. Annota impostazione e risultato senza credenziali o indirizzi privati. Non svuotare il database multimediale, eliminare file, reinstallare il lettore o acquistare un altro piano per queste icone."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "nl": {
+      "title": "Trex IPTV-miniaturen: onderscheid afbeeldingen van ontbrekende video’s",
+      "excerpt": "Lees VLC’s miniatuurinstelling voordat je standaardpictogrammen als verdwenen inhoud ziet. Bewaar bibliotheek en opgeslagen toegang en gebruik één afspeelsessie.",
+      "seo_title": "Trex IPTV-miniaturen: onderscheid afbeeldingen van ontbrekende video’s",
+      "seo_description": "Lees VLC’s miniatuurinstelling voordat je standaardpictogrammen als verdwenen inhoud ziet. Bewaar bibliotheek en opgeslagen toegang en gebruik één afspeelsessie.",
+      "sections": [
+        {
+          "heading": "Beschrijf eerst de lijst",
+          "paragraphs": [
+            "Een controle van Trex IPTV-miniaturen begint bij de echte speler en lijst. Kijk in VLC voor Android of videonamen zichtbaar blijven terwijl voorbeeldafbeeldingen generieke pictogrammen worden. Noteer de versie en of een bestaand toegestaan item nog opent. Een andere tegelafbeelding bewijst op zichzelf niet dat een bestand is verwijderd of toegang tot de aanbieder is beëindigd."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lees de beschreven voorkeur",
+          "paragraphs": [
+            "VideoLAN beschrijft videominiaturen onder Video in de interfacehandleiding. Uitschakelen vervangt miniaturen door een standaardvideopictogram. Lees eerst de huidige stand. Dit gaat over de weergave van VLC en belooft geen afbeeldingen voor elke aanbiederscatalogus. Verwar deze voorkeur niet met de markering voor volledig afgespeelde video’s of een ontbrekend lijstitem."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+            }
+          ]
+        },
+        {
+          "heading": "Vergelijk één weergavekeuze",
+          "paragraphs": [
+            "Als de eigenaar wil vergelijken en de optie bestaat, houd dezelfde lijst en wijzig alleen miniaturen. Herstel de vorige keuze als dit niet helpt. Trex IPTV 8K staat één gelijktijdige verbinding toe; houd één sessie. Noteer instelling en resultaat zonder inloggegevens of privé-adressen. Wis geen mediadatabase of bestanden, installeer de speler niet opnieuw en koop geen ander abonnement alleen wegens generieke pictogrammen."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "pt": {
+      "title": "Miniaturas Trex IPTV: diferencie imagens de vídeos ausentes",
+      "excerpt": "Leia a preferência de miniaturas do VLC antes de interpretar ícones genéricos como conteúdo perdido. Preserve a biblioteca, o acesso salvo e uma sessão.",
+      "seo_title": "Miniaturas Trex IPTV: diferencie imagens de vídeos ausentes",
+      "seo_description": "Leia a preferência de miniaturas do VLC antes de interpretar ícones genéricos como conteúdo perdido. Preserve a biblioteca, o acesso salvo e uma sessão.",
+      "sections": [
+        {
+          "heading": "Descreva primeiro a lista",
+          "paragraphs": [
+            "A verificação de miniaturas Trex IPTV começa pelo leitor e pela lista reais. No VLC para Android, observe se os nomes continuam visíveis enquanto as imagens se tornam ícones genéricos. Registre a versão e se um item autorizado existente ainda abre. Uma imagem diferente, isoladamente, não comprova exclusão de arquivo nem fim do acesso ao fornecedor."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leia a preferência documentada",
+          "paragraphs": [
+            "A VideoLAN descreve Miniaturas de vídeo na seção Vídeo do guia de interface. Desativar essa preferência troca as miniaturas por um ícone de vídeo padrão. Leia o estado atual antes de mudar algo. Isso descreve a apresentação do VLC, sem prometer imagens em todos os catálogos. Não confunda a opção com a marca de vídeo concluído nem com uma entrada ausente."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+            }
+          ]
+        },
+        {
+          "heading": "Compare uma escolha visual",
+          "paragraphs": [
+            "Se o proprietário quiser comparar e a opção existir, mantenha a lista e altere somente as miniaturas. Restaure a escolha anterior se não ajudar. Trex IPTV 8K permite uma conexão simultânea; mantenha uma sessão. Registre ajuste e resultado sem credenciais ou endereços privados. Não limpe a base multimídia, exclua arquivos, reinstale o leitor nem compre outro plano apenas por causa de ícones genéricos."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ru": {
+      "title": "Миниатюры Trex IPTV: отличайте картинки от отсутствующих видео",
+      "excerpt": "Проверьте настройку миниатюр VLC, прежде чем считать обычные значки потерянным контентом. Сохраните медиатеку, данные доступа и один сеанс просмотра.",
+      "seo_title": "Миниатюры Trex IPTV: отличайте картинки от отсутствующих видео",
+      "seo_description": "Проверьте настройку миниатюр VLC, прежде чем считать обычные значки потерянным контентом. Сохраните медиатеку, данные доступа и один сеанс просмотра.",
+      "sections": [
+        {
+          "heading": "Сначала опишите список",
+          "paragraphs": [
+            "Проверка миниатюр Trex IPTV начинается с фактического плеера и списка. В VLC для Android посмотрите, остались ли названия видео, когда вместо изображений появились обычные значки. Запишите версию и открывается ли существующий разрешённый материал. Изменение картинки само по себе не доказывает удаление файла или прекращение доступа к провайдеру."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Прочитайте описание настройки",
+          "paragraphs": [
+            "VideoLAN описывает миниатюры видео в разделе «Видео» руководства по интерфейсу. Отключение этой настройки заменяет миниатюры стандартным значком видео. Сначала запишите её состояние. Речь об оформлении VLC, а не об обещании изображений в любом каталоге провайдера. Не путайте настройку с отметкой досмотренного видео или отсутствующей записью списка."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+            }
+          ]
+        },
+        {
+          "heading": "Сравните один параметр оформления",
+          "paragraphs": [
+            "Если владелец хочет сравнить и настройка доступна, оставьте тот же список и измените только миниатюры. При отсутствии пользы верните прежний выбор. Trex IPTV 8K допускает одно одновременное подключение; используйте один сеанс. Запишите настройку и результат без паролей и частных адресов. Не очищайте медиабазу, не удаляйте файлы, не переустанавливайте плеер и не покупайте новый тариф только из-за значков."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ur": {
+      "title": "Trex IPTV کی چھوٹی تصاویر: تصویر اور غائب ویڈیو کا فرق پہچانیں",
+      "excerpt": "VLC کی چھوٹی تصاویر کی ترجیح پڑھیں؛ عام آئیکن کو فوراً غائب مواد نہ سمجھیں۔ لائبریری، محفوظ رسائی اور ایک ہی پلے بیک سیشن برقرار رکھیں۔",
+      "seo_title": "Trex IPTV کی چھوٹی تصاویر: تصویر اور غائب ویڈیو کا فرق پہچانیں",
+      "seo_description": "VLC کی چھوٹی تصاویر کی ترجیح پڑھیں؛ عام آئیکن کو فوراً غائب مواد نہ سمجھیں۔ لائبریری، محفوظ رسائی اور ایک ہی پلے بیک سیشن برقرار رکھیں۔",
+      "sections": [
+        {
+          "heading": "پہلے فہرست کی حالت لکھیں",
+          "paragraphs": [
+            "Trex IPTV کی چھوٹی تصاویر کی جانچ اصل پلیئر اور فہرست سے شروع ہوتی ہے۔ Android کے VLC میں دیکھیں کہ نام موجود ہیں مگر تصویروں کی جگہ عام آئیکن آ گئے ہیں یا نہیں۔ ورژن لکھیں اور دیکھیں کہ پہلے سے موجود مجاز ویڈیو اب بھی کھلتی ہے۔ صرف تصویر بدلنے سے فائل مٹنا یا فراہم کنندہ کی رسائی ختم ہونا ثابت نہیں ہوتا۔"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "درج شدہ ترجیح پڑھیں",
+          "paragraphs": [
+            "VideoLAN کی انٹرفیس رہنمائی کے ویڈیو حصے میں چھوٹی تصاویر کا اختیار بیان ہے۔ اسے بند کرنے پر تصویروں کی جگہ عام ویڈیو آئیکن آتا ہے۔ کچھ بدلنے سے پہلے موجودہ حالت پڑھیں۔ یہ VLC کی ظاہری ترتیب ہے، ہر فراہم کنندہ کی فہرست میں تصاویر ملنے کا وعدہ نہیں۔ اسے مکمل دیکھی گئی ویڈیو کے نشان یا فہرست سے غائب اندراج کے ساتھ نہ ملائیں۔"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+            }
+          ]
+        },
+        {
+          "heading": "صرف ایک ظاہری انتخاب کا موازنہ کریں",
+          "paragraphs": [
+            "مالک موازنہ چاہے اور اختیار موجود ہو تو وہی فہرست رکھیں اور صرف تصاویر دکھانے کی ترجیح بدلیں۔ فائدہ نہ ہو تو پرانا انتخاب بحال کریں۔ Trex IPTV 8K میں ایک وقت میں ایک کنکشن کی اجازت ہے؛ ایک ہی سیشن رکھیں۔ ترتیب اور نتیجہ بتائیں، خفیہ معلومات یا نجی میڈیا پتے نہیں۔ صرف آئیکن جانچنے کے لیے نہ میڈیا ڈیٹابیس صاف کریں، نہ فائلیں مٹائیں، نہ پلیئر دوبارہ نصب کریں اور نہ دوسرا پلان خریدیں۔"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ar": {
+      "title": "صور Trex IPTV المصغرة: ميّز الصور عن الفيديوهات المفقودة",
+      "excerpt": "اقرأ تفضيل الصور المصغرة في VLC قبل اعتبار الرموز العامة محتوى مفقودًا. حافظ على المكتبة والوصول المحفوظ وجلسة تشغيل واحدة.",
+      "seo_title": "صور Trex IPTV المصغرة: ميّز الصور عن الفيديوهات المفقودة",
+      "seo_description": "اقرأ تفضيل الصور المصغرة في VLC قبل اعتبار الرموز العامة محتوى مفقودًا. حافظ على المكتبة والوصول المحفوظ وجلسة تشغيل واحدة.",
+      "sections": [
+        {
+          "heading": "صف القائمة أولًا",
+          "paragraphs": [
+            "يبدأ فحص صور Trex IPTV المصغرة بالمشغل والقائمة الفعليين. في VLC على Android لاحظ هل بقيت أسماء الفيديوهات بينما تحولت الصور إلى رموز عامة. دوّن الإصدار وهل يفتح عنصر موجود ومصرح به. اختلاف صورة البطاقة وحده لا يثبت حذف ملف أو انتهاء الوصول إلى المزوّد."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "اقرأ التفضيل الموثق",
+          "paragraphs": [
+            "تصف VideoLAN صور الفيديو المصغرة ضمن قسم الفيديو في دليل الواجهة. يؤدي تعطيل التفضيل إلى استبدال الصور برمز فيديو افتراضي. اقرأ حالته الحالية قبل أي تغيير. هذا وصف لعرض VLC وليس وعدًا بتوفير صور في كل كتالوج. لا تخلط هذا التفضيل بعلامة الفيديو المكتمل أو بعنصر مفقود من القائمة."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+            }
+          ]
+        },
+        {
+          "heading": "قارن خيار عرض واحدًا",
+          "paragraphs": [
+            "إذا أراد المالك المقارنة وكان الخيار متاحًا، أبقِ القائمة نفسها وغيّر عرض الصور فقط. أعد الاختيار السابق إن لم يفد. تسمح Trex IPTV 8K باتصال متزامن واحد؛ احتفظ بجلسة تشغيل واحدة. دوّن الإعداد والنتيجة دون بيانات دخول أو عناوين وسائط خاصة. لا تمسح قاعدة الوسائط أو الملفات، ولا تعِد تثبيت المشغل، ولا تشترِ خطة أخرى لمجرد فحص الرموز العامة."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "hi": {
+      "title": "Trex IPTV की छोटी तस्वीरें: चित्र और गायब वीडियो में अंतर समझें",
+      "excerpt": "VLC की छोटी तस्वीरों की सेटिंग पढ़ें; सामान्य आइकन को तुरंत गायब सामग्री न समझें। लाइब्रेरी, सहेजी पहुँच और एक प्लेबैक सत्र बनाए रखें।",
+      "seo_title": "Trex IPTV की छोटी तस्वीरें: चित्र और गायब वीडियो में अंतर समझें",
+      "seo_description": "VLC की छोटी तस्वीरों की सेटिंग पढ़ें; सामान्य आइकन को तुरंत गायब सामग्री न समझें। लाइब्रेरी, सहेजी पहुँच और एक प्लेबैक सत्र बनाए रखें।",
+      "sections": [
+        {
+          "heading": "पहले सूची की स्थिति लिखें",
+          "paragraphs": [
+            "Trex IPTV की छोटी तस्वीरों की जाँच वास्तविक प्लेयर और सूची से शुरू होती है। Android के VLC में देखें कि नाम मौजूद हैं लेकिन तस्वीरों की जगह सामान्य आइकन आए हैं या नहीं। संस्करण लिखें और देखें कि पहले से मौजूद अनुमति वाला वीडियो अब भी खुलता है। सिर्फ तस्वीर बदलने से फाइल मिटना या प्रदाता की पहुँच खत्म होना साबित नहीं होता।"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "दर्ज पसंद पढ़ें",
+          "paragraphs": [
+            "VideoLAN की इंटरफ़ेस गाइड के वीडियो भाग में छोटी तस्वीरों का विकल्प बताया गया है। इसे बंद करने पर तस्वीरों की जगह सामान्य वीडियो आइकन आता है। कुछ बदलने से पहले मौजूदा स्थिति पढ़ें। यह VLC की दृश्य सेटिंग है, हर प्रदाता की सूची में चित्र मिलने का वादा नहीं। इसे पूरा देखे वीडियो की निशानी या सूची से गायब प्रविष्टि के साथ न मिलाएँ।"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+            }
+          ]
+        },
+        {
+          "heading": "केवल एक दृश्य विकल्प की तुलना करें",
+          "paragraphs": [
+            "मालिक तुलना चाहे और विकल्प मौजूद हो तो वही सूची रखें और केवल तस्वीरें दिखाने की पसंद बदलें। लाभ न हो तो पुराना चुनाव बहाल करें। Trex IPTV 8K एक समय में एक कनेक्शन की अनुमति देता है; एक सत्र रखें। सेटिंग और परिणाम बताएँ, लॉगिन जानकारी या निजी मीडिया पते नहीं। सिर्फ आइकन जाँचने के लिए न मीडिया डेटाबेस साफ करें, न फाइलें मिटाएँ, न प्लेयर फिर स्थापित करें और न दूसरा प्लान खरीदें।"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "label": "VideoLAN",
+      "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/extra_interface.html"
+    }
+  ]
+}

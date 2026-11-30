@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "site_key": "iptvsubscription",
+  "publishing_date": "2026-11-30",
+  "topic": "Locate an existing trusted plan document in desktop Chrome without treating a download entry as payment or subscription proof.",
+  "primary_keyword": "IPTV Subscription downloaded files",
+  "slug": "iptvsubscription-chrome-download-list-versus-plan-confirmation",
+  "translations": {
+    "en": {
+      "title": "IPTV Subscription downloaded files: a Chrome entry is not order confirmation",
+      "excerpt": "Find an existing trusted document without confusing browser history with payment evidence. Verify provider, duration and player costs separately.",
+      "seo_title": "IPTV Subscription downloaded files: a Chrome entry is not order confirmation",
+      "seo_description": "Find an existing trusted document without confusing browser history with payment evidence. Verify provider, duration and player costs separately.",
+      "sections": [
+        {
+          "heading": "Identify the document you already have",
+          "paragraphs": [
+            "An IPTV Subscription downloaded files check should start with a document you previously expected and trusted, such as a public plan summary. Record its name and where it came from without exposing private order information. A filename does not prove that a purchase was paid, setup was completed or the document still describes the current offer. Avoid opening an unexpected attachment merely because its name resembles a plan."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Use Chrome’s download list carefully",
+          "paragraphs": [
+            "Google documents the Downloads list in Chrome’s desktop menu. Selecting an entry can open the file using its default application, so inspect the source and file type first. Removing an entry from this list does not remove the actual file from the computer. Do not delete entries or files just to investigate a missing receipt, and do not bypass a browser security warning."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chrome/answer/95759?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Confirm the commercial details separately",
+          "paragraphs": [
+            "Compare the trusted document with the actual Opplex or Filex provider, selected duration and recorded order state. A downloaded summary is separate from a payment receipt or confirmed setup instructions. Player licence charges may be separate from the service plan. Filex simultaneous-connection allowances are not confirmed; obtain the applicable terms rather than borrowing another plan’s limit. Share only the public document link or a description of the mismatch, never private checkout links, account details or downloaded customer records."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "es": {
+      "title": "Archivos descargados de IPTV Subscription: Chrome no confirma el pedido",
+      "excerpt": "Localiza un documento fiable sin confundir el historial del navegador con pruebas de pago. Verifica proveedor, duración y costes del reproductor por separado.",
+      "seo_title": "Archivos descargados de IPTV Subscription: Chrome no confirma el pedido",
+      "seo_description": "Localiza un documento fiable sin confundir el historial del navegador con pruebas de pago. Verifica proveedor, duración y costes del reproductor por separado.",
+      "sections": [
+        {
+          "heading": "Identifica el documento existente",
+          "paragraphs": [
+            "La revisión de archivos descargados de IPTV Subscription debe empezar con un documento esperado y fiable, como un resumen público del plan. Anota su nombre y procedencia sin revelar información privada del pedido. El nombre no prueba que la compra esté pagada, que la configuración haya terminado ni que la oferta siga vigente. No abras un adjunto inesperado solo porque su nombre parece relacionado con un plan."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Usa con cuidado la lista de Chrome",
+          "paragraphs": [
+            "Google documenta la lista Descargas en el menú de Chrome para ordenador. Seleccionar una entrada puede abrir el archivo con su aplicación predeterminada: revisa antes procedencia y tipo. Quitar una entrada de la lista no elimina el archivo del ordenador. No borres entradas ni archivos para investigar un recibo ausente y no ignores avisos de seguridad del navegador."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chrome/answer/95759?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Confirma aparte los detalles comerciales",
+          "paragraphs": [
+            "Compara el documento fiable con el proveedor real Opplex o Filex, la duración elegida y el estado registrado del pedido. Un resumen descargado es distinto de un recibo o instrucciones de configuración confirmadas. La licencia del reproductor puede tener un coste separado. No están confirmadas las conexiones simultáneas de Filex; solicita sus condiciones sin copiar el límite de otro plan. Comparte solo el enlace público o describe la diferencia, nunca enlaces privados de pago, datos de cuenta ni documentos de clientes descargados."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fichiers téléchargés IPTV Subscription : Chrome ne confirme pas la commande",
+      "excerpt": "Retrouvez un document fiable sans confondre historique du navigateur et preuve de paiement. Vérifiez séparément fournisseur, durée et coût du lecteur.",
+      "seo_title": "Fichiers téléchargés IPTV Subscription : Chrome ne confirme pas la commande",
+      "seo_description": "Retrouvez un document fiable sans confondre historique du navigateur et preuve de paiement. Vérifiez séparément fournisseur, durée et coût du lecteur.",
+      "sections": [
+        {
+          "heading": "Identifier le document existant",
+          "paragraphs": [
+            "La vérification des fichiers téléchargés IPTV Subscription commence par un document attendu et fiable, comme un récapitulatif public d’offre. Notez son nom et son origine sans révéler de données privées de commande. Un nom de fichier ne prouve ni le paiement, ni la configuration terminée, ni la validité actuelle de l’offre. N’ouvrez pas une pièce jointe inattendue simplement parce que son nom évoque un abonnement."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Utiliser prudemment la liste Chrome",
+          "paragraphs": [
+            "Google décrit la liste Téléchargements dans le menu de Chrome sur ordinateur. Choisir une entrée peut ouvrir le fichier avec son application par défaut : vérifiez d’abord son origine et son type. Retirer une entrée de cette liste ne supprime pas le fichier de l’ordinateur. N’effacez ni entrées ni fichiers pour rechercher un reçu absent, et ne contournez pas les avertissements de sécurité."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chrome/answer/95759?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Confirmer les conditions commerciales à part",
+          "paragraphs": [
+            "Comparez le document fiable au fournisseur réel Opplex ou Filex, à la durée choisie et à l’état enregistré de la commande. Un résumé téléchargé diffère d’un reçu de paiement ou d’instructions de configuration confirmées. La licence du lecteur peut être facturée séparément. Les connexions simultanées Filex ne sont pas confirmées ; demandez les conditions applicables sans reprendre la limite d’un autre forfait. Partagez seulement le lien public ou décrivez l’écart, jamais de liens privés de paiement, de données de compte ou de documents clients téléchargés."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "it": {
+      "title": "File scaricati di IPTV Subscription: Chrome non conferma l’ordine",
+      "excerpt": "Trova un documento affidabile senza confondere la cronologia del browser con una prova di pagamento. Verifica fornitore, durata e costi del lettore.",
+      "seo_title": "File scaricati di IPTV Subscription: Chrome non conferma l’ordine",
+      "seo_description": "Trova un documento affidabile senza confondere la cronologia del browser con una prova di pagamento. Verifica fornitore, durata e costi del lettore.",
+      "sections": [
+        {
+          "heading": "Identifica il documento già presente",
+          "paragraphs": [
+            "La verifica dei file scaricati di IPTV Subscription parte da un documento atteso e affidabile, come un riepilogo pubblico del piano. Annota nome e provenienza senza esporre informazioni private dell’ordine. Un nome di file non dimostra pagamento, configurazione completata o validità attuale dell’offerta. Non aprire un allegato inatteso soltanto perché il nome assomiglia a quello di un abbonamento."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Usa con cautela l’elenco di Chrome",
+          "paragraphs": [
+            "Google descrive l’elenco Download nel menu di Chrome per computer. Selezionare una voce può aprire il file con l’applicazione predefinita: controlla prima origine e tipo. Rimuovere una voce dall’elenco non elimina il file dal computer. Non cancellare voci o file per cercare una ricevuta mancante e non aggirare gli avvisi di sicurezza del browser."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chrome/answer/95759?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Conferma separatamente i dettagli commerciali",
+          "paragraphs": [
+            "Confronta il documento affidabile con il fornitore effettivo Opplex o Filex, la durata selezionata e lo stato registrato dell’ordine. Un riepilogo scaricato è distinto dalla ricevuta o dalle istruzioni di configurazione confermate. La licenza del lettore può avere un costo separato. Le connessioni simultanee Filex non sono confermate; chiedi le condizioni applicabili senza usare il limite di un altro piano. Condividi solo il collegamento pubblico o descrivi la differenza, mai collegamenti privati di pagamento, dati dell’account o documenti di clienti scaricati."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "nl": {
+      "title": "Gedownloade IPTV Subscription-bestanden: Chrome bevestigt geen bestelling",
+      "excerpt": "Vind een betrouwbaar document zonder browsergeschiedenis als betaalbewijs te zien. Controleer aanbieder, looptijd en kosten van de speler apart.",
+      "seo_title": "Gedownloade IPTV Subscription-bestanden: Chrome bevestigt geen bestelling",
+      "seo_description": "Vind een betrouwbaar document zonder browsergeschiedenis als betaalbewijs te zien. Controleer aanbieder, looptijd en kosten van de speler apart.",
+      "sections": [
+        {
+          "heading": "Bepaal welk document je al hebt",
+          "paragraphs": [
+            "Begin een controle van gedownloade IPTV Subscription-bestanden met een verwacht en vertrouwd document, bijvoorbeeld een openbaar planoverzicht. Noteer naam en herkomst zonder privégegevens van de bestelling. Een bestandsnaam bewijst niet dat de aankoop betaald is, de installatie gereed is of de aanbieding nog actueel is. Open geen onverwachte bijlage alleen omdat de naam op een abonnement lijkt."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Gebruik de Chrome-lijst zorgvuldig",
+          "paragraphs": [
+            "Google beschrijft de lijst Downloads in het desktopmenu van Chrome. Een vermelding kiezen kan het bestand met de standaardapp openen; controleer eerst herkomst en bestandstype. Een vermelding uit deze lijst verwijderen wist het bestand niet van de computer. Verwijder geen vermeldingen of bestanden om een ontbrekende betaalbevestiging te onderzoeken en omzeil geen beveiligingswaarschuwing."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chrome/answer/95759?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Bevestig commerciële gegevens afzonderlijk",
+          "paragraphs": [
+            "Vergelijk het betrouwbare document met de werkelijke Opplex- of Filex-aanbieder, gekozen looptijd en geregistreerde bestelstatus. Een gedownload overzicht verschilt van een betaalbewijs of bevestigde installatie-instructies. De spelerlicentie kan apart kosten. Het aantal gelijktijdige Filex-verbindingen is niet bevestigd; vraag de toepasselijke voorwaarden in plaats van de limiet van een ander plan over te nemen. Deel alleen de openbare documentlink of beschrijf het verschil, nooit privébetaallinks, accountgegevens of gedownloade klantdocumenten."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "pt": {
+      "title": "Ficheiros descarregados de IPTV Subscription: Chrome não confirma a encomenda",
+      "excerpt": "Encontre um documento fiável sem confundir histórico do navegador com prova de pagamento. Verifique fornecedor, duração e custos do leitor à parte.",
+      "seo_title": "Ficheiros descarregados de IPTV Subscription: Chrome não confirma a encomenda",
+      "seo_description": "Encontre um documento fiável sem confundir histórico do navegador com prova de pagamento. Verifique fornecedor, duração e custos do leitor à parte.",
+      "sections": [
+        {
+          "heading": "Identifique o documento existente",
+          "paragraphs": [
+            "A verificação de ficheiros descarregados de IPTV Subscription deve começar por um documento esperado e fiável, como um resumo público do plano. Anote nome e origem sem expor dados privados da encomenda. O nome não prova pagamento, configuração concluída ou validade atual da oferta. Não abra um anexo inesperado apenas porque o nome parece relacionado com uma assinatura."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Use a lista do Chrome com cuidado",
+          "paragraphs": [
+            "A Google descreve a lista Transferências no menu do Chrome para computador. Selecionar uma entrada pode abrir o ficheiro na aplicação predefinida; verifique primeiro origem e tipo. Remover uma entrada da lista não elimina o ficheiro do computador. Não apague entradas nem ficheiros para procurar um recibo em falta e não contorne avisos de segurança do navegador."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chrome/answer/95759?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Confirme os detalhes comerciais separadamente",
+          "paragraphs": [
+            "Compare o documento fiável com o fornecedor real Opplex ou Filex, duração escolhida e estado registado da encomenda. Um resumo descarregado é diferente de recibo de pagamento ou instruções de configuração confirmadas. A licença do leitor pode ter custo separado. As ligações simultâneas Filex não estão confirmadas; peça as condições sem adotar o limite de outro plano. Partilhe apenas o endereço público ou descreva a diferença, nunca ligações privadas de pagamento, dados de conta ou documentos de clientes descarregados."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ru": {
+      "title": "Загруженные файлы IPTV Subscription: запись Chrome не подтверждает заказ",
+      "excerpt": "Найдите надёжный документ, не принимая историю браузера за доказательство оплаты. Отдельно проверьте поставщика, срок и стоимость проигрывателя.",
+      "seo_title": "Загруженные файлы IPTV Subscription: запись Chrome не подтверждает заказ",
+      "seo_description": "Найдите надёжный документ, не принимая историю браузера за доказательство оплаты. Отдельно проверьте поставщика, срок и стоимость проигрывателя.",
+      "sections": [
+        {
+          "heading": "Определите уже имеющийся документ",
+          "paragraphs": [
+            "Проверка загруженных файлов IPTV Subscription начинается с ожидаемого и надёжного документа, например общедоступного описания плана. Запишите название и источник без частных сведений о заказе. Имя файла не доказывает оплату, завершение настройки или актуальность предложения. Не открывайте неожиданное вложение только потому, что название напоминает подписку."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Осторожно используйте список Chrome",
+          "paragraphs": [
+            "Google описывает список «Загрузки» в меню Chrome для компьютера. Выбор записи может открыть файл в приложении по умолчанию; сначала проверьте источник и тип. Удаление записи из списка не удаляет сам файл с компьютера. Не стирайте записи или файлы для поиска отсутствующего чека и не обходите предупреждения безопасности браузера."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chrome/answer/95759?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Проверьте условия покупки отдельно",
+          "paragraphs": [
+            "Сопоставьте надёжный документ с фактическим поставщиком Opplex или Filex, выбранным сроком и зарегистрированным состоянием заказа. Загруженное описание отличается от чека оплаты или подтверждённых инструкций настройки. Лицензия проигрывателя может оплачиваться отдельно. Число одновременных подключений Filex не подтверждено; запросите применимые условия вместо переноса лимита другого плана. Делитесь только общедоступной ссылкой или описанием расхождения, но не частными платёжными ссылками, данными аккаунта или загруженными документами клиентов."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ur": {
+      "title": "IPTV Subscription کی ڈاؤن لوڈ فائلیں: Chrome کا اندراج آرڈر کی تصدیق نہیں",
+      "excerpt": "براؤزر کی فہرست کو ادائیگی کا ثبوت سمجھے بغیر معتبر دستاویز تلاش کریں۔ فراہم کنندہ، مدت اور پلیئر کی قیمت الگ جانچیں۔",
+      "seo_title": "IPTV Subscription کی ڈاؤن لوڈ فائلیں: Chrome کا اندراج آرڈر کی تصدیق نہیں",
+      "seo_description": "براؤزر کی فہرست کو ادائیگی کا ثبوت سمجھے بغیر معتبر دستاویز تلاش کریں۔ فراہم کنندہ، مدت اور پلیئر کی قیمت الگ جانچیں۔",
+      "sections": [
+        {
+          "heading": "موجودہ دستاویز پہچانیں",
+          "paragraphs": [
+            "IPTV Subscription کی ڈاؤن لوڈ فائلوں کی جانچ ایسی متوقع اور معتبر دستاویز سے شروع کریں جو پہلے سے موجود ہو، مثلاً پلان کا عوامی خلاصہ۔ نجی آرڈر معلومات ظاہر کیے بغیر اس کا نام اور ماخذ لکھیں۔ فائل کا نام ادائیگی، مکمل ترتیب یا پیشکش کے اب بھی درست ہونے کا ثبوت نہیں۔ صرف پلان جیسا نام دیکھ کر غیر متوقع منسلک فائل نہ کھولیں۔"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Chrome کی فہرست احتیاط سے استعمال کریں",
+          "paragraphs": [
+            "Google کمپیوٹر کے Chrome مینو میں ڈاؤن لوڈ کی فہرست بیان کرتا ہے۔ کسی اندراج کو منتخب کرنے سے فائل اس کی طے شدہ ایپ میں کھل سکتی ہے، اس لیے پہلے ماخذ اور فائل کی قسم دیکھیں۔ فہرست سے اندراج ہٹانے پر اصل فائل کمپیوٹر سے حذف نہیں ہوتی۔ گم رسید تلاش کرنے کے لیے اندراج یا فائل حذف نہ کریں، اور براؤزر کی حفاظتی تنبیہ کو نظر انداز نہ کریں۔"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chrome/answer/95759?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "خریداری کی تفصیلات الگ تصدیق کریں",
+          "paragraphs": [
+            "معتبر دستاویز کا اصل Opplex یا Filex فراہم کنندہ، منتخب مدت اور درج شدہ آرڈر کی حالت سے موازنہ کریں۔ ڈاؤن لوڈ خلاصہ ادائیگی کی رسید یا تصدیق شدہ ترتیب کی ہدایات سے الگ ہے۔ پلیئر کے لائسنس کا خرچ سروس سے الگ ہو سکتا ہے۔ Filex کے بیک وقت کنکشن کی تعداد تصدیق شدہ نہیں؛ دوسرے پلان کی حد اپنانے کے بجائے متعلقہ شرائط پوچھیں۔ صرف عوامی دستاویز کا رابطہ یا فرق کی وضاحت دیں؛ نجی ادائیگی روابط، اکاؤنٹ معلومات یا ڈاؤن لوڈ کسٹمر ریکارڈ کبھی نہ دیں۔"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ar": {
+      "title": "ملفات IPTV Subscription المنزلة: إدخال Chrome لا يؤكد الطلب",
+      "excerpt": "اعثر على مستند موثوق دون اعتبار سجل المتصفح إثبات دفع. تحقق من المزود والمدة وتكاليف المشغل بشكل منفصل عن الملف.",
+      "seo_title": "ملفات IPTV Subscription المنزلة: إدخال Chrome لا يؤكد الطلب",
+      "seo_description": "اعثر على مستند موثوق دون اعتبار سجل المتصفح إثبات دفع. تحقق من المزود والمدة وتكاليف المشغل بشكل منفصل عن الملف.",
+      "sections": [
+        {
+          "heading": "حدد المستند الموجود بالفعل",
+          "paragraphs": [
+            "ابدأ فحص ملفات IPTV Subscription المنزلة بمستند متوقع وموثوق، مثل ملخص خطة منشور للعامة. سجّل اسمه ومصدره دون كشف تفاصيل الطلب الخاصة. اسم الملف لا يثبت سداد الشراء أو اكتمال الإعداد أو استمرار صلاحية العرض. لا تفتح مرفقاً غير متوقع لمجرد أن اسمه يشبه اسم خطة."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "استخدم قائمة Chrome بحذر",
+          "paragraphs": [
+            "توضح Google قائمة التنزيلات في قائمة Chrome على الكمبيوتر. قد يؤدي اختيار إدخال إلى فتح الملف بتطبيقه الافتراضي؛ افحص المصدر والنوع أولاً. حذف الإدخال من القائمة لا يحذف الملف نفسه من الكمبيوتر. لا تحذف إدخالات أو ملفات للبحث عن إيصال مفقود، ولا تتجاوز تحذير أمان المتصفح."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chrome/answer/95759?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "أكد تفاصيل الشراء بشكل منفصل",
+          "paragraphs": [
+            "قارن المستند الموثوق بمزود Opplex أو Filex الفعلي والمدة المختارة وحالة الطلب المسجلة. الملخص المنزل يختلف عن إيصال الدفع أو تعليمات الإعداد المؤكدة. قد تكون رخصة المشغل بتكلفة منفصلة عن الخدمة. عدد اتصالات Filex المتزامنة غير مؤكد؛ اطلب الشروط المعنية بدلاً من استعارة حد خطة أخرى. شارك رابط المستند العام فقط أو وصف الاختلاف، ولا تشارك روابط دفع خاصة أو بيانات حساب أو سجلات عملاء منزلة."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "hi": {
+      "title": "IPTV Subscription की डाउनलोड फ़ाइलें: Chrome की प्रविष्टि ऑर्डर की पुष्टि नहीं",
+      "excerpt": "ब्राउज़र इतिहास को भुगतान का प्रमाण माने बिना विश्वसनीय दस्तावेज़ खोजें। प्रदाता, अवधि और प्लेयर के खर्च की अलग पुष्टि करें।",
+      "seo_title": "IPTV Subscription की डाउनलोड फ़ाइलें: Chrome की प्रविष्टि ऑर्डर की पुष्टि नहीं",
+      "seo_description": "ब्राउज़र इतिहास को भुगतान का प्रमाण माने बिना विश्वसनीय दस्तावेज़ खोजें। प्रदाता, अवधि और प्लेयर के खर्च की अलग पुष्टि करें।",
+      "sections": [
+        {
+          "heading": "पहले से मौजूद दस्तावेज़ पहचानें",
+          "paragraphs": [
+            "IPTV Subscription की डाउनलोड फ़ाइलों की जाँच किसी अपेक्षित और विश्वसनीय दस्तावेज़ से शुरू करें, जैसे सार्वजनिक प्लान सारांश। निजी ऑर्डर जानकारी दिखाए बिना नाम और स्रोत लिखें। फ़ाइल का नाम भुगतान, पूरा सेटअप या ऑफ़र अब भी लागू होने का प्रमाण नहीं है। केवल प्लान जैसा नाम देखकर अनपेक्षित संलग्न फ़ाइल न खोलें।"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Chrome की सूची सावधानी से देखें",
+          "paragraphs": [
+            "Google कंप्यूटर के Chrome मेनू में डाउनलोड सूची बताता है। प्रविष्टि चुनने पर फ़ाइल उसके डिफ़ॉल्ट ऐप में खुल सकती है, इसलिए पहले स्रोत और फ़ाइल प्रकार जाँचें। सूची से प्रविष्टि हटाने पर कंप्यूटर की असली फ़ाइल नहीं मिटती। गायब रसीद खोजने के लिए प्रविष्टियाँ या फ़ाइलें न मिटाएँ और ब्राउज़र की सुरक्षा चेतावनी को पार न करें।"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chrome/answer/95759?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "व्यावसायिक विवरण अलग से जाँचें",
+          "paragraphs": [
+            "विश्वसनीय दस्तावेज़ की तुलना वास्तविक Opplex या Filex प्रदाता, चुनी अवधि और दर्ज ऑर्डर स्थिति से करें। डाउनलोड सारांश भुगतान रसीद या पुष्टि किए गए सेटअप निर्देशों से अलग है। प्लेयर लाइसेंस का खर्च सेवा से अलग हो सकता है। Filex के एक साथ कनेक्शन की संख्या पुष्टि की गई नहीं है; दूसरे प्लान की सीमा अपनाने के बजाय लागू शर्तें पूछें। केवल सार्वजनिक दस्तावेज़ का लिंक या अंतर का वर्णन साझा करें; निजी भुगतान लिंक, खाता जानकारी या डाउनलोड किए ग्राहक रिकॉर्ड कभी नहीं।"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "label": "Google Support",
+      "url": "https://support.google.com/chrome/answer/95759?hl=en"
+    }
+  ]
+}
