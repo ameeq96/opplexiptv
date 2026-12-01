@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "site_key": "getiptv",
+  "publishing_date": "2026-12-01",
+  "topic": "Check model-specific Google streaming sound formats and equipment compatibility separately from Get IPTV player support, Opplex or Filex order/setup state and unconfirmed allowances.",
+  "primary_keyword": "Get IPTV surround sound",
+  "slug": "getiptv-google-streaming-surround-formats-and-equipment-support",
+  "translations": {
+    "en": {
+      "title": "Get IPTV surround sound: check equipment support before choosing a format",
+      "excerpt": "A surround-sound option is not proof that every connected component supports it. Record the audio path before changing Google streaming settings.",
+      "seo_title": "Get IPTV surround sound: check equipment support before choosing a format",
+      "seo_description": "A surround-sound option is not proof that every connected component supports it. Record the audio path before changing Google streaming settings.",
+      "sections": [
+        {
+          "heading": "Write down the complete sound path",
+          "paragraphs": [
+            "A Get IPTV surround sound check should identify the external Google streaming model, television, soundbar or receiver, and selected player. Describe whether all audio is missing or only a particular permitted item behaves differently. Keep the volume comfortable. A format name in a device menu does not establish the programme’s original audio format, the player’s capabilities or the compatibility of the equipment farther along the sound path."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Read the model-specific Google guidance",
+          "paragraphs": [
+            "Google documents advanced sound-format selection for Chromecast with Google TV and Google TV Streamer. Its separate Output format controls apply to Google TV Streamer. Follow the instructions for the actual model rather than copying another device’s menu. The guide warns that selected formats need compatible media equipment. Record the original preference; do not force an unsupported format simply because its name sounds better."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chromecast/answer/10110321?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Separate a display preference from access",
+          "paragraphs": [
+            "Any owner-approved comparison should change one supported option, use the same permitted item and retain a way to restore the original state. Report the result without credentials or private media links. Format selection does not confirm an Opplex or Filex order, payment or completed setup. Check provider and duration separately; player licences may cost separately. Filex connection allowances remain unconfirmed. Another plan or a factory reset is unnecessary merely to identify audio compatibility."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "es": {
+      "title": "Sonido envolvente de Get IPTV: comprueba el equipo antes de elegir formato",
+      "excerpt": "Una opción envolvente no demuestra compatibilidad de todos los componentes. Registra la ruta de audio antes de cambiar ajustes del dispositivo Google.",
+      "seo_title": "Sonido envolvente de Get IPTV: comprueba el equipo antes de elegir formato",
+      "seo_description": "Una opción envolvente no demuestra compatibilidad de todos los componentes. Registra la ruta de audio antes de cambiar ajustes del dispositivo Google.",
+      "sections": [
+        {
+          "heading": "Anota la ruta completa del sonido",
+          "paragraphs": [
+            "La revisión de sonido envolvente de Get IPTV debe identificar dispositivo Google externo, televisor, barra o receptor y reproductor elegido. Describe si falta todo el sonido o solo cambia un contenido permitido. Mantén volumen cómodo. Un formato en el menú no demuestra el formato original del programa, las capacidades del reproductor ni compatibilidad de los equipos posteriores de la ruta."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lee la guía del modelo correcto",
+          "paragraphs": [
+            "Google documenta la selección avanzada de formatos para Chromecast con Google TV y Google TV Streamer. Los controles independientes de Formato de salida corresponden a Google TV Streamer. Sigue la guía de tu modelo, sin copiar el menú de otro aparato. Google advierte que los formatos elegidos necesitan equipos compatibles. Anota la preferencia original; no fuerces un formato no admitido porque su nombre parezca mejor."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chromecast/answer/10110321?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Separa preferencias y acceso",
+          "paragraphs": [
+            "Una comparación autorizada debe cambiar una opción compatible, usar el mismo contenido permitido y permitir recuperar el estado original. Informa sin credenciales ni enlaces privados. El formato no confirma pedido Opplex o Filex, pago ni configuración completada. Comprueba proveedor y duración aparte; la licencia del reproductor puede costar por separado. Las conexiones Filex no están confirmadas. Identificar compatibilidad no exige otro plan ni restablecimiento de fábrica."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "fr": {
+      "title": "Son surround Get IPTV : vérifier le matériel avant de choisir un format",
+      "excerpt": "Une option surround ne prouve pas la compatibilité de tous les composants. Notez le trajet audio avant de modifier les réglages du lecteur Google.",
+      "seo_title": "Son surround Get IPTV : vérifier le matériel avant de choisir un format",
+      "seo_description": "Une option surround ne prouve pas la compatibilité de tous les composants. Notez le trajet audio avant de modifier les réglages du lecteur Google.",
+      "sections": [
+        {
+          "heading": "Décrire tout le trajet du son",
+          "paragraphs": [
+            "La vérification du son surround Get IPTV doit identifier l’appareil Google externe, le téléviseur, la barre de son ou l’amplificateur et le lecteur choisi. Précisez si tout le son manque ou si seul un contenu autorisé diffère. Gardez un volume confortable. Un format dans un menu ne prouve ni le format original du programme, ni les capacités du lecteur, ni la compatibilité des autres appareils du trajet."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lire le guide du bon modèle",
+          "paragraphs": [
+            "Google documente les formats avancés pour Chromecast avec Google TV et Google TV Streamer. Les commandes distinctes Format de sortie concernent Google TV Streamer. Suivez le guide du modèle réel sans copier le menu d’un autre appareil. Le guide avertit que les formats choisis exigent du matériel compatible. Notez le réglage initial ; ne forcez pas un format non pris en charge parce que son nom paraît meilleur."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chromecast/answer/10110321?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Séparer préférence et accès",
+          "paragraphs": [
+            "Une comparaison autorisée doit changer une option compatible, utiliser le même contenu permis et garder un retour possible. Rapportez le résultat sans identifiants ni liens privés. Choisir un format ne confirme ni commande Opplex ou Filex, ni paiement, ni configuration terminée. Vérifiez fournisseur et durée à part ; la licence du lecteur peut coûter séparément. Les connexions Filex restent non confirmées. Identifier la compatibilité ne nécessite ni autre forfait ni réinitialisation."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "it": {
+      "title": "Audio surround Get IPTV: verifica il supporto prima di scegliere un formato",
+      "excerpt": "Un’opzione surround non dimostra compatibilità di tutti i componenti. Registra il percorso audio prima di cambiare impostazioni sul dispositivo Google.",
+      "seo_title": "Audio surround Get IPTV: verifica il supporto prima di scegliere un formato",
+      "seo_description": "Un’opzione surround non dimostra compatibilità di tutti i componenti. Registra il percorso audio prima di cambiare impostazioni sul dispositivo Google.",
+      "sections": [
+        {
+          "heading": "Annota tutto il percorso sonoro",
+          "paragraphs": [
+            "Il controllo dell’audio surround Get IPTV deve identificare dispositivo Google esterno, televisore, soundbar o ricevitore e lettore scelto. Descrivi se manca tutto l’audio oppure se solo un contenuto consentito si comporta diversamente. Mantieni volume confortevole. Un formato nel menu non dimostra il formato originale del programma, le capacità del lettore o la compatibilità degli apparecchi successivi."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leggi la guida del modello corretto",
+          "paragraphs": [
+            "Google documenta la selezione avanzata dei formati per Chromecast con Google TV e Google TV Streamer. I controlli separati Formato di uscita riguardano Google TV Streamer. Segui le istruzioni del modello reale senza copiare menu di altri apparecchi. La guida avverte che i formati selezionati richiedono attrezzatura compatibile. Registra la preferenza originale; non forzare formati non supportati solo per il nome migliore."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chromecast/answer/10110321?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Separa preferenze e accesso",
+          "paragraphs": [
+            "Un confronto autorizzato deve cambiare una sola opzione supportata, usare lo stesso contenuto consentito e mantenere un ripristino possibile. Riporta il risultato senza credenziali o link privati. Il formato non conferma ordini Opplex o Filex, pagamenti o configurazione conclusa. Verifica fornitore e durata separatamente; la licenza del lettore può costare a parte. Le connessioni Filex non sono confermate. Identificare compatibilità non richiede altro piano o ripristino di fabbrica."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "nl": {
+      "title": "Get IPTV-surroundgeluid: controleer apparatuur voordat je een formaat kiest",
+      "excerpt": "Een surroundoptie bewijst geen ondersteuning door alle onderdelen. Noteer de audioroute voordat je instellingen van het Google-apparaat wijzigt.",
+      "seo_title": "Get IPTV-surroundgeluid: controleer apparatuur voordat je een formaat kiest",
+      "seo_description": "Een surroundoptie bewijst geen ondersteuning door alle onderdelen. Noteer de audioroute voordat je instellingen van het Google-apparaat wijzigt.",
+      "sections": [
+        {
+          "heading": "Noteer de volledige geluidsroute",
+          "paragraphs": [
+            "Benoem bij Get IPTV-surroundgeluid het externe Google-model, de televisie, soundbar of receiver en gekozen speler. Beschrijf of alle audio ontbreekt of alleen een bepaald toegestaan item anders klinkt. Houd een prettig volume. Een formaatnaam in het menu bewijst niet het originele programmaformaat, de mogelijkheden van de speler of compatibiliteit van apparatuur verderop in de route."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lees de modelspecifieke Google-uitleg",
+          "paragraphs": [
+            "Google beschrijft geavanceerde formaatkeuze voor Chromecast met Google TV en Google TV Streamer. Afzonderlijke uitvoerformaatinstellingen gelden voor Google TV Streamer. Volg de uitleg voor het werkelijke model in plaats van menu’s te kopiëren. De handleiding waarschuwt dat gekozen formaten geschikte apparatuur vereisen. Noteer de oorspronkelijke voorkeur; forceer geen ongeschikt formaat omdat de naam beter klinkt."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chromecast/answer/10110321?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Houd voorkeur en toegang apart",
+          "paragraphs": [
+            "Een vergelijking met toestemming moet één ondersteunde optie wijzigen, hetzelfde toegestane item gebruiken en herstel mogelijk houden. Meld het resultaat zonder inloggegevens of privémedialinks. Formaatkeuze bevestigt geen Opplex- of Filex-bestelling, betaling of afgeronde installatie. Controleer aanbieder en looptijd apart; spelerlicenties kunnen afzonderlijk kosten. Filex-verbindingslimieten blijven onbevestigd. Alleen compatibiliteit vaststellen vereist geen ander plan of fabrieksreset."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "pt": {
+      "title": "Som surround Get IPTV: verifique o equipamento antes de escolher o formato",
+      "excerpt": "Uma opção surround não prova suporte de todos os componentes. Registe o percurso de áudio antes de alterar definições no aparelho Google.",
+      "seo_title": "Som surround Get IPTV: verifique o equipamento antes de escolher o formato",
+      "seo_description": "Uma opção surround não prova suporte de todos os componentes. Registe o percurso de áudio antes de alterar definições no aparelho Google.",
+      "sections": [
+        {
+          "heading": "Anote o percurso completo do som",
+          "paragraphs": [
+            "A verificação do som surround Get IPTV deve identificar aparelho Google externo, televisor, barra de som ou recetor e leitor escolhido. Descreva se falta todo o áudio ou se apenas um conteúdo permitido se comporta de outra forma. Mantenha volume confortável. Um formato no menu não comprova formato original do programa, capacidades do leitor nem compatibilidade do equipamento seguinte."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leia a orientação do modelo correto",
+          "paragraphs": [
+            "A Google documenta seleção avançada de formatos para Chromecast com Google TV e Google TV Streamer. Os controlos separados de Formato de saída aplicam-se ao Google TV Streamer. Siga a orientação do modelo real, sem copiar menus alheios. O guia alerta que os formatos escolhidos precisam de equipamento compatível. Registe a preferência original; não force um formato incompatível só pelo nome mais apelativo."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chromecast/answer/10110321?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Separe preferências e acesso",
+          "paragraphs": [
+            "Uma comparação autorizada deve mudar uma opção suportada, usar o mesmo conteúdo permitido e manter uma forma de repor o estado inicial. Registe o resultado sem credenciais ou endereços privados. A seleção não confirma encomenda Opplex ou Filex, pagamento ou configuração concluída. Verifique fornecedor e duração à parte; licenças podem custar separadamente. As ligações Filex permanecem sem confirmação. Identificar compatibilidade não exige outro plano ou reposição de fábrica."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ru": {
+      "title": "Объёмный звук Get IPTV: проверьте оборудование до выбора формата",
+      "excerpt": "Пункт объёмного звука не доказывает поддержку всей цепочкой. Запишите путь звука перед изменением настроек внешнего устройства Google.",
+      "seo_title": "Объёмный звук Get IPTV: проверьте оборудование до выбора формата",
+      "seo_description": "Пункт объёмного звука не доказывает поддержку всей цепочкой. Запишите путь звука перед изменением настроек внешнего устройства Google.",
+      "sections": [
+        {
+          "heading": "Запишите весь путь звука",
+          "paragraphs": [
+            "Проверка объёмного звука Get IPTV должна определить внешнюю модель Google, телевизор, саундбар или ресивер и выбранный проигрыватель. Уточните, отсутствует ли весь звук или отличается только один разрешённый материал. Сохраните комфортную громкость. Название формата в меню не доказывает исходный формат передачи, возможности проигрывателя или совместимость следующих устройств цепочки."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Прочитайте руководство нужной модели",
+          "paragraphs": [
+            "Google описывает расширенный выбор форматов для Chromecast с Google TV и Google TV Streamer. Отдельные настройки выходного формата относятся к Google TV Streamer. Следуйте инструкции фактической модели вместо копирования чужого меню. Руководство предупреждает о необходимости совместимого оборудования. Запишите исходную настройку; не навязывайте неподдерживаемый формат ради привлекательного названия."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chromecast/answer/10110321?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Разделяйте настройку и доступ",
+          "paragraphs": [
+            "Сравнение с разрешения владельца должно менять один поддерживаемый параметр на том же разрешённом материале с возможностью возврата. Передавайте результат без паролей и частных медиассылок. Выбор формата не подтверждает заказ Opplex или Filex, оплату или завершение настройки. Отдельно проверьте поставщика и срок; лицензия проигрывателя может стоить отдельно. Лимиты Filex не подтверждены. Для определения совместимости не нужны другой план или заводской сброс."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ur": {
+      "title": "Get IPTV کی سراؤنڈ آواز: فارمیٹ چننے سے پہلے آلات کی مطابقت دیکھیں",
+      "excerpt": "سراؤنڈ آواز کا اختیار ہر منسلک حصے کی مطابقت ثابت نہیں کرتا۔ Google کی ترتیبات بدلنے سے پہلے آواز کا پورا راستہ لکھیں۔",
+      "seo_title": "Get IPTV کی سراؤنڈ آواز: فارمیٹ چننے سے پہلے آلات کی مطابقت دیکھیں",
+      "seo_description": "سراؤنڈ آواز کا اختیار ہر منسلک حصے کی مطابقت ثابت نہیں کرتا۔ Google کی ترتیبات بدلنے سے پہلے آواز کا پورا راستہ لکھیں۔",
+      "sections": [
+        {
+          "heading": "آواز کا مکمل راستہ لکھیں",
+          "paragraphs": [
+            "Get IPTV کی سراؤنڈ آواز کی جانچ میں بیرونی Google آلے کا ماڈل، ٹی وی، ساؤنڈ بار یا ریسیور اور منتخب پلیئر پہچانیں۔ بتائیں کہ ساری آواز غائب ہے یا صرف کسی مجاز مواد کا رویہ مختلف ہے۔ آواز آرام دہ سطح پر رکھیں۔ مینو میں فارمیٹ کا نام پروگرام کا اصل آڈیو فارمیٹ، پلیئر کی قابلیت یا آگے جڑے آلات کی مطابقت ثابت نہیں کرتا۔"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "اصل ماڈل کی Google ہدایت پڑھیں",
+          "paragraphs": [
+            "Google TV والے Chromecast اور Google TV Streamer کے لیے Google اعلیٰ درجے کے صوتی فارمیٹ کا انتخاب بیان کرتا ہے۔ الگ آؤٹ پٹ فارمیٹ کنٹرول Google TV Streamer کے لیے ہیں۔ دوسرے آلے کا مینو نقل کرنے کے بجائے اصل ماڈل کی ہدایت دیکھیں۔ ہدایت منتخب فارمیٹ کے لیے ہم آہنگ آلات کی شرط بتاتی ہے۔ اصل ترجیح لکھیں؛ محض بہتر نام دیکھ کر غیر معاون فارمیٹ زبردستی نہ لگائیں۔"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chromecast/answer/10110321?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "ترجیح اور رسائی الگ رکھیں",
+          "paragraphs": [
+            "مالک کی اجازت سے موازنہ صرف ایک معاون اختیار، اسی مجاز مواد اور اصل حالت میں واپسی کے طریقے کے ساتھ ہو۔ نتیجہ اسناد یا نجی میڈیا روابط کے بغیر بتائیں۔ فارمیٹ چننا Opplex یا Filex آرڈر، ادائیگی یا مکمل ترتیب کا ثبوت نہیں۔ فراہم کنندہ اور مدت الگ دیکھیں؛ پلیئر لائسنس کا خرچ الگ ہو سکتا ہے۔ Filex کے کنکشن کی اجازت غیر تصدیق شدہ ہے۔ مطابقت پہچاننے کے لیے نیا پلان یا فیکٹری ری سیٹ ضروری نہیں۔"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ar": {
+      "title": "الصوت المحيطي في Get IPTV: تحقق من المعدات قبل اختيار التنسيق",
+      "excerpt": "خيار الصوت المحيطي لا يثبت دعم كل جزء متصل. سجّل مسار الصوت قبل تغيير إعدادات جهاز البث الخارجي من Google.",
+      "seo_title": "الصوت المحيطي في Get IPTV: تحقق من المعدات قبل اختيار التنسيق",
+      "seo_description": "خيار الصوت المحيطي لا يثبت دعم كل جزء متصل. سجّل مسار الصوت قبل تغيير إعدادات جهاز البث الخارجي من Google.",
+      "sections": [
+        {
+          "heading": "اكتب مسار الصوت كاملاً",
+          "paragraphs": [
+            "حدد في فحص الصوت المحيطي Get IPTV طراز جهاز Google الخارجي والتلفاز ومكبر الصوت أو المستقبل والمشغل المختار. صف هل يغيب كل الصوت أم تختلف مادة مسموح بها بعينها. أبق المستوى مريحاً. اسم التنسيق في القائمة لا يثبت تنسيق البرنامج الأصلي أو قدرات المشغل أو توافق المعدات التالية في المسار."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "اقرأ إرشادات الطراز المحدد",
+          "paragraphs": [
+            "توثق Google اختيار تنسيق الصوت المتقدم لجهازي Chromecast مع Google TV وGoogle TV Streamer. ضوابط تنسيق الإخراج المنفصلة تخص Google TV Streamer. اتبع إرشادات الطراز الفعلي بدلاً من نسخ قائمة جهاز آخر. يحذر الدليل من ضرورة توافق المعدات مع التنسيق المختار. سجّل التفضيل الأصلي؛ لا تفرض تنسيقاً غير مدعوم لمجرد جاذبية اسمه."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chromecast/answer/10110321?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "افصل التفضيل عن الوصول",
+          "paragraphs": [
+            "ينبغي للمقارنة بموافقة المالك تغيير خيار مدعوم واحد على المادة المسموح بها نفسها مع إبقاء طريق للعودة. أبلغ بالنتيجة دون بيانات دخول أو روابط وسائط خاصة. اختيار التنسيق لا يؤكد طلب Opplex أو Filex أو الدفع أو اكتمال الإعداد. تحقق من المزود والمدة منفصلين؛ قد تكلف رخصة المشغل منفصلة. حدود اتصالات Filex غير مؤكدة. معرفة التوافق لا تتطلب خطة أخرى أو إعادة ضبط المصنع."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "hi": {
+      "title": "Get IPTV की सराउंड ध्वनि: फ़ॉर्मैट चुनने से पहले उपकरण का समर्थन देखें",
+      "excerpt": "सराउंड विकल्प हर जुड़े हिस्से का समर्थन साबित नहीं करता। Google स्ट्रीमिंग सेटिंग बदलने से पहले ऑडियो का पूरा रास्ता लिखें।",
+      "seo_title": "Get IPTV की सराउंड ध्वनि: फ़ॉर्मैट चुनने से पहले उपकरण का समर्थन देखें",
+      "seo_description": "सराउंड विकल्प हर जुड़े हिस्से का समर्थन साबित नहीं करता। Google स्ट्रीमिंग सेटिंग बदलने से पहले ऑडियो का पूरा रास्ता लिखें।",
+      "sections": [
+        {
+          "heading": "ध्वनि का पूरा रास्ता लिखें",
+          "paragraphs": [
+            "Get IPTV की सराउंड ध्वनि की जाँच में बाहरी Google उपकरण का मॉडल, टीवी, साउंडबार या रिसीवर और चुना प्लेयर पहचानें। बताएँ कि सारा ऑडियो गायब है या केवल कोई अनुमत सामग्री अलग चलती है। आवाज़ आरामदायक रखें। मेनू का फ़ॉर्मैट नाम कार्यक्रम का मूल ऑडियो, प्लेयर की क्षमता या आगे जुड़े उपकरणों की अनुकूलता सिद्ध नहीं करता।"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "सही मॉडल की Google गाइड पढ़ें",
+          "paragraphs": [
+            "Google, Google TV वाले Chromecast और Google TV Streamer के उन्नत ध्वनि फ़ॉर्मैट चयन की जानकारी देता है। अलग आउटपुट फ़ॉर्मैट नियंत्रण Google TV Streamer के लिए हैं। दूसरे उपकरण का मेनू नकल करने के बजाय असली मॉडल के निर्देश देखें। गाइड चुने फ़ॉर्मैट के लिए अनुकूल उपकरण की जरूरत बताती है। मूल पसंद लिखें; अच्छा नाम देखकर असमर्थित फ़ॉर्मैट जबरन न चुनें।"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chromecast/answer/10110321?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "पसंद और पहुँच अलग रखें",
+          "paragraphs": [
+            "मालिक की अनुमति वाली तुलना में एक समर्थित विकल्प बदलें, वही अनुमत सामग्री लें और मूल स्थिति बहाल करने का रास्ता रखें। पहचान जानकारी या निजी मीडिया लिंक दिए बिना परिणाम बताएँ। फ़ॉर्मैट चयन Opplex या Filex ऑर्डर, भुगतान या पूरे सेटअप की पुष्टि नहीं करता। प्रदाता और अवधि अलग जाँचें; प्लेयर लाइसेंस का खर्च अलग हो सकता है। Filex की कनेक्शन अनुमति पुष्टि की गई नहीं है। अनुकूलता पहचानने के लिए नया प्लान या फ़ैक्ट्री रीसेट जरूरी नहीं।"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "label": "Google Support",
+      "url": "https://support.google.com/chromecast/answer/10110321?hl=en"
+    }
+  ]
+}

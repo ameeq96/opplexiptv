@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "site_key": "geo",
+  "publishing_date": "2026-12-01",
+  "topic": "Distinguish Apple TV navigation clicks and system sound effects from a Geo IPTV programme soundtrack without changing accessibility preferences or account access.",
+  "primary_keyword": "Geo IPTV navigation sounds",
+  "slug": "geo-apple-tv-navigation-clicks-versus-programme-audio",
+  "translations": {
+    "en": {
+      "title": "Geo IPTV navigation sounds: separate menu clicks from programme audio",
+      "excerpt": "Use Apple TV’s menu-sound controls to describe a specific symptom. A navigation click and a programme soundtrack provide different evidence.",
+      "seo_title": "Geo IPTV navigation sounds: separate menu clicks from programme audio",
+      "seo_description": "Use Apple TV’s menu-sound controls to describe a specific symptom. A navigation click and a programme soundtrack provide different evidence.",
+      "sections": [
+        {
+          "heading": "Locate the sound in the sequence",
+          "paragraphs": [
+            "A Geo IPTV navigation sounds check starts outside the player. At a comfortable volume, note whether moving between Apple TV menu items produces a click, whether opening an app makes a sound, and whether programme audio is present. Record the model and current output device. Hearing a menu click does not prove that a particular programme audio track is available or working."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Read the separate Apple controls",
+          "paragraphs": [
+            "Apple documents Navigation Clicks and Sound Effects and Music under Settings, Video and Audio on Apple TV 4K. These are distinct controls for system feedback. Read their existing states before comparing anything; available options can vary with equipment and software. A quiet menu may simply reflect an intentionally disabled preference. Do not interpret that preference as a Geo IPTV account restriction or an instruction to change the programme’s language."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-ke/guide/tv/atvba773c3c9/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Keep any comparison small",
+          "paragraphs": [
+            "With the owner’s agreement, note the original state and compare only the relevant menu-sound option, then restore it if unwanted. Keep the output route, volume and programme track unchanged during the observation. If the programme alone is silent, report that separately with the player name and a permitted example, without private media addresses. Leave accessibility choices in place. Reinstalling the player, resetting Apple TV or ordering another plan is unnecessary just to identify navigation feedback."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "es": {
+      "title": "Sonidos de navegación de Geo IPTV: separa clics del menú y audio del programa",
+      "excerpt": "Usa los controles de sonido de Apple TV para describir un síntoma concreto. Un clic de navegación y una pista del programa aportan pruebas distintas.",
+      "seo_title": "Sonidos de navegación de Geo IPTV: separa clics del menú y audio del programa",
+      "seo_description": "Usa los controles de sonido de Apple TV para describir un síntoma concreto. Un clic de navegación y una pista del programa aportan pruebas distintas.",
+      "sections": [
+        {
+          "heading": "Sitúa el sonido en la secuencia",
+          "paragraphs": [
+            "La comprobación de sonidos de navegación de Geo IPTV empieza fuera del reproductor. Con volumen cómodo, anota si al moverte por el menú de Apple TV suena un clic, si abrir una aplicación produce sonido y si se oye el programa. Registra modelo y salida actual. Oír un clic no demuestra que una pista concreta del programa esté disponible o funcione."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lee los controles separados",
+          "paragraphs": [
+            "Apple documenta Clics de navegación y Efectos de sonido y música en Ajustes, Vídeo y audio de Apple TV 4K. Son controles distintos de respuesta del sistema. Lee su estado antes de comparar; las opciones dependen del equipo y del sistema. Un menú silencioso puede corresponder a una preferencia desactivada deliberadamente. No lo interpretes como restricción de cuenta Geo IPTV ni como indicación de cambiar el idioma del programa."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-ke/guide/tv/atvba773c3c9/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Limita cualquier comparación",
+          "paragraphs": [
+            "Con permiso del propietario, anota el estado inicial y compara solo el control pertinente; restáuralo si no se desea. Mantén salida, volumen y pista durante la observación. Si solo el programa queda mudo, descríbelo aparte con el reproductor y un ejemplo permitido, sin direcciones privadas. Conserva las opciones de accesibilidad. Identificar sonidos del menú no requiere reinstalar, restablecer Apple TV ni pedir otro plan."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "fr": {
+      "title": "Sons de navigation Geo IPTV : distinguer clics et audio du programme",
+      "excerpt": "Utilisez les commandes sonores d’Apple TV pour décrire le symptôme. Un clic de menu et la bande sonore du programme apportent des indices différents.",
+      "seo_title": "Sons de navigation Geo IPTV : distinguer clics et audio du programme",
+      "seo_description": "Utilisez les commandes sonores d’Apple TV pour décrire le symptôme. Un clic de menu et la bande sonore du programme apportent des indices différents.",
+      "sections": [
+        {
+          "heading": "Situer le son dans la séquence",
+          "paragraphs": [
+            "La vérification des sons de navigation Geo IPTV commence hors du lecteur. À volume confortable, notez si parcourir les menus Apple TV produit un clic, si ouvrir une app émet un son et si le programme est audible. Relevez modèle et sortie actuelle. Entendre un clic ne prouve pas qu’une piste précise du programme est disponible ou fonctionne."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lire les commandes distinctes",
+          "paragraphs": [
+            "Apple décrit Clics de navigation et Effets sonores et musique dans Réglages, Vidéo et audio sur Apple TV 4K. Ces commandes concernent différents retours système. Lisez leurs états avant comparaison ; les options dépendent du matériel et du logiciel. Un menu silencieux peut simplement correspondre à une préférence désactivée volontairement. N’y voyez ni restriction du compte Geo IPTV ni instruction de changer la langue du programme."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-ke/guide/tv/atvba773c3c9/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Limiter toute comparaison",
+          "paragraphs": [
+            "Avec l’accord du propriétaire, notez l’état initial et ne comparez que la commande pertinente ; rétablissez-la si elle ne convient pas. Gardez sortie, volume et piste identiques pendant l’observation. Si seul le programme est muet, signalez-le séparément avec le nom du lecteur et un exemple autorisé, sans adresse privée. Conservez les choix d’accessibilité. Identifier les retours de navigation ne nécessite ni réinstallation, ni réinitialisation, ni autre forfait."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "it": {
+      "title": "Suoni di navigazione Geo IPTV: separa i clic dall’audio del programma",
+      "excerpt": "Usa i controlli sonori di Apple TV per descrivere il sintomo. Un clic del menu e la traccia del programma offrono indizi diversi.",
+      "seo_title": "Suoni di navigazione Geo IPTV: separa i clic dall’audio del programma",
+      "seo_description": "Usa i controlli sonori di Apple TV per descrivere il sintomo. Un clic del menu e la traccia del programma offrono indizi diversi.",
+      "sections": [
+        {
+          "heading": "Colloca il suono nella sequenza",
+          "paragraphs": [
+            "Il controllo dei suoni di navigazione Geo IPTV inizia fuori dal lettore. A volume confortevole, annota se muoversi nei menu Apple TV produce clic, se aprire un’app genera un suono e se il programma è udibile. Registra modello e uscita attuale. Un clic non dimostra che una specifica traccia del programma sia disponibile o funzionante."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leggi i controlli separati",
+          "paragraphs": [
+            "Apple descrive Clic di navigazione ed Effetti sonori e musica in Impostazioni, Video e audio su Apple TV 4K. Sono controlli distinti del riscontro di sistema. Leggi lo stato prima di confrontare; le opzioni dipendono da apparecchi e software. Un menu silenzioso può riflettere una preferenza volutamente disattivata. Non interpretarla come restrizione dell’account Geo IPTV o invito a cambiare lingua del programma."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-ke/guide/tv/atvba773c3c9/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Limita il confronto",
+          "paragraphs": [
+            "Con il consenso del proprietario, annota lo stato iniziale e confronta solo il controllo pertinente; ripristinalo se indesiderato. Mantieni uscita, volume e traccia invariati durante l’osservazione. Se è muto solo il programma, descrivilo separatamente con nome del lettore e un esempio consentito, senza indirizzi privati. Conserva le scelte di accessibilità. Identificare i suoni di navigazione non richiede reinstallazione, ripristino di Apple TV o acquisto di un altro piano."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "nl": {
+      "title": "Geo IPTV-navigatiegeluiden: onderscheid menuklikken en programma-audio",
+      "excerpt": "Gebruik de geluidsinstellingen van Apple TV om het verschijnsel te beschrijven. Een menuklik en een programmageluid leveren verschillende aanwijzingen.",
+      "seo_title": "Geo IPTV-navigatiegeluiden: onderscheid menuklikken en programma-audio",
+      "seo_description": "Gebruik de geluidsinstellingen van Apple TV om het verschijnsel te beschrijven. Een menuklik en een programmageluid leveren verschillende aanwijzingen.",
+      "sections": [
+        {
+          "heading": "Bepaal wanneer het geluid klinkt",
+          "paragraphs": [
+            "Begin de controle van Geo IPTV-navigatiegeluiden buiten de speler. Noteer op prettig volume of bewegen tussen Apple TV-menu-items klikt, een app openen geluid maakt en programma-audio aanwezig is. Schrijf model en huidige uitvoer op. Een menuklik horen bewijst niet dat een bepaalde audiotrack beschikbaar is of werkt."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lees de afzonderlijke instellingen",
+          "paragraphs": [
+            "Apple beschrijft Navigatieklikken en Geluidseffecten en muziek onder Instellingen, Video en audio op Apple TV 4K. Dit zijn aparte instellingen voor systeemfeedback. Lees hun huidige standen voordat je vergelijkt; opties verschillen per apparatuur en software. Een stil menu kan een bewust uitgezette voorkeur weerspiegelen. Zie dit niet als een Geo IPTV-accountbeperking of een aanwijzing om de programmataal te wijzigen."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-ke/guide/tv/atvba773c3c9/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Houd de vergelijking klein",
+          "paragraphs": [
+            "Noteer met toestemming van de eigenaar de oorspronkelijke stand en vergelijk alleen het relevante menugeluid; herstel de stand als die ongewenst is. Houd uitgang, volume en programmatrack tijdens de observatie gelijk. Meld stilte uitsluitend in het programma apart, met spelernaam en toegestaan voorbeeld, zonder privémedia-adressen. Laat toegankelijkheidskeuzes staan. Alleen navigatiefeedback herkennen vereist geen herinstallatie, reset van Apple TV of extra abonnement."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "pt": {
+      "title": "Sons de navegação Geo IPTV: separe cliques e áudio do programa",
+      "excerpt": "Use os controlos sonoros da Apple TV para descrever o sintoma. Um clique do menu e uma faixa do programa fornecem indícios diferentes.",
+      "seo_title": "Sons de navegação Geo IPTV: separe cliques e áudio do programa",
+      "seo_description": "Use os controlos sonoros da Apple TV para descrever o sintoma. Um clique do menu e uma faixa do programa fornecem indícios diferentes.",
+      "sections": [
+        {
+          "heading": "Localize o som na sequência",
+          "paragraphs": [
+            "A verificação de sons de navegação Geo IPTV começa fora do leitor. A volume confortável, anote se navegar nos menus Apple TV produz cliques, se abrir uma aplicação faz som e se o programa é audível. Registe modelo e saída atual. Ouvir um clique não prova que uma faixa específica esteja disponível ou funcione."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leia os controlos separados",
+          "paragraphs": [
+            "A Apple descreve Cliques de navegação e Efeitos sonoros e música em Definições, Vídeo e áudio na Apple TV 4K. São controlos diferentes de resposta do sistema. Leia os estados antes de comparar; as opções variam com equipamento e software. Um menu silencioso pode refletir uma preferência desativada de propósito. Não o interprete como restrição da conta Geo IPTV nem instrução para mudar o idioma do programa."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-ke/guide/tv/atvba773c3c9/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Limite a comparação",
+          "paragraphs": [
+            "Com autorização do proprietário, registe o estado inicial e compare apenas o controlo pertinente; reponha-o se indesejado. Preserve saída, volume e faixa durante a observação. Se apenas o programa estiver sem som, descreva-o separadamente com nome do leitor e exemplo permitido, sem endereços privados. Mantenha as escolhas de acessibilidade. Identificar sons de navegação não exige reinstalar, repor a Apple TV ou comprar outro plano."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ru": {
+      "title": "Звуки навигации Geo IPTV: отделите щелчки меню от звука передачи",
+      "excerpt": "Опишите симптом через настройки звука Apple TV. Щелчок меню и звуковая дорожка передачи дают разные сведения для дальнейшей проверки.",
+      "seo_title": "Звуки навигации Geo IPTV: отделите щелчки меню от звука передачи",
+      "seo_description": "Опишите симптом через настройки звука Apple TV. Щелчок меню и звуковая дорожка передачи дают разные сведения для дальнейшей проверки.",
+      "sections": [
+        {
+          "heading": "Уточните момент появления звука",
+          "paragraphs": [
+            "Начните проверку звуков навигации Geo IPTV вне проигрывателя. При комфортной громкости отметьте щелчки при перемещении по меню Apple TV, звук открытия приложения и наличие звука передачи. Запишите модель и текущий выход. Щелчок меню не доказывает доступность или исправность определённой дорожки передачи."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Прочитайте отдельные настройки",
+          "paragraphs": [
+            "Apple описывает щелчки навигации, звуковые эффекты и музыку в настройках видео и аудио Apple TV 4K. Это отдельные параметры отклика системы. Сначала запишите их состояния; варианты зависят от оборудования и системы. Тихое меню может означать намеренно отключённую настройку. Не считайте это ограничением аккаунта Geo IPTV или указанием менять язык передачи."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-ke/guide/tv/atvba773c3c9/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Ограничьте сравнение",
+          "paragraphs": [
+            "С согласия владельца запишите исходное состояние и сравните только нужный параметр меню, затем верните его, если результат нежелателен. Сохраните тот же выход, громкость и дорожку во время наблюдения. Если молчит только передача, отдельно укажите проигрыватель и разрешённый пример без частных медиаадресов. Не меняйте настройки универсального доступа. Для определения звуков навигации не нужны переустановка, сброс Apple TV или заказ другого плана."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ur": {
+      "title": "Geo IPTV کی نیویگیشن آوازیں: مینو کے کلک اور پروگرام کی آواز الگ کریں",
+      "excerpt": "خاص علامت بیان کرنے کے لیے Apple TV کے مینو کی آواز دیکھیں۔ مینو کا کلک اور پروگرام کی آواز مختلف معلومات دیتے ہیں۔",
+      "seo_title": "Geo IPTV کی نیویگیشن آوازیں: مینو کے کلک اور پروگرام کی آواز الگ کریں",
+      "seo_description": "خاص علامت بیان کرنے کے لیے Apple TV کے مینو کی آواز دیکھیں۔ مینو کا کلک اور پروگرام کی آواز مختلف معلومات دیتے ہیں۔",
+      "sections": [
+        {
+          "heading": "آواز کا موقع پہچانیں",
+          "paragraphs": [
+            "Geo IPTV کی نیویگیشن آوازوں کی جانچ پلیئر سے باہر شروع کریں۔ آرام دہ آواز پر دیکھیں کہ Apple TV کے مینو میں جانے پر کلک آتا ہے، ایپ کھلنے پر آواز آتی ہے اور پروگرام سنائی دیتا ہے یا نہیں۔ ماڈل اور موجودہ آواز کی منزل لکھیں۔ مینو کا کلک سننا کسی مخصوص پروگرام کی آڈیو ٹریک دستیاب یا درست ہونے کا ثبوت نہیں۔"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "الگ کنٹرول پڑھیں",
+          "paragraphs": [
+            "Apple، Apple TV 4K کی ترتیبات میں ویڈیو اور آڈیو کے تحت نیویگیشن کلکس اور صوتی اثرات و موسیقی بیان کرتا ہے۔ یہ نظام کے ردعمل کے الگ کنٹرول ہیں۔ موازنے سے پہلے موجودہ حالت پڑھیں؛ اختیارات آلات اور نظام کے مطابق بدلتے ہیں۔ خاموش مینو جان بوجھ کر بند ترجیح کا نتیجہ ہو سکتا ہے۔ اسے Geo IPTV اکاؤنٹ کی پابندی یا پروگرام کی زبان بدلنے کی ہدایت نہ سمجھیں۔"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-ke/guide/tv/atvba773c3c9/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "موازنہ محدود رکھیں",
+          "paragraphs": [
+            "مالک کی رضامندی سے اصل حالت لکھ کر صرف متعلقہ مینو آواز کا موازنہ کریں، اور پسند نہ آئے تو سابقہ حالت بحال کریں۔ مشاہدے کے دوران آواز کی منزل، سطح اور پروگرام ٹریک وہی رکھیں۔ صرف پروگرام خاموش ہو تو پلیئر کا نام اور مجاز مثال الگ بیان کریں؛ نجی میڈیا پتے نہ دیں۔ رسائی آسان بنانے والی ترجیحات برقرار رکھیں۔ نیویگیشن کی آواز پہچاننے کے لیے پلیئر دوبارہ نصب کرنا، Apple TV ری سیٹ کرنا یا نیا پلان لینا ضروری نہیں۔"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ar": {
+      "title": "أصوات التنقل في Geo IPTV: افصل نقرات القوائم عن صوت البرنامج",
+      "excerpt": "استخدم ضوابط أصوات Apple TV لوصف عَرَض محدد. نقرة التنقل والمسار الصوتي للبرنامج يقدمان أدلة مختلفة عند الفحص.",
+      "seo_title": "أصوات التنقل في Geo IPTV: افصل نقرات القوائم عن صوت البرنامج",
+      "seo_description": "استخدم ضوابط أصوات Apple TV لوصف عَرَض محدد. نقرة التنقل والمسار الصوتي للبرنامج يقدمان أدلة مختلفة عند الفحص.",
+      "sections": [
+        {
+          "heading": "حدد وقت صدور الصوت",
+          "paragraphs": [
+            "ابدأ فحص أصوات التنقل في Geo IPTV خارج المشغل. بمستوى مريح، لاحظ هل يصدر نقر عند الانتقال بين عناصر Apple TV، وصوت عند فتح تطبيق، وهل صوت البرنامج موجود. سجّل الطراز ومخرج الصوت الحالي. سماع نقرة لا يثبت توفر مسار صوتي معين أو عمله."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "اقرأ الضوابط المنفصلة",
+          "paragraphs": [
+            "توضح Apple نقرات التنقل والمؤثرات الصوتية والموسيقى ضمن الإعدادات، الفيديو والصوت على Apple TV 4K. هذه ضوابط منفصلة لاستجابة النظام. اقرأ حالاتها قبل المقارنة؛ قد تختلف الخيارات باختلاف المعدات والبرنامج. صمت القائمة قد يعكس تفضيلاً معطلاً عن قصد. لا تعتبره تقييداً لحساب Geo IPTV أو أمراً بتغيير لغة البرنامج."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-ke/guide/tv/atvba773c3c9/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "اجعل المقارنة محدودة",
+          "paragraphs": [
+            "بموافقة المالك، سجّل الحالة الأصلية وقارن خيار صوت القائمة المعني وحده، ثم أعده إن لم يكن مرغوباً. أبق المخرج ومستوى الصوت والمسار كما هي أثناء الملاحظة. إن كان البرنامج وحده صامتاً فأبلغ بذلك منفصلاً مع اسم المشغل ومثال مسموح دون عناوين خاصة. اترك تفضيلات تسهيلات الاستخدام. لا تتطلب معرفة أصوات التنقل إعادة تثبيت المشغل أو ضبط Apple TV أو طلب خطة أخرى."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "hi": {
+      "title": "Geo IPTV की नेविगेशन ध्वनियाँ: मेनू क्लिक और कार्यक्रम का ऑडियो अलग करें",
+      "excerpt": "खास लक्षण बताने के लिए Apple TV के मेनू ध्वनि नियंत्रण देखें। नेविगेशन क्लिक और कार्यक्रम की आवाज़ अलग प्रमाण देते हैं।",
+      "seo_title": "Geo IPTV की नेविगेशन ध्वनियाँ: मेनू क्लिक और कार्यक्रम का ऑडियो अलग करें",
+      "seo_description": "खास लक्षण बताने के लिए Apple TV के मेनू ध्वनि नियंत्रण देखें। नेविगेशन क्लिक और कार्यक्रम की आवाज़ अलग प्रमाण देते हैं।",
+      "sections": [
+        {
+          "heading": "आवाज़ का समय पहचानें",
+          "paragraphs": [
+            "Geo IPTV की नेविगेशन ध्वनियों की जाँच प्लेयर के बाहर शुरू करें। आरामदायक स्तर पर देखें कि Apple TV के मेनू में जाने पर क्लिक, ऐप खुलने पर ध्वनि और कार्यक्रम में ऑडियो आता है या नहीं। मॉडल और मौजूदा ध्वनि आउटपुट लिखें। मेनू क्लिक सुनना किसी खास कार्यक्रम की ऑडियो ट्रैक उपलब्ध या सही होने का प्रमाण नहीं।"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "अलग नियंत्रण पढ़ें",
+          "paragraphs": [
+            "Apple, Apple TV 4K की सेटिंग में वीडियो और ऑडियो के तहत नेविगेशन क्लिक तथा ध्वनि प्रभाव और संगीत बताता है। ये सिस्टम प्रतिक्रिया के अलग नियंत्रण हैं। तुलना से पहले मौजूदा स्थिति पढ़ें; उपकरण और सॉफ़्टवेयर के अनुसार विकल्प बदल सकते हैं। शांत मेनू जानबूझकर बंद की गई पसंद का परिणाम हो सकता है। इसे Geo IPTV खाते की रोक या कार्यक्रम की भाषा बदलने का निर्देश न समझें।"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-ke/guide/tv/atvba773c3c9/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "तुलना सीमित रखें",
+          "paragraphs": [
+            "मालिक की सहमति से मूल स्थिति लिखें और केवल संबंधित मेनू ध्वनि बदलकर तुलना करें; न चाहें तो पिछली स्थिति बहाल करें। निरीक्षण में आउटपुट, आवाज़ का स्तर और कार्यक्रम ट्रैक वही रखें। केवल कार्यक्रम मौन हो तो प्लेयर नाम और अनुमत उदाहरण अलग बताएँ, निजी मीडिया पते नहीं। सुलभता विकल्प यथावत रखें। नेविगेशन ध्वनि पहचानने के लिए प्लेयर दोबारा लगाना, Apple TV रीसेट या नया प्लान लेना जरूरी नहीं।"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "label": "Apple Support",
+      "url": "https://support.apple.com/en-ke/guide/tv/atvba773c3c9/tvos"
+    }
+  ]
+}

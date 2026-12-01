@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "site_key": "5g",
+  "publishing_date": "2026-12-01",
+  "topic": "Read Android Wi-Fi MAC and randomized network labels without exposing identifiers or assuming that a network address is a 5G Live IPTV player activation credential.",
+  "primary_keyword": "5G Live IPTV MAC address",
+  "slug": "5g-android-wifi-mac-labels-versus-player-identifiers",
+  "translations": {
+    "en": {
+      "title": "5G Live IPTV MAC address check: identify the screen before sharing a value",
+      "excerpt": "Android can show more than one network identifier. Read the label and purpose without disabling privacy or confusing Wi-Fi details with player access.",
+      "seo_title": "5G Live IPTV MAC address check: identify the screen before sharing a value",
+      "seo_description": "Android can show more than one network identifier. Read the label and purpose without disabling privacy or confusing Wi-Fi details with player access.",
+      "sections": [
+        {
+          "heading": "Ask which identifier is needed",
+          "paragraphs": [
+            "A 5G Live IPTV MAC address question should start with the exact screen requesting information. A router’s device list, Android network settings and a player’s account screen serve different purposes. Record the phone model and Android version, but keep the identifier itself private. Do not assume that a Wi-Fi address belongs in a player activation field or that an unfamiliar request comes from legitimate support."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Read Android’s two labels",
+          "paragraphs": [
+            "Google’s Android guidance distinguishes the phone’s Wi-Fi MAC address from a Randomized MAC address shown for a network on Android 10 and later. Menu paths vary; use the manufacturer’s instructions if the documented labels are absent. These are network identifiers, not passwords or evidence of a completed IPTV order. Finding two different labels alone does not demonstrate a faulty phone or provider outage."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/android/answer/9654714?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Preserve privacy and existing access",
+          "paragraphs": [
+            "Describe the label and location first, without posting the value, network name or an unredacted settings screenshot. Ask verified support to clarify any genuinely required identifier and its purpose. Do not disable randomization, copy another device’s address, change router access controls or reset the phone merely to make two screens match. Keep saved player details intact. Identifying a network field does not require purchasing another plan or installing a new player."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "es": {
+      "title": "Dirección MAC de 5G Live IPTV: identifica la pantalla antes de compartir datos",
+      "excerpt": "Android puede mostrar varios identificadores de red. Lee etiqueta y finalidad sin desactivar la privacidad ni confundir Wi-Fi con acceso al reproductor.",
+      "seo_title": "Dirección MAC de 5G Live IPTV: identifica la pantalla antes de compartir datos",
+      "seo_description": "Android puede mostrar varios identificadores de red. Lee etiqueta y finalidad sin desactivar la privacidad ni confundir Wi-Fi con acceso al reproductor.",
+      "sections": [
+        {
+          "heading": "Pregunta qué identificador hace falta",
+          "paragraphs": [
+            "Una consulta sobre la dirección MAC de 5G Live IPTV empieza por la pantalla exacta que pide información. La lista del router, los ajustes de Android y la cuenta del reproductor cumplen funciones distintas. Anota modelo y versión de Android, pero conserva el identificador en privado. No supongas que la dirección Wi-Fi corresponde a un campo de activación del reproductor ni que una petición desconocida procede de soporte legítimo."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lee las dos etiquetas de Android",
+          "paragraphs": [
+            "Google distingue la dirección MAC Wi-Fi del teléfono y la dirección MAC aleatoria de una red en Android 10 y posteriores. Las rutas varían; usa instrucciones del fabricante si faltan las etiquetas. Son identificadores de red, no contraseñas ni pruebas de un pedido IPTV completado. Ver dos etiquetas diferentes no demuestra un teléfono averiado ni una caída del proveedor."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/android/answer/9654714?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Conserva privacidad y acceso",
+          "paragraphs": [
+            "Describe primero etiqueta y ubicación sin publicar el valor, nombre de red ni captura sin ocultar datos. Pide a soporte verificado que aclare qué identificador necesita y para qué. No desactives la aleatorización, copies la dirección de otro equipo, cambies controles del router ni restablezcas el teléfono para hacer coincidir pantallas. Conserva los datos del reproductor. Identificar un campo de red no requiere otro plan ni instalar otro reproductor."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "fr": {
+      "title": "Adresse MAC de 5G Live IPTV : identifier l’écran avant de partager une valeur",
+      "excerpt": "Android peut afficher plusieurs identifiants réseau. Lisez leur rôle sans désactiver la confidentialité ni confondre Wi-Fi et accès au lecteur.",
+      "seo_title": "Adresse MAC de 5G Live IPTV : identifier l’écran avant de partager une valeur",
+      "seo_description": "Android peut afficher plusieurs identifiants réseau. Lisez leur rôle sans désactiver la confidentialité ni confondre Wi-Fi et accès au lecteur.",
+      "sections": [
+        {
+          "heading": "Demander quel identifiant est nécessaire",
+          "paragraphs": [
+            "Une question d’adresse MAC de 5G Live IPTV commence par l’écran exact qui demande des données. La liste du routeur, les réglages réseau Android et le compte du lecteur ont des fonctions différentes. Notez modèle et version Android, mais gardez l’identifiant privé. Ne supposez pas qu’une adresse Wi-Fi appartient au champ d’activation du lecteur ni qu’une demande inconnue vient d’un support légitime."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lire les deux libellés Android",
+          "paragraphs": [
+            "Google distingue l’adresse MAC Wi-Fi du téléphone et l’adresse MAC aléatoire d’un réseau sur Android 10 et versions ultérieures. Les chemins varient ; consultez le fabricant si ces libellés manquent. Ce sont des identifiants réseau, pas des mots de passe ni des preuves de commande IPTV terminée. Deux libellés différents ne prouvent pas un téléphone défectueux ou une panne du fournisseur."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/android/answer/9654714?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Préserver confidentialité et accès",
+          "paragraphs": [
+            "Décrivez d’abord le libellé et son emplacement sans publier valeur, nom du réseau ou capture non masquée. Demandez au support vérifié de préciser tout identifiant réellement nécessaire et son usage. Ne désactivez pas la randomisation, ne copiez pas l’adresse d’un autre appareil et ne modifiez ni contrôles du routeur ni téléphone pour faire correspondre les écrans. Gardez les accès du lecteur. Identifier un champ ne nécessite ni autre forfait ni nouveau lecteur."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "it": {
+      "title": "Indirizzo MAC di 5G Live IPTV: identifica la schermata prima di condividerlo",
+      "excerpt": "Android può mostrare più identificatori di rete. Leggi etichetta e scopo senza disattivare la privacy o confondere Wi-Fi e accesso al lettore.",
+      "seo_title": "Indirizzo MAC di 5G Live IPTV: identifica la schermata prima di condividerlo",
+      "seo_description": "Android può mostrare più identificatori di rete. Leggi etichetta e scopo senza disattivare la privacy o confondere Wi-Fi e accesso al lettore.",
+      "sections": [
+        {
+          "heading": "Chiedi quale identificatore serve",
+          "paragraphs": [
+            "Una domanda sull’indirizzo MAC di 5G Live IPTV parte dalla schermata esatta che richiede informazioni. Elenco del router, impostazioni Android e account del lettore hanno scopi diversi. Annota modello e versione Android, ma mantieni privato l’identificatore. Non presumere che l’indirizzo Wi-Fi vada inserito nell’attivazione del lettore o che una richiesta sconosciuta venga da assistenza legittima."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leggi le due etichette Android",
+          "paragraphs": [
+            "Google distingue l’indirizzo MAC Wi-Fi del telefono e l’indirizzo MAC casuale mostrato per una rete su Android 10 e successivi. I percorsi variano: consulta il produttore se mancano le etichette. Sono identificatori di rete, non password o prove di un ordine IPTV completato. Due etichette diverse non dimostrano telefono guasto o disservizio del fornitore."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/android/answer/9654714?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Conserva privacy e accesso",
+          "paragraphs": [
+            "Descrivi prima etichetta e posizione senza pubblicare valore, nome della rete o schermata non oscurata. Chiedi all’assistenza verificata quale identificatore serva davvero e perché. Non disattivare la randomizzazione, copiare l’indirizzo di un altro dispositivo, modificare accessi del router o ripristinare il telefono per far coincidere le schermate. Mantieni i dati del lettore. Identificare un campo non richiede altri piani o installazioni."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "nl": {
+      "title": "5G Live IPTV-MAC-adres: herken het scherm voordat je een waarde deelt",
+      "excerpt": "Android kan meerdere netwerkidentificaties tonen. Lees label en doel zonder privacy uit te schakelen of Wi-Fi met spelertoegang te verwarren.",
+      "seo_title": "5G Live IPTV-MAC-adres: herken het scherm voordat je een waarde deelt",
+      "seo_description": "Android kan meerdere netwerkidentificaties tonen. Lees label en doel zonder privacy uit te schakelen of Wi-Fi met spelertoegang te verwarren.",
+      "sections": [
+        {
+          "heading": "Vraag welke identificatie nodig is",
+          "paragraphs": [
+            "Begin bij een vraag over een 5G Live IPTV-MAC-adres met het exacte scherm dat informatie vraagt. De routerlijst, Android-netwerkinstellingen en het speleraccount dienen verschillende doelen. Noteer telefoonmodel en Android-versie, maar houd de waarde privé. Neem niet aan dat een Wi-Fi-adres in een activeringsveld van de speler hoort of dat een onbekend verzoek van echte ondersteuning komt."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lees de twee Android-labels",
+          "paragraphs": [
+            "Google onderscheidt het Wi-Fi-MAC-adres van de telefoon en het gerandomiseerde MAC-adres voor een netwerk op Android 10 en nieuwer. Menupaden verschillen; gebruik fabrikantaanwijzingen als de labels ontbreken. Dit zijn netwerkidentificaties, geen wachtwoorden of bewijs van een voltooide IPTV-bestelling. Twee verschillende labels bewijzen geen defecte telefoon of storing bij de aanbieder."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/android/answer/9654714?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Behoud privacy en bestaande toegang",
+          "paragraphs": [
+            "Beschrijf eerst label en locatie zonder waarde, netwerknaam of onbewerkte screenshot te publiceren. Vraag geverifieerde ondersteuning welke identificatie werkelijk nodig is en waarom. Schakel randomisatie niet uit, kopieer geen adres van een ander apparaat en wijzig geen routertoegang of telefooninstellingen om schermen te laten overeenkomen. Reset de telefoon niet en bewaar spelergegevens. Alleen een netwerkveld herkennen vereist geen extra plan of nieuwe speler."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "pt": {
+      "title": "Endereço MAC de 5G Live IPTV: identifique o ecrã antes de partilhar um valor",
+      "excerpt": "O Android pode mostrar vários identificadores de rede. Leia rótulo e finalidade sem desligar a privacidade nem confundir Wi-Fi com acesso ao leitor.",
+      "seo_title": "Endereço MAC de 5G Live IPTV: identifique o ecrã antes de partilhar um valor",
+      "seo_description": "O Android pode mostrar vários identificadores de rede. Leia rótulo e finalidade sem desligar a privacidade nem confundir Wi-Fi com acesso ao leitor.",
+      "sections": [
+        {
+          "heading": "Pergunte qual identificador é necessário",
+          "paragraphs": [
+            "Uma dúvida sobre o endereço MAC de 5G Live IPTV começa pelo ecrã exato que pede informações. A lista do router, as definições Android e a conta do leitor têm finalidades diferentes. Anote modelo e versão Android, mas preserve o identificador em privado. Não suponha que o endereço Wi-Fi pertence ao campo de ativação do leitor nem que um pedido desconhecido vem de assistência legítima."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leia os dois rótulos Android",
+          "paragraphs": [
+            "A Google distingue o endereço MAC Wi-Fi do telefone e o endereço MAC aleatório de uma rede no Android 10 e posteriores. Os caminhos variam; consulte o fabricante se faltarem os rótulos. São identificadores de rede, não palavras-passe nem provas de uma encomenda IPTV concluída. Duas etiquetas diferentes não demonstram aparelho avariado ou falha do fornecedor."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/android/answer/9654714?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Preserve privacidade e acesso",
+          "paragraphs": [
+            "Descreva primeiro rótulo e localização sem publicar valor, nome da rede ou captura não ocultada. Peça à assistência verificada que explique o identificador realmente necessário e a finalidade. Não desligue a aleatorização, copie o endereço de outro aparelho, altere controlos do router ou reponha o telefone para igualar ecrãs. Preserve os dados do leitor. Identificar um campo não exige outro plano nem instalar novo leitor."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ru": {
+      "title": "MAC-адрес 5G Live IPTV: определите экран до передачи значения",
+      "excerpt": "Android может показывать несколько сетевых идентификаторов. Прочитайте название и цель, не отключая защиту и не путая Wi-Fi с доступом в проигрыватель.",
+      "seo_title": "MAC-адрес 5G Live IPTV: определите экран до передачи значения",
+      "seo_description": "Android может показывать несколько сетевых идентификаторов. Прочитайте название и цель, не отключая защиту и не путая Wi-Fi с доступом в проигрыватель.",
+      "sections": [
+        {
+          "heading": "Уточните нужный идентификатор",
+          "paragraphs": [
+            "Вопрос о MAC-адресе 5G Live IPTV начните с точного экрана запроса. Список устройств роутера, сетевые настройки Android и аккаунт проигрывателя имеют разные цели. Запишите модель телефона и версию Android, но сохраните значение в тайне. Не считайте адрес Wi-Fi подходящим для поля активации проигрывателя и не принимайте неизвестный запрос за обращение настоящей поддержки."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Прочитайте два названия Android",
+          "paragraphs": [
+            "Google различает MAC-адрес Wi-Fi телефона и случайный MAC-адрес сети на Android 10 и новее. Пути меню отличаются; при отсутствии названий обратитесь к инструкции производителя. Это сетевые идентификаторы, не пароли или подтверждение заказа IPTV. Различие двух названий не доказывает неисправность телефона или сбой поставщика."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/android/answer/9654714?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Сохраните конфиденциальность и доступ",
+          "paragraphs": [
+            "Сначала опишите название и расположение без публикации значения, имени сети или неотредактированного снимка. Попросите проверенную поддержку уточнить действительно нужный идентификатор и цель. Не отключайте рандомизацию, не копируйте адрес другого устройства, не меняйте доступ роутера и не сбрасывайте телефон ради совпадения экранов. Сохраните данные проигрывателя. Определение сетевого поля не требует покупки другого плана или установки нового проигрывателя."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ur": {
+      "title": "5G Live IPTV کا MAC پتہ: قدر دینے سے پہلے اسکرین پہچانیں",
+      "excerpt": "Android میں ایک سے زیادہ نیٹ ورک شناختیں ہو سکتی ہیں۔ نجی حفاظت بند کیے بغیر نام اور مقصد سمجھیں، وائی فائی کو پلیئر کی رسائی نہ سمجھیں۔",
+      "seo_title": "5G Live IPTV کا MAC پتہ: قدر دینے سے پہلے اسکرین پہچانیں",
+      "seo_description": "Android میں ایک سے زیادہ نیٹ ورک شناختیں ہو سکتی ہیں۔ نجی حفاظت بند کیے بغیر نام اور مقصد سمجھیں، وائی فائی کو پلیئر کی رسائی نہ سمجھیں۔",
+      "sections": [
+        {
+          "heading": "پوچھیں کون سی شناخت مطلوب ہے",
+          "paragraphs": [
+            "5G Live IPTV کے MAC پتے کا سوال معلومات مانگنے والی درست اسکرین سے شروع کریں۔ روٹر کی آلات فہرست، Android نیٹ ورک ترتیبات اور پلیئر اکاؤنٹ کے الگ مقاصد ہیں۔ فون ماڈل اور Android ورژن لکھیں مگر شناخت کی قدر نجی رکھیں۔ یہ فرض نہ کریں کہ وائی فائی کا پتہ پلیئر کی فعالیت کے خانے میں دینا ہے، یا نامعلوم درخواست اصل معاونت کی ہے۔"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Android کے دو نام پڑھیں",
+          "paragraphs": [
+            "Google فون کے وائی فائی MAC پتے اور Android 10 یا بعد میں کسی نیٹ ورک کے لیے دکھائے جانے والے بے ترتیب MAC پتے میں فرق کرتا ہے۔ مینو کے راستے مختلف ہوتے ہیں؛ نام نہ ملیں تو بنانے والے کی ہدایت دیکھیں۔ یہ نیٹ ورک شناختیں ہیں، پاس ورڈ یا مکمل IPTV آرڈر کا ثبوت نہیں۔ دو الگ نام ملنا فون کی خرابی یا فراہم کنندہ کی بندش ثابت نہیں کرتا۔"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/android/answer/9654714?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "رازداری اور موجودہ رسائی بچائیں",
+          "paragraphs": [
+            "پہلے صرف نام اور مقام بتائیں؛ قدر، نیٹ ورک نام یا بغیر چھپائی ترتیبات کی تصویر شائع نہ کریں۔ تصدیق شدہ معاونت سے واقعی مطلوب شناخت اور اس کا مقصد پوچھیں۔ اسکرینیں ملانے کے لیے بے ترتیبی کی حفاظت بند نہ کریں، دوسرے آلے کا پتہ نقل نہ کریں، روٹر کی رسائی نہ بدلیں اور فون ری سیٹ نہ کریں۔ پلیئر کی محفوظ معلومات رکھیں۔ نیٹ ورک خانہ پہچاننے کے لیے دوسرا پلان خریدنا یا نیا پلیئر نصب کرنا ضروری نہیں۔"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ar": {
+      "title": "عنوان MAC في 5G Live IPTV: حدد الشاشة قبل مشاركة القيمة",
+      "excerpt": "قد يعرض Android أكثر من معرّف للشبكة. اقرأ التسمية والغرض دون تعطيل الخصوصية أو الخلط بين تفاصيل Wi-Fi ودخول المشغل.",
+      "seo_title": "عنوان MAC في 5G Live IPTV: حدد الشاشة قبل مشاركة القيمة",
+      "seo_description": "قد يعرض Android أكثر من معرّف للشبكة. اقرأ التسمية والغرض دون تعطيل الخصوصية أو الخلط بين تفاصيل Wi-Fi ودخول المشغل.",
+      "sections": [
+        {
+          "heading": "اسأل عن المعرّف المطلوب",
+          "paragraphs": [
+            "ابدأ سؤال عنوان MAC في 5G Live IPTV بالشاشة المحددة التي تطلب المعلومات. قائمة الراوتر وإعدادات شبكة Android وحساب المشغل لها أغراض مختلفة. سجّل طراز الهاتف وإصدار Android، لكن أبق قيمة المعرّف خاصة. لا تفترض أن عنوان Wi-Fi يناسب حقل تفعيل المشغل أو أن طلباً مجهولاً صادر من دعم شرعي."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "اقرأ تسميتي Android",
+          "paragraphs": [
+            "تميز Google بين عنوان MAC لشبكة Wi-Fi في الهاتف وعنوان MAC العشوائي المعروض لشبكة على Android 10 والأحدث. تختلف المسارات؛ استخدم تعليمات المصنع عند غياب التسميات. هذه معرّفات شبكة وليست كلمات مرور أو إثبات إتمام طلب IPTV. اختلاف التسميتين وحده لا يدل على هاتف معطل أو انقطاع المزود."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/android/answer/9654714?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "احفظ الخصوصية والوصول الحالي",
+          "paragraphs": [
+            "صف التسمية والموقع أولاً دون نشر القيمة أو اسم الشبكة أو لقطة غير منقحة. اطلب من الدعم الموثوق توضيح المعرّف اللازم فعلاً وغرضه. لا تعطل العشوائية ولا تنسخ عنوان جهاز آخر ولا تغير قيود الراوتر ولا تعد ضبط الهاتف لمجرد مطابقة شاشتين. احتفظ ببيانات المشغل المحفوظة. معرفة حقل شبكة لا تتطلب شراء خطة أخرى أو تثبيت مشغل جديد."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "hi": {
+      "title": "5G Live IPTV का MAC पता: मान साझा करने से पहले स्क्रीन पहचानें",
+      "excerpt": "Android में एक से अधिक नेटवर्क पहचान दिख सकती हैं। गोपनीयता बंद किए बिना नाम और उद्देश्य पढ़ें; वाई-फ़ाई को प्लेयर पहुँच न समझें।",
+      "seo_title": "5G Live IPTV का MAC पता: मान साझा करने से पहले स्क्रीन पहचानें",
+      "seo_description": "Android में एक से अधिक नेटवर्क पहचान दिख सकती हैं। गोपनीयता बंद किए बिना नाम और उद्देश्य पढ़ें; वाई-फ़ाई को प्लेयर पहुँच न समझें।",
+      "sections": [
+        {
+          "heading": "पूछें कौन सी पहचान चाहिए",
+          "paragraphs": [
+            "5G Live IPTV के MAC पते के सवाल में जानकारी माँगती सही स्क्रीन से शुरू करें। राउटर की उपकरण सूची, Android की नेटवर्क सेटिंग और प्लेयर के खाते के अलग उद्देश्य हैं। फ़ोन मॉडल और Android संस्करण लिखें, लेकिन पहचान का मान निजी रखें। वाई-फ़ाई का पता प्लेयर के सक्रियण फ़ील्ड में डालना है या अनजान अनुरोध असली सहायता का है, ऐसा न मानें।"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Android के दोनों नाम पढ़ें",
+          "paragraphs": [
+            "Google फ़ोन के वाई-फ़ाई MAC पते और Android 10 या बाद में नेटवर्क के लिए दिखने वाले रैंडम MAC पते को अलग बताता है। मेनू के रास्ते बदलते हैं; नाम न मिलें तो निर्माता के निर्देश देखें। ये नेटवर्क पहचान हैं, पासवर्ड या पूरा IPTV ऑर्डर होने का प्रमाण नहीं। दो अलग नाम मिलना खराब फ़ोन या प्रदाता की सेवा बंद होना साबित नहीं करता।"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/android/answer/9654714?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "गोपनीयता और पहुँच बचाएँ",
+          "paragraphs": [
+            "पहले नाम और जगह बताएँ; मान, नेटवर्क नाम या बिना छिपाई सेटिंग का स्क्रीनशॉट प्रकाशित न करें। सत्यापित सहायता से सचमुच जरूरी पहचान और उद्देश्य पूछें। स्क्रीन मिलाने के लिए रैंडमाइज़ेशन बंद न करें, दूसरे उपकरण का पता न लें, राउटर की पहुँच न बदलें और फ़ोन रीसेट न करें। प्लेयर की सहेजी जानकारी रखें। नेटवर्क फ़ील्ड पहचानने के लिए नया प्लान या नया प्लेयर जरूरी नहीं।"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "label": "Google Support",
+      "url": "https://support.google.com/android/answer/9654714?hl=en"
+    }
+  ]
+}
