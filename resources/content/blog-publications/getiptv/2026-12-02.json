@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "site_key": "getiptv",
+  "publishing_date": "2026-12-02",
+  "topic": "Separate Google TV content-preference ratings from Get IPTV player catalogues and confirmed Opplex or Filex purchase, setup and access conditions.",
+  "primary_keyword": "Get IPTV recommendation ratings",
+  "slug": "getiptv-google-tv-recommendation-ratings-versus-service-access",
+  "translations": {
+    "en": {
+      "title": "Get IPTV recommendation ratings: liking a title does not unlock it",
+      "excerpt": "Understand Google TV’s preference controls without confusing a recommendation with service access. Keep household choices and actual order details separate.",
+      "seo_title": "Get IPTV recommendation ratings: liking a title does not unlock it",
+      "seo_description": "Understand Google TV’s preference controls without confusing a recommendation with service access. Keep household choices and actual order details separate.",
+      "sections": [
+        {
+          "heading": "Identify where the rating appears",
+          "paragraphs": [
+            "A Get IPTV recommendation ratings question should identify the Google TV screen rather than treating every thumbs-up button as part of the installed player. Note the device and selected household profile without sharing personal details. A title on the home screen is a suggestion, not proof that it belongs to an Opplex or Filex plan. Liking it does not complete a purchase or verify playback permissions."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Read the documented preference controls",
+          "paragraphs": [
+            "Google documents rating suggestions under the selected profile’s Content preferences on a Google TV device. It also describes Like and Dislike controls on supported title-detail pages. Availability is not universal across every title and streaming service. Read the actual labels before acting, and ask the owner before changing household preferences. Do not assume a rating changes the catalogue or saved settings inside every separate player."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/googletv/answer/10070483?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Return to the actual service question",
+          "paragraphs": [
+            "If the owner chooses to rate suggestions, keep that task separate from diagnosing an unavailable item. Record the player’s actual message and confirm the provider, duration and recorded setup state through the appropriate existing order. Player licence fees can be separate from the service. Filex connection allowances remain unconfirmed. Do not buy another plan, reset Google TV or alter privacy protections merely because a suggested title cannot be opened. Recommendation feedback is not a guarantee of availability or a substitute for checking access."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "es": {
+      "title": "Valoraciones de recomendaciones de Get IPTV: indicar gusto no da acceso",
+      "excerpt": "Entiende las preferencias de Google TV sin confundir una recomendación con acceso al servicio. Separa decisiones del hogar y datos reales del pedido.",
+      "seo_title": "Valoraciones de recomendaciones de Get IPTV: indicar gusto no da acceso",
+      "seo_description": "Entiende las preferencias de Google TV sin confundir una recomendación con acceso al servicio. Separa decisiones del hogar y datos reales del pedido.",
+      "sections": [
+        {
+          "heading": "Identifica dónde aparece la valoración",
+          "paragraphs": [
+            "La consulta sobre valoraciones de recomendaciones de Get IPTV debe identificar la pantalla de Google TV, sin atribuir todos los pulgares al reproductor. Anota dispositivo y perfil del hogar sin datos personales. Un título en el inicio es una sugerencia, no prueba de pertenecer al plan Opplex o Filex. Indicar que gusta no completa una compra ni verifica permisos de reproducción."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lee los controles documentados",
+          "paragraphs": [
+            "Google documenta valorar sugerencias en Preferencias de contenido del perfil en un dispositivo Google TV. También describe Me gusta y No me gusta en detalles de títulos compatibles. No están disponibles en todos los títulos y servicios. Lee las etiquetas reales y pregunta al propietario antes de cambiar preferencias del hogar. No supongas que valorar cambia el catálogo o ajustes de cada reproductor independiente."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/googletv/answer/10070483?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Vuelve a la pregunta del servicio",
+          "paragraphs": [
+            "Si el propietario quiere valorar, separa esa tarea de investigar contenido inaccesible. Anota el mensaje del reproductor y confirma proveedor, duración y configuración registrada en el pedido existente. La licencia puede costar aparte y las conexiones Filex no están confirmadas. No compres otro plan, restablezcas Google TV ni debilites privacidad porque no abra una sugerencia. La valoración no garantiza disponibilidad ni sustituye comprobar el acceso."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "fr": {
+      "title": "Avis sur les recommandations Get IPTV : aimer un titre ne le débloque pas",
+      "excerpt": "Comprenez les préférences Google TV sans confondre recommandation et accès au service. Séparez choix du foyer et détails réels de la commande.",
+      "seo_title": "Avis sur les recommandations Get IPTV : aimer un titre ne le débloque pas",
+      "seo_description": "Comprenez les préférences Google TV sans confondre recommandation et accès au service. Séparez choix du foyer et détails réels de la commande.",
+      "sections": [
+        {
+          "heading": "Identifier l’endroit de l’avis",
+          "paragraphs": [
+            "Une question sur les avis de recommandations Get IPTV doit identifier l’écran Google TV sans attribuer tout bouton d’appréciation au lecteur installé. Notez appareil et profil du foyer sans données personnelles. Un titre à l’accueil est une suggestion, pas une preuve d’inclusion dans un forfait Opplex ou Filex. L’aimer ne termine pas un achat et ne vérifie pas les droits de lecture."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lire les commandes documentées",
+          "paragraphs": [
+            "Google décrit la notation des suggestions dans Préférences de contenu du profil sur un appareil Google TV. Il décrit aussi J’aime et Je n’aime pas sur certaines fiches. Leur disponibilité n’est pas universelle. Lisez les libellés présents et demandez l’accord du propriétaire avant de modifier les préférences du foyer. Ne supposez pas qu’un avis change catalogue et réglages de chaque lecteur distinct."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/googletv/answer/10070483?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Revenir à la question du service",
+          "paragraphs": [
+            "Si le propriétaire souhaite noter, séparez cette tâche du diagnostic d’un élément inaccessible. Relevez le message du lecteur et confirmez fournisseur, durée et configuration enregistrée via la commande existante. La licence peut coûter à part et les connexions Filex restent non confirmées. N’achetez pas un autre forfait, ne réinitialisez pas Google TV et ne réduisez pas la confidentialité pour une suggestion inaccessible. Un avis ne garantit pas la disponibilité et ne remplace pas la vérification de l’accès."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "it": {
+      "title": "Valutazioni dei consigli Get IPTV: apprezzare un titolo non lo sblocca",
+      "excerpt": "Comprendi le preferenze Google TV senza confondere consigli e accesso al servizio. Separa le scelte domestiche dai dettagli effettivi dell’ordine.",
+      "seo_title": "Valutazioni dei consigli Get IPTV: apprezzare un titolo non lo sblocca",
+      "seo_description": "Comprendi le preferenze Google TV senza confondere consigli e accesso al servizio. Separa le scelte domestiche dai dettagli effettivi dell’ordine.",
+      "sections": [
+        {
+          "heading": "Identifica dove appare la valutazione",
+          "paragraphs": [
+            "Una domanda sulle valutazioni dei consigli Get IPTV deve identificare la schermata Google TV, senza attribuire ogni pulsante al lettore installato. Annota dispositivo e profilo domestico senza dati personali. Un titolo nella Home è un suggerimento, non prova d’inclusione in un piano Opplex o Filex. Apprezzarlo non completa acquisti né verifica autorizzazioni di riproduzione."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leggi i controlli documentati",
+          "paragraphs": [
+            "Google descrive la valutazione dei suggerimenti in Preferenze contenuti del profilo su un dispositivo Google TV. Descrive anche Mi piace e Non mi piace nei dettagli dei titoli supportati. Non sono disponibili per tutti i titoli e servizi. Leggi le etichette reali e chiedi al proprietario prima di modificare preferenze domestiche. Non presumere che una valutazione cambi catalogo o impostazioni dei singoli lettori."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/googletv/answer/10070483?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Torna alla domanda sul servizio",
+          "paragraphs": [
+            "Se il proprietario vuole valutare, separa l’attività dalla diagnosi di contenuti inaccessibili. Registra il messaggio del lettore e conferma fornitore, durata e configurazione registrata nell’ordine esistente. La licenza può costare a parte e le connessioni Filex restano non confermate. Non acquistare altri piani, ripristinare Google TV o indebolire privacy per una proposta non apribile. Valutare non garantisce disponibilità e non sostituisce il controllo dell’accesso."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "nl": {
+      "title": "Get IPTV-aanbevelingen beoordelen: een titel leuk vinden ontgrendelt niets",
+      "excerpt": "Begrijp Google TV-voorkeuren zonder aanbevelingen met toegang te verwarren. Houd huishoudvoorkeuren en werkelijke bestelgegevens gescheiden.",
+      "seo_title": "Get IPTV-aanbevelingen beoordelen: een titel leuk vinden ontgrendelt niets",
+      "seo_description": "Begrijp Google TV-voorkeuren zonder aanbevelingen met toegang te verwarren. Houd huishoudvoorkeuren en werkelijke bestelgegevens gescheiden.",
+      "sections": [
+        {
+          "heading": "Bepaal waar de beoordeling staat",
+          "paragraphs": [
+            "Benoem bij Get IPTV-aanbevelingen beoordelen het Google TV-scherm in plaats van iedere duimknop aan de speler toe te schrijven. Noteer apparaat en huishoudprofiel zonder persoonsgegevens. Een titel op het beginscherm is een suggestie, geen bewijs van opname in een Opplex- of Filex-plan. Leuk vinden rondt geen aankoop af en bevestigt geen afspeeltoegang."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lees de beschreven voorkeuren",
+          "paragraphs": [
+            "Google beschrijft suggesties beoordelen onder Contentvoorkeuren van het gekozen profiel op Google TV. Het beschrijft ook Leuk en Niet leuk op ondersteunde detailpagina’s. Die zijn niet voor iedere titel of dienst beschikbaar. Lees de aanwezige labels en vraag toestemming voordat je huishoudvoorkeuren verandert. Neem niet aan dat een beoordeling de catalogus of instellingen van iedere afzonderlijke speler wijzigt."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/googletv/answer/10070483?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Ga terug naar de dienstvraag",
+          "paragraphs": [
+            "Houd een gewenste beoordeling apart van onderzoek naar een onbereikbaar item. Noteer de echte spelermelding en bevestig aanbieder, looptijd en geregistreerde installatie via de bestaande bestelling. Spelerlicenties kunnen apart kosten; Filex-verbindingslimieten zijn onbevestigd. Koop geen extra plan, reset Google TV niet en verminder geen privacy omdat een suggestie niet opent. Beoordelen garandeert geen beschikbaarheid en vervangt geen toegangscontrole."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "pt": {
+      "title": "Avaliações das recomendações Get IPTV: gostar não desbloqueia um título",
+      "excerpt": "Entenda as preferências Google TV sem confundir recomendação e acesso ao serviço. Separe escolhas da casa e detalhes reais da encomenda.",
+      "seo_title": "Avaliações das recomendações Get IPTV: gostar não desbloqueia um título",
+      "seo_description": "Entenda as preferências Google TV sem confundir recomendação e acesso ao serviço. Separe escolhas da casa e detalhes reais da encomenda.",
+      "sections": [
+        {
+          "heading": "Identifique onde surge a avaliação",
+          "paragraphs": [
+            "Uma dúvida sobre avaliações das recomendações Get IPTV deve identificar o ecrã Google TV, sem atribuir todo o botão ao leitor instalado. Anote aparelho e perfil doméstico sem dados pessoais. Um título no início é sugestão, não prova de inclusão num plano Opplex ou Filex. Gostar não conclui compra nem confirma permissão de reprodução."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leia os controlos documentados",
+          "paragraphs": [
+            "A Google descreve avaliar sugestões em Preferências de conteúdo do perfil num aparelho Google TV. Também descreve Gosto e Não gosto em detalhes de títulos suportados. Não estão disponíveis para todos os títulos e serviços. Leia os rótulos reais e peça autorização antes de mudar preferências da casa. Não suponha que avaliar modifica catálogo ou definições de todos os leitores separados."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/googletv/answer/10070483?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Volte à questão do serviço",
+          "paragraphs": [
+            "Se o proprietário quiser avaliar, separe isso da investigação de conteúdo inacessível. Registe a mensagem real do leitor e confirme fornecedor, duração e configuração registada na encomenda existente. A licença pode custar à parte e as ligações Filex estão por confirmar. Não compre outro plano, reponha Google TV ou reduza privacidade por uma sugestão não abrir. Avaliar não garante disponibilidade nem substitui verificar o acesso."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ru": {
+      "title": "Оценки рекомендаций Get IPTV: отметка «нравится» не открывает доступ",
+      "excerpt": "Разберитесь в предпочтениях Google TV, не путая рекомендации с доступом услуги. Отделяйте выбор семьи от фактических сведений заказа.",
+      "seo_title": "Оценки рекомендаций Get IPTV: отметка «нравится» не открывает доступ",
+      "seo_description": "Разберитесь в предпочтениях Google TV, не путая рекомендации с доступом услуги. Отделяйте выбор семьи от фактических сведений заказа.",
+      "sections": [
+        {
+          "heading": "Определите экран оценки",
+          "paragraphs": [
+            "Вопрос об оценках рекомендаций Get IPTV должен указывать экран Google TV, а не относить любую кнопку одобрения к установленному проигрывателю. Запишите устройство и семейный профиль без личных данных. Название на главном экране — предложение, не доказательство включения в Opplex или Filex. Отметка не завершает покупку и не подтверждает разрешение просмотра."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Прочитайте описанные настройки",
+          "paragraphs": [
+            "Google описывает оценку предложений в предпочтениях контента выбранного профиля на устройстве Google TV. Также описаны отметки «нравится» и «не нравится» на поддерживаемых страницах. Они доступны не для каждого произведения и сервиса. Прочитайте реальные названия и спросите владельца до изменения семейных предпочтений. Не считайте оценку изменением каталога или настроек каждого отдельного проигрывателя."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/googletv/answer/10070483?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Вернитесь к вопросу услуги",
+          "paragraphs": [
+            "Если владелец хочет оценивать предложения, отделите это от проверки недоступного материала. Запишите сообщение проигрывателя и подтвердите поставщика, срок и состояние настройки по существующему заказу. Лицензия может оплачиваться отдельно, лимиты Filex не подтверждены. Не покупайте другой план, не сбрасывайте Google TV и не ослабляйте конфиденциальность из-за неоткрывающейся рекомендации. Оценка не гарантирует доступность и не заменяет проверку доступа."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ur": {
+      "title": "Get IPTV کی سفارشات کی درجہ بندی: پسند کرنا مواد نہیں کھولتا",
+      "excerpt": "Google TV کی ترجیحات سمجھیں، سفارش کو سروس کی رسائی نہ سمجھیں۔ گھریلو پسند اور اصل آرڈر کی تفصیلات الگ رکھیں۔",
+      "seo_title": "Get IPTV کی سفارشات کی درجہ بندی: پسند کرنا مواد نہیں کھولتا",
+      "seo_description": "Google TV کی ترجیحات سمجھیں، سفارش کو سروس کی رسائی نہ سمجھیں۔ گھریلو پسند اور اصل آرڈر کی تفصیلات الگ رکھیں۔",
+      "sections": [
+        {
+          "heading": "درجہ بندی کی اسکرین پہچانیں",
+          "paragraphs": [
+            "Get IPTV کی سفارشات کی درجہ بندی کے سوال میں Google TV کی درست اسکرین بتائیں؛ ہر پسند کا بٹن نصب پلیئر کا نہ سمجھیں۔ ذاتی معلومات کے بغیر آلہ اور منتخب گھریلو پروفائل لکھیں۔ مرکزی صفحے کا عنوان ایک تجویز ہے، Opplex یا Filex پلان میں شامل ہونے کا ثبوت نہیں۔ پسند کرنا خریداری مکمل یا ویڈیو کی اجازت کی تصدیق نہیں کرتا۔"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "دستاویزی ترجیحات پڑھیں",
+          "paragraphs": [
+            "Google، Google TV آلے پر منتخب پروفائل کی مواد کی ترجیحات میں تجاویز کی درجہ بندی بیان کرتا ہے۔ موزوں عنوان کے تفصیلی صفحے پر پسند اور ناپسند کے انتخاب بھی بیان ہیں۔ ہر عنوان اور سروس پر یہ دستیاب نہیں۔ اصل نام پڑھیں اور گھر کی ترجیحات بدلنے سے پہلے مالک کی اجازت لیں۔ یہ فرض نہ کریں کہ درجہ بندی ہر الگ پلیئر کا کیٹلاگ یا محفوظ ترتیب بدلتی ہے۔"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/googletv/answer/10070483?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "اصل سروس کا سوال الگ دیکھیں",
+          "paragraphs": [
+            "مالک درجہ بندی چاہے تو اسے کسی مواد کے نہ کھلنے کی جانچ سے الگ رکھیں۔ پلیئر کا اصل پیغام لکھیں اور موجودہ آرڈر سے فراہم کنندہ، مدت اور درج شدہ ترتیب کی تصدیق کریں۔ پلیئر لائسنس کی قیمت الگ ہو سکتی ہے؛ Filex کے کنکشن کی اجازت غیر تصدیق شدہ ہے۔ تجویز نہ کھلے تو صرف اسی وجہ سے دوسرا پلان نہ خریدیں، Google TV ری سیٹ نہ کریں اور رازداری کم نہ کریں۔ درجہ بندی دستیابی کی ضمانت یا رسائی کی جانچ کا بدل نہیں۔"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ar": {
+      "title": "تقييم توصيات Get IPTV: الإعجاب بعنوان لا يفتح الوصول إليه",
+      "excerpt": "افهم تفضيلات Google TV دون الخلط بين توصية ووصول الخدمة. افصل اختيارات المنزل عن تفاصيل الطلب الفعلية ومعلوماته المؤكدة.",
+      "seo_title": "تقييم توصيات Get IPTV: الإعجاب بعنوان لا يفتح الوصول إليه",
+      "seo_description": "افهم تفضيلات Google TV دون الخلط بين توصية ووصول الخدمة. افصل اختيارات المنزل عن تفاصيل الطلب الفعلية ومعلوماته المؤكدة.",
+      "sections": [
+        {
+          "heading": "حدد شاشة التقييم",
+          "paragraphs": [
+            "ينبغي لسؤال تقييم توصيات Get IPTV تحديد شاشة Google TV، لا اعتبار كل زر إعجاب تابعاً للمشغل المثبت. سجّل الجهاز والملف المنزلي دون بيانات شخصية. العنوان على الرئيسية اقتراح لا دليل إدراجه في Opplex أو Filex. الإعجاب لا يتم شراءً ولا يؤكد أذونات المشاهدة."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "اقرأ ضوابط التفضيلات الموثقة",
+          "paragraphs": [
+            "توضح Google تقييم الاقتراحات ضمن تفضيلات المحتوى للملف المختار على جهاز Google TV. وتوضح إعجاب وعدم إعجاب في صفحات التفاصيل المدعومة. ليست متاحة لكل عنوان وخدمة. اقرأ التسميات الحقيقية واسأل المالك قبل تعديل تفضيلات المنزل. لا تفترض أن تقييماً يغير كتالوج كل مشغل مستقل أو إعداداته."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/googletv/answer/10070483?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "عد إلى سؤال الخدمة الفعلي",
+          "paragraphs": [
+            "إن أراد المالك التقييم، افصله عن تشخيص مادة غير متاحة. سجّل رسالة المشغل وأكد المزود والمدة وحالة الإعداد من الطلب الموجود. قد تكلف رخصة المشغل منفصلة، وحدود Filex غير مؤكدة. لا تشتر خطة أخرى أو تضبط Google TV أو تضعف الخصوصية لأن اقتراحاً لا يفتح. التقييم ليس ضمان توفر ولا بديلاً عن التحقق من الوصول."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "hi": {
+      "title": "Get IPTV सिफारिश रेटिंग: पसंद करने से शीर्षक नहीं खुलता",
+      "excerpt": "Google TV की पसंद समझें, सिफारिश को सेवा की पहुँच न मानें। घरेलू प्राथमिकताओं और असली ऑर्डर की जानकारी को अलग रखें।",
+      "seo_title": "Get IPTV सिफारिश रेटिंग: पसंद करने से शीर्षक नहीं खुलता",
+      "seo_description": "Google TV की पसंद समझें, सिफारिश को सेवा की पहुँच न मानें। घरेलू प्राथमिकताओं और असली ऑर्डर की जानकारी को अलग रखें।",
+      "sections": [
+        {
+          "heading": "रेटिंग की स्क्रीन पहचानें",
+          "paragraphs": [
+            "Get IPTV सिफारिश रेटिंग के सवाल में Google TV की सही स्क्रीन बताएँ; हर पसंद बटन को स्थापित प्लेयर का न समझें। निजी जानकारी के बिना उपकरण और घरेलू प्रोफ़ाइल लिखें। होम स्क्रीन का शीर्षक सुझाव है, Opplex या Filex प्लान में होने का प्रमाण नहीं। पसंद करना खरीद पूरी या देखने की अनुमति की पुष्टि नहीं करता।"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "दस्तावेज़ में बताई पसंद पढ़ें",
+          "paragraphs": [
+            "Google, Google TV उपकरण पर चुनी प्रोफ़ाइल की सामग्री प्राथमिकताओं में सुझाव रेट करना बताता है। समर्थित विवरण पेज पर पसंद और नापसंद विकल्प भी बताता है। हर शीर्षक और सेवा में ये नहीं मिलते। असली नाम पढ़ें और घरेलू पसंद बदलने से पहले मालिक से पूछें। रेटिंग से हर अलग प्लेयर का कैटलॉग या सहेजी सेटिंग बदलने का अनुमान न लगाएँ।"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/googletv/answer/10070483?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "असली सेवा का सवाल अलग देखें",
+          "paragraphs": [
+            "मालिक रेटिंग चाहे तो इसे अनुपलब्ध सामग्री की जाँच से अलग रखें। प्लेयर का असली संदेश लिखें और मौजूदा ऑर्डर से प्रदाता, अवधि और दर्ज सेटअप की पुष्टि करें। प्लेयर लाइसेंस का शुल्क अलग हो सकता है; Filex के कनेक्शन अपुष्ट हैं। सुझाव न खुलने पर केवल इसी कारण दूसरा प्लान न खरीदें, Google TV रीसेट या गोपनीयता कमजोर न करें। रेटिंग उपलब्धता की गारंटी या पहुँच जाँच का विकल्प नहीं।"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "label": "Google Support",
+      "url": "https://support.google.com/googletv/answer/10070483?hl=en"
+    }
+  ]
+}

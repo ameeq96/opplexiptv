@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "site_key": "iptvsubscription",
+  "publishing_date": "2026-12-02",
+  "topic": "Identify an existing desktop Chrome profile without confusing browser identity, public plan bookmarks and private Opplex or Filex order/payment access.",
+  "primary_keyword": "IPTV Subscription browser profile",
+  "slug": "iptvsubscription-chrome-browser-profile-versus-service-order",
+  "translations": {
+    "en": {
+      "title": "IPTV Subscription browser profile: a Chrome identity is not your order",
+      "excerpt": "Check the existing Chrome profile when a public plan bookmark seems missing. Keep browser organisation separate from provider access and payment evidence.",
+      "seo_title": "IPTV Subscription browser profile: a Chrome identity is not your order",
+      "seo_description": "Check the existing Chrome profile when a public plan bookmark seems missing. Keep browser organisation separate from provider access and payment evidence.",
+      "sections": [
+        {
+          "heading": "Identify the browser context",
+          "paragraphs": [
+            "An IPTV Subscription browser profile check starts at Chrome’s profile control on a trusted computer. The current browser profile may differ from the one previously used for public plan research. Note that distinction without sharing a profile name, email address or browsing history. A different avatar alone does not mean an Opplex or Filex account changed, a subscription expired or a payment failed."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Read what Chrome keeps separate",
+          "paragraphs": [
+            "Google describes profiles as separate collections of bookmarks, history, passwords and other browser settings. Its desktop guide explains how to choose an existing profile. Ask the device owner which profile is appropriate; do not open another person’s profile to search for an order. Profiles are not a security barrier against somebody who already has access to the computer, so keep private access links off shared research notes."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chrome/answer/2364824?co=GENIE.Platform%3DDesktop&hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Recover context without deleting data",
+          "paragraphs": [
+            "With the owner’s agreement, return to the intended existing profile and check only the relevant public plan bookmark. Do not delete a profile, reset Chrome or enable syncing merely to find it; removing a profile can erase its local browser information. Confirm the actual provider, duration and recorded order separately. Player licence costs may be separate, and Filex connection allowances are unconfirmed. Missing browser bookmarks do not justify another payment or prove that saved player access stopped working."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "es": {
+      "title": "Perfil del navegador de IPTV Subscription: Chrome no confirma tu pedido",
+      "excerpt": "Comprueba el perfil existente de Chrome si falta un marcador de planes. Separa la organización del navegador del acceso y las pruebas de pago.",
+      "seo_title": "Perfil del navegador de IPTV Subscription: Chrome no confirma tu pedido",
+      "seo_description": "Comprueba el perfil existente de Chrome si falta un marcador de planes. Separa la organización del navegador del acceso y las pruebas de pago.",
+      "sections": [
+        {
+          "heading": "Identifica el contexto del navegador",
+          "paragraphs": [
+            "La revisión del perfil del navegador de IPTV Subscription empieza en el control de perfil de Chrome en un ordenador fiable. Puede ser distinto del usado para consultar planes públicos. Anota la diferencia sin compartir nombre, correo ni historial. Otro avatar no significa que cambiara la cuenta Opplex o Filex, caducara la suscripción o fallara un pago."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lee qué mantiene separado Chrome",
+          "paragraphs": [
+            "Google describe perfiles con marcadores, historial, contraseñas y ajustes separados. La guía de ordenador explica cómo elegir un perfil existente. Pregunta al propietario cuál corresponde; no abras el de otra persona para buscar pedidos. Los perfiles no impiden el acceso de alguien que ya usa el ordenador, por lo que los enlaces privados deben quedar fuera de notas compartidas."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chrome/answer/2364824?co=GENIE.Platform%3DDesktop&hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Recupera contexto sin borrar datos",
+          "paragraphs": [
+            "Con permiso, vuelve al perfil previsto y comprueba solo el marcador público relevante. No elimines perfiles, restablezcas Chrome ni actives sincronización para encontrarlo: quitar un perfil puede borrar sus datos locales. Confirma proveedor, duración y pedido registrado aparte. La licencia del reproductor puede costar por separado y las conexiones Filex no están confirmadas. Un marcador ausente no justifica otro pago ni prueba que el acceso del reproductor dejó de funcionar."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "fr": {
+      "title": "Profil navigateur IPTV Subscription : Chrome ne confirme pas la commande",
+      "excerpt": "Vérifiez le profil Chrome existant si un favori d’offre manque. Séparez rangement du navigateur, accès fournisseur et preuve de paiement.",
+      "seo_title": "Profil navigateur IPTV Subscription : Chrome ne confirme pas la commande",
+      "seo_description": "Vérifiez le profil Chrome existant si un favori d’offre manque. Séparez rangement du navigateur, accès fournisseur et preuve de paiement.",
+      "sections": [
+        {
+          "heading": "Identifier le contexte du navigateur",
+          "paragraphs": [
+            "La vérification du profil navigateur IPTV Subscription commence au sélecteur Chrome sur un ordinateur fiable. Il peut différer du profil utilisé pour rechercher des offres publiques. Notez cette différence sans divulguer nom, courriel ou historique. Un autre avatar ne signifie pas changement de compte Opplex ou Filex, expiration d’abonnement ou paiement échoué."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lire ce que Chrome sépare",
+          "paragraphs": [
+            "Google décrit des profils séparant favoris, historique, mots de passe et réglages. Le guide ordinateur explique le choix d’un profil existant. Demandez au propriétaire lequel convient ; n’ouvrez pas celui d’autrui pour chercher une commande. Les profils ne protègent pas contre une personne ayant déjà accès à l’ordinateur : gardez les liens privés hors des notes partagées."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chrome/answer/2364824?co=GENIE.Platform%3DDesktop&hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Retrouver le contexte sans effacer",
+          "paragraphs": [
+            "Avec autorisation, revenez au profil prévu et cherchez seulement le favori public pertinent. Ne supprimez pas de profil, ne réinitialisez pas Chrome et n’activez pas la synchronisation pour cela ; retirer un profil peut effacer ses informations locales. Confirmez séparément fournisseur, durée et commande enregistrée. La licence du lecteur peut coûter à part et les connexions Filex restent non confirmées. Un favori absent ne justifie pas un nouveau paiement et ne prouve pas la perte d’accès au lecteur."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "it": {
+      "title": "Profilo browser IPTV Subscription: Chrome non identifica il tuo ordine",
+      "excerpt": "Controlla il profilo Chrome esistente se manca un preferito del piano. Separa organizzazione del browser, accesso al servizio e prova di pagamento.",
+      "seo_title": "Profilo browser IPTV Subscription: Chrome non identifica il tuo ordine",
+      "seo_description": "Controlla il profilo Chrome esistente se manca un preferito del piano. Separa organizzazione del browser, accesso al servizio e prova di pagamento.",
+      "sections": [
+        {
+          "heading": "Identifica il contesto del browser",
+          "paragraphs": [
+            "Il controllo del profilo browser IPTV Subscription inizia dal selettore Chrome su un computer affidabile. Il profilo può differire da quello usato per i piani pubblici. Annota la differenza senza condividere nome, email o cronologia. Un avatar diverso non significa account Opplex o Filex cambiato, abbonamento scaduto o pagamento fallito."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leggi cosa separa Chrome",
+          "paragraphs": [
+            "Google descrive profili che separano preferiti, cronologia, password e impostazioni. La guida desktop spiega come scegliere un profilo esistente. Chiedi al proprietario quale usare; non aprire quello altrui per cercare ordini. I profili non proteggono da chi ha già accesso al computer: mantieni i link privati fuori dalle note condivise."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chrome/answer/2364824?co=GENIE.Platform%3DDesktop&hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Recupera il contesto senza cancellare",
+          "paragraphs": [
+            "Con il consenso, torna al profilo previsto e cerca solo il preferito pubblico pertinente. Non eliminare profili, ripristinare Chrome o attivare sincronizzazione per trovarlo: rimuovere un profilo può cancellare informazioni locali. Conferma separatamente fornitore, durata e ordine registrato. La licenza del lettore può costare a parte e le connessioni Filex non sono confermate. Un preferito mancante non giustifica altri pagamenti né prova che l’accesso al lettore sia cessato."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "nl": {
+      "title": "IPTV Subscription-browserprofiel: Chrome-identiteit is geen bestelling",
+      "excerpt": "Controleer het bestaande Chrome-profiel als een openbare planbladwijzer ontbreekt. Houd browserindeling, toegang en betaalbewijs afzonderlijk.",
+      "seo_title": "IPTV Subscription-browserprofiel: Chrome-identiteit is geen bestelling",
+      "seo_description": "Controleer het bestaande Chrome-profiel als een openbare planbladwijzer ontbreekt. Houd browserindeling, toegang en betaalbewijs afzonderlijk.",
+      "sections": [
+        {
+          "heading": "Bepaal de browsercontext",
+          "paragraphs": [
+            "Begin de controle van een IPTV Subscription-browserprofiel bij de profielknop op een vertrouwde computer. Het profiel kan verschillen van dat waarmee je openbare plannen bekeek. Noteer dit zonder profielnaam, e-mailadres of geschiedenis te delen. Een ander plaatje betekent geen gewijzigd Opplex- of Filex-account, verlopen abonnement of mislukte betaling."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lees wat Chrome afzonderlijk bewaart",
+          "paragraphs": [
+            "Google beschrijft profielen met aparte bladwijzers, geschiedenis, wachtwoorden en instellingen. De desktopuitleg beschrijft een bestaand profiel kiezen. Vraag de eigenaar welk profiel bedoeld is; open geen profiel van iemand anders om bestellingen te zoeken. Profielen houden iemand met toegang tot de computer niet tegen; bewaar privékoppelingen buiten gedeelde onderzoeksnotities."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chrome/answer/2364824?co=GENIE.Platform%3DDesktop&hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Herstel context zonder gegevens te wissen",
+          "paragraphs": [
+            "Ga met toestemming terug naar het bedoelde profiel en bekijk alleen de relevante openbare bladwijzer. Verwijder geen profiel, reset Chrome niet en activeer geen synchronisatie om die te vinden: profielverwijdering kan lokale browsergegevens wissen. Bevestig aanbieder, looptijd en geregistreerde bestelling apart. Een spelerlicentie kan extra kosten en Filex-verbindingslimieten zijn onbevestigd. Een ontbrekende bladwijzer rechtvaardigt geen extra betaling en bewijst geen verlies van spelertoegang."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "pt": {
+      "title": "Perfil do navegador IPTV Subscription: Chrome não é a sua encomenda",
+      "excerpt": "Verifique o perfil Chrome existente se faltar um favorito de planos. Separe a organização do navegador do acesso ao serviço e da prova de pagamento.",
+      "seo_title": "Perfil do navegador IPTV Subscription: Chrome não é a sua encomenda",
+      "seo_description": "Verifique o perfil Chrome existente se faltar um favorito de planos. Separe a organização do navegador do acesso ao serviço e da prova de pagamento.",
+      "sections": [
+        {
+          "heading": "Identifique o contexto do navegador",
+          "paragraphs": [
+            "A verificação do perfil do navegador IPTV Subscription começa no seletor Chrome de um computador fiável. Pode não ser o perfil usado para consultar planos públicos. Anote a diferença sem partilhar nome, correio eletrónico ou histórico. Outro avatar não significa conta Opplex ou Filex alterada, assinatura expirada ou pagamento falhado."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leia o que o Chrome separa",
+          "paragraphs": [
+            "A Google descreve perfis com favoritos, histórico, palavras-passe e definições separados. O guia para computador explica escolher um perfil existente. Pergunte ao proprietário qual usar; não abra o perfil de outra pessoa para procurar encomendas. Perfis não impedem alguém com acesso ao computador de os abrir; mantenha ligações privadas fora de notas partilhadas."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chrome/answer/2364824?co=GENIE.Platform%3DDesktop&hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Recupere contexto sem apagar dados",
+          "paragraphs": [
+            "Com autorização, volte ao perfil pretendido e procure apenas o favorito público relevante. Não elimine perfis, reponha o Chrome nem ative sincronização só para o encontrar: remover um perfil pode apagar dados locais. Confirme fornecedor, duração e encomenda registada à parte. A licença do leitor pode custar separadamente e as ligações Filex não estão confirmadas. Um favorito ausente não justifica outro pagamento nem prova perda do acesso no leitor."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ru": {
+      "title": "Профиль браузера IPTV Subscription: профиль Chrome не является заказом",
+      "excerpt": "Проверьте существующий профиль Chrome, если пропала закладка плана. Отделяйте порядок в браузере от доступа поставщика и доказательства оплаты.",
+      "seo_title": "Профиль браузера IPTV Subscription: профиль Chrome не является заказом",
+      "seo_description": "Проверьте существующий профиль Chrome, если пропала закладка плана. Отделяйте порядок в браузере от доступа поставщика и доказательства оплаты.",
+      "sections": [
+        {
+          "heading": "Определите контекст браузера",
+          "paragraphs": [
+            "Проверку профиля браузера IPTV Subscription начните с переключателя Chrome на доверенном компьютере. Текущий профиль может отличаться от использованного для открытых планов. Отметьте разницу без имени, почты или истории просмотра. Другая аватарка не означает смену аккаунта Opplex или Filex, истечение подписки или сбой оплаты."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Прочитайте, что разделяет Chrome",
+          "paragraphs": [
+            "Google описывает профили с отдельными закладками, историей, паролями и настройками. Руководство компьютера объясняет выбор существующего профиля. Спросите владельца, какой подходит; не открывайте чужой профиль ради заказа. Профили не защищают от человека с доступом к компьютеру, поэтому частные ссылки не должны попадать в общие заметки."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chrome/answer/2364824?co=GENIE.Platform%3DDesktop&hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Верните контекст без удаления",
+          "paragraphs": [
+            "С разрешения вернитесь к нужному профилю и проверьте только открытую закладку плана. Не удаляйте профиль, не сбрасывайте Chrome и не включайте синхронизацию ради поиска: удаление может стереть местные данные браузера. Отдельно подтвердите поставщика, срок и состояние заказа. Лицензия проигрывателя может стоить отдельно, лимиты Filex не подтверждены. Пропавшая закладка не оправдывает повторную оплату и не доказывает остановку доступа проигрывателя."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ur": {
+      "title": "IPTV Subscription کا براؤزر پروفائل: Chrome کی شناخت آپ کا آرڈر نہیں",
+      "excerpt": "عوامی پلان کا بک مارک غائب لگے تو موجودہ Chrome پروفائل دیکھیں۔ براؤزر کی ترتیب، فراہم کنندہ کی رسائی اور ادائیگی کا ثبوت الگ رکھیں۔",
+      "seo_title": "IPTV Subscription کا براؤزر پروفائل: Chrome کی شناخت آپ کا آرڈر نہیں",
+      "seo_description": "عوامی پلان کا بک مارک غائب لگے تو موجودہ Chrome پروفائل دیکھیں۔ براؤزر کی ترتیب، فراہم کنندہ کی رسائی اور ادائیگی کا ثبوت الگ رکھیں۔",
+      "sections": [
+        {
+          "heading": "براؤزر کا سیاق پہچانیں",
+          "paragraphs": [
+            "IPTV Subscription کے براؤزر پروفائل کی جانچ معتبر کمپیوٹر کے Chrome پروفائل کنٹرول سے شروع کریں۔ موجودہ پروفائل عوامی پلان دیکھنے والے سابقہ پروفائل سے مختلف ہو سکتا ہے۔ نام، ای میل یا تاریخ بتائے بغیر فرق لکھیں۔ الگ تصویر کا مطلب Opplex یا Filex اکاؤنٹ بدلنا، سبسکرپشن ختم ہونا یا ادائیگی ناکام ہونا نہیں۔"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Chrome کیا الگ رکھتا ہے پڑھیں",
+          "paragraphs": [
+            "Google پروفائل میں بک مارکس، تاریخ، پاس ورڈ اور ترتیبات الگ رکھنے کی وضاحت کرتا ہے۔ کمپیوٹر کی ہدایت موجودہ پروفائل چننا بتاتی ہے۔ مالک سے درست پروفائل پوچھیں؛ آرڈر ڈھونڈنے کے لیے کسی اور کا پروفائل نہ کھولیں۔ کمپیوٹر تک رسائی رکھنے والا شخص پروفائل بدل سکتا ہے، اس لیے نجی روابط مشترکہ تحقیقی نوٹ میں نہ رکھیں۔"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chrome/answer/2364824?co=GENIE.Platform%3DDesktop&hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "ڈیٹا مٹائے بغیر سیاق واپس لائیں",
+          "paragraphs": [
+            "مالک کی اجازت سے مطلوب پروفائل پر جائیں اور صرف متعلقہ عوامی بک مارک دیکھیں۔ اسے ڈھونڈنے کے لیے پروفائل حذف، Chrome ری سیٹ یا ہم وقتی چالو نہ کریں؛ پروفائل ہٹانے سے مقامی معلومات مٹ سکتی ہیں۔ اصل فراہم کنندہ، مدت اور درج آرڈر الگ تصدیق کریں۔ پلیئر لائسنس کا خرچ الگ ہو سکتا ہے اور Filex کے کنکشن غیر تصدیق شدہ ہیں۔ غائب بک مارک دوسری ادائیگی کا جواز یا پلیئر رسائی بند ہونے کا ثبوت نہیں۔"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ar": {
+      "title": "ملف متصفح IPTV Subscription: هوية Chrome ليست طلبك",
+      "excerpt": "تحقق من ملف Chrome الحالي عند غياب إشارة مرجعية لخطة عامة. افصل تنظيم المتصفح عن وصول المزود وعن دليل الدفع.",
+      "seo_title": "ملف متصفح IPTV Subscription: هوية Chrome ليست طلبك",
+      "seo_description": "تحقق من ملف Chrome الحالي عند غياب إشارة مرجعية لخطة عامة. افصل تنظيم المتصفح عن وصول المزود وعن دليل الدفع.",
+      "sections": [
+        {
+          "heading": "حدد سياق المتصفح",
+          "paragraphs": [
+            "ابدأ فحص ملف متصفح IPTV Subscription بزر ملف Chrome على كمبيوتر موثوق. قد يختلف عن الملف المستخدم لبحث الخطط العامة سابقاً. سجّل الفرق دون اسم أو بريد أو سجل تصفح. صورة مختلفة لا تعني تغير حساب Opplex أو Filex أو انتهاء الاشتراك أو فشل الدفع."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "اقرأ ما يفصله Chrome",
+          "paragraphs": [
+            "تصف Google ملفات تفصل الإشارات والسجل وكلمات المرور والإعدادات. يوضح دليل الكمبيوتر اختيار ملف موجود. اسأل المالك عن المناسب؛ لا تفتح ملف شخص آخر للبحث عن طلب. الملفات لا تمنع شخصاً يملك وصولاً للكمبيوتر من تبديلها، لذا أبق الروابط الخاصة خارج الملاحظات المشتركة."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chrome/answer/2364824?co=GENIE.Platform%3DDesktop&hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "استعد السياق دون مسح",
+          "paragraphs": [
+            "بموافقة المالك، عد للملف المقصود وتحقق فقط من الإشارة العامة المعنية. لا تحذف ملفاً أو تضبط Chrome أو تفعل المزامنة لمجرد العثور عليها؛ حذف الملف قد يمحو بياناته المحلية. أكد المزود والمدة والطلب المسجل منفصلين. قد تكلف رخصة المشغل منفصلة وحدود Filex غير مؤكدة. غياب إشارة لا يبرر دفعاً آخر ولا يثبت توقف وصول المشغل."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "hi": {
+      "title": "IPTV Subscription ब्राउज़र प्रोफ़ाइल: Chrome की पहचान आपका ऑर्डर नहीं",
+      "excerpt": "सार्वजनिक प्लान का बुकमार्क गायब लगे तो मौजूदा Chrome प्रोफ़ाइल देखें। ब्राउज़र की व्यवस्था, सेवा पहुँच और भुगतान प्रमाण अलग रखें।",
+      "seo_title": "IPTV Subscription ब्राउज़र प्रोफ़ाइल: Chrome की पहचान आपका ऑर्डर नहीं",
+      "seo_description": "सार्वजनिक प्लान का बुकमार्क गायब लगे तो मौजूदा Chrome प्रोफ़ाइल देखें। ब्राउज़र की व्यवस्था, सेवा पहुँच और भुगतान प्रमाण अलग रखें।",
+      "sections": [
+        {
+          "heading": "ब्राउज़र का संदर्भ पहचानें",
+          "paragraphs": [
+            "IPTV Subscription ब्राउज़र प्रोफ़ाइल की जाँच भरोसेमंद कंप्यूटर के Chrome प्रोफ़ाइल नियंत्रण से शुरू करें। मौजूदा प्रोफ़ाइल पहले सार्वजनिक प्लान देखने वाली से अलग हो सकती है। नाम, ईमेल या इतिहास बताए बिना फर्क लिखें। अलग तस्वीर का मतलब Opplex या Filex खाता बदलना, सदस्यता समाप्त होना या भुगतान विफल होना नहीं।"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Chrome क्या अलग रखता है पढ़ें",
+          "paragraphs": [
+            "Google प्रोफ़ाइल में बुकमार्क, इतिहास, पासवर्ड और सेटिंग अलग रखने की जानकारी देता है। कंप्यूटर गाइड मौजूदा प्रोफ़ाइल चुनना बताती है। मालिक से सही प्रोफ़ाइल पूछें; ऑर्डर खोजने के लिए दूसरे की प्रोफ़ाइल न खोलें। कंप्यूटर तक पहुँच वाला व्यक्ति प्रोफ़ाइल बदल सकता है, इसलिए निजी लिंक साझा खोज नोट में न रखें।"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/chrome/answer/2364824?co=GENIE.Platform%3DDesktop&hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "डेटा मिटाए बिना संदर्भ लौटाएँ",
+          "paragraphs": [
+            "मालिक की अनुमति से सही प्रोफ़ाइल में लौटें और केवल संबंधित सार्वजनिक बुकमार्क देखें। उसे पाने के लिए प्रोफ़ाइल न हटाएँ, Chrome रीसेट या सिंक चालू न करें; प्रोफ़ाइल हटाने से स्थानीय जानकारी मिट सकती है। वास्तविक प्रदाता, अवधि और दर्ज ऑर्डर की अलग पुष्टि करें। प्लेयर लाइसेंस का खर्च अलग और Filex के कनेक्शन अपुष्ट हैं। गायब बुकमार्क दूसरा भुगतान करने का कारण या प्लेयर पहुँच बंद होने का प्रमाण नहीं।"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "label": "Google Support",
+      "url": "https://support.google.com/chrome/answer/2364824?co=GENIE.Platform%3DDesktop&hl=en"
+    }
+  ]
+}

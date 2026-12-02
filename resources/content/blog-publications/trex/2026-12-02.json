@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "site_key": "trex",
+  "publishing_date": "2026-12-02",
+  "topic": "Distinguish VLC for Android local media folder scanning from provider catalogue access, preserving files, existing permissions and Trex IPTV one-connection limits.",
+  "primary_keyword": "Trex IPTV media scanning",
+  "slug": "trex-vlc-local-media-library-folders-versus-provider-catalogue",
+  "translations": {
+    "en": {
+      "title": "Trex IPTV media scanning: local folders are not a provider catalogue",
+      "excerpt": "Read VLC’s folder-scanning choices before treating an empty local library as missing service content. Preserve files, permissions and saved access.",
+      "seo_title": "Trex IPTV media scanning: local folders are not a provider catalogue",
+      "seo_description": "Read VLC’s folder-scanning choices before treating an empty local library as missing service content. Preserve files, permissions and saved access.",
+      "sections": [
+        {
+          "heading": "Identify the list being inspected",
+          "paragraphs": [
+            "A Trex IPTV media scanning check begins with the list’s location. Is VLC for Android showing media stored on the phone, or are you opening an existing provider connection? Record the player version and the screen name. An empty local media list does not establish that a subscription expired or that a provider removed programmes. Use a file you own or may access when checking local discovery."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Read the folder selection first",
+          "paragraphs": [
+            "VideoLAN documents Media library folders as the locations included in VLC’s library scan. Its separate Auto rescan option looks for new or deleted device media at application startup. These controls describe local discovery rather than a provider catalogue refresh. Read the currently selected folders before changing them. A selected parent folder also affects its subfolders, so consult the documented selection rules rather than repeatedly toggling unrelated locations."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/general_settings.html"
+            }
+          ]
+        },
+        {
+          "heading": "Keep the check limited",
+          "paragraphs": [
+            "With the owner’s agreement, compare only the intended folder selection and keep a note of its original state. Do not delete or move files, clear the media database or grant broad new permissions merely to populate a list. Keep private folder names and stream addresses out of support screenshots. Trex IPTV 8K allows one simultaneous connection; leave one playback session. If the actual problem is provider access, report that separately instead of buying another plan to repair a local scan."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "es": {
+      "title": "Escaneo multimedia de Trex IPTV: carpetas locales y catálogo son distintos",
+      "excerpt": "Lee las carpetas que examina VLC antes de confundir una biblioteca local vacía con contenido del servicio perdido. Conserva archivos, permisos y acceso.",
+      "seo_title": "Escaneo multimedia de Trex IPTV: carpetas locales y catálogo son distintos",
+      "seo_description": "Lee las carpetas que examina VLC antes de confundir una biblioteca local vacía con contenido del servicio perdido. Conserva archivos, permisos y acceso.",
+      "sections": [
+        {
+          "heading": "Identifica la lista que miras",
+          "paragraphs": [
+            "La revisión del escaneo multimedia de Trex IPTV empieza por la ubicación de la lista. ¿VLC para Android muestra archivos del teléfono o abres una conexión existente del proveedor? Anota versión y nombre de la pantalla. Una lista local vacía no prueba que caducó la suscripción ni que el proveedor retiró programas. Para comprobar el descubrimiento local usa un archivo propio o autorizado."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lee primero la selección de carpetas",
+          "paragraphs": [
+            "VideoLAN describe Carpetas de la biblioteca multimedia como ubicaciones incluidas en el examen de VLC. La opción separada de reexploración automática busca archivos nuevos o eliminados al iniciar la aplicación. Estos controles son de descubrimiento local, no de actualización del catálogo del proveedor. Lee las carpetas elegidas antes de cambiarlas. Seleccionar una carpeta superior afecta a las subcarpetas: consulta las reglas en lugar de alternar ubicaciones ajenas."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/general_settings.html"
+            }
+          ]
+        },
+        {
+          "heading": "Limita la comprobación",
+          "paragraphs": [
+            "Con permiso del propietario, compara solo la carpeta prevista y conserva el estado inicial. No borres ni muevas archivos, limpies la base multimedia ni concedas permisos amplios para llenar la lista. Oculta carpetas privadas y direcciones de emisión en capturas. Trex IPTV 8K permite una conexión simultánea: mantén una sesión. Si falla el acceso del proveedor, descríbelo aparte en lugar de comprar otro plan para arreglar el examen local."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "fr": {
+      "title": "Analyse des médias Trex IPTV : dossiers locaux et catalogue sont distincts",
+      "excerpt": "Lisez les dossiers analysés par VLC avant de confondre bibliothèque locale vide et contenu du service perdu. Préservez fichiers, permissions et accès.",
+      "seo_title": "Analyse des médias Trex IPTV : dossiers locaux et catalogue sont distincts",
+      "seo_description": "Lisez les dossiers analysés par VLC avant de confondre bibliothèque locale vide et contenu du service perdu. Préservez fichiers, permissions et accès.",
+      "sections": [
+        {
+          "heading": "Identifier la liste consultée",
+          "paragraphs": [
+            "La vérification de l’analyse des médias Trex IPTV commence par l’emplacement de la liste. VLC pour Android montre-t-il des fichiers du téléphone ou ouvrez-vous une connexion fournisseur existante ? Notez version et nom de l’écran. Une liste locale vide ne prouve ni expiration de l’abonnement ni retrait de programmes. Utilisez un fichier personnel ou autorisé pour vérifier la découverte locale."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lire la sélection des dossiers",
+          "paragraphs": [
+            "VideoLAN décrit les dossiers de bibliothèque comme les emplacements inclus dans l’analyse VLC. L’option distincte d’analyse automatique recherche les fichiers ajoutés ou supprimés au démarrage. Ces commandes concernent la découverte locale, pas l’actualisation d’un catalogue fournisseur. Lisez les dossiers sélectionnés avant modification. Choisir un dossier parent affecte aussi les sous-dossiers ; consultez les règles plutôt que modifier des emplacements sans rapport."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/general_settings.html"
+            }
+          ]
+        },
+        {
+          "heading": "Limiter la vérification",
+          "paragraphs": [
+            "Avec l’accord du propriétaire, comparez seulement le dossier voulu et notez son état initial. Ne supprimez ou déplacez aucun fichier, n’effacez pas la base multimédia et n’accordez pas de nouvelles permissions larges pour remplir la liste. Masquez dossiers privés et adresses de flux dans les captures. Trex IPTV 8K autorise une connexion simultanée : gardez une session. Signalez un problème fournisseur séparément au lieu d’acheter un autre forfait pour réparer une analyse locale."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "it": {
+      "title": "Scansione multimediale Trex IPTV: cartelle locali e catalogo sono diversi",
+      "excerpt": "Leggi le cartelle esaminate da VLC prima di confondere una libreria locale vuota con contenuti persi. Conserva file, permessi e accesso salvato.",
+      "seo_title": "Scansione multimediale Trex IPTV: cartelle locali e catalogo sono diversi",
+      "seo_description": "Leggi le cartelle esaminate da VLC prima di confondere una libreria locale vuota con contenuti persi. Conserva file, permessi e accesso salvato.",
+      "sections": [
+        {
+          "heading": "Identifica la lista osservata",
+          "paragraphs": [
+            "Il controllo della scansione multimediale Trex IPTV parte dalla posizione della lista. VLC per Android mostra file del telefono o stai aprendo una connessione esistente del fornitore? Annota versione e schermata. Una lista locale vuota non dimostra abbonamento scaduto o programmi rimossi. Per verificare la scoperta locale usa un file tuo o autorizzato."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leggi prima le cartelle selezionate",
+          "paragraphs": [
+            "VideoLAN descrive le cartelle della libreria come posizioni incluse nella scansione VLC. La funzione separata di scansione automatica cerca file nuovi o eliminati all’avvio dell’app. Questi controlli riguardano la scoperta locale, non l’aggiornamento del catalogo del fornitore. Leggi le cartelle scelte prima di cambiarle. Selezionare una cartella principale influisce sulle sottocartelle: consulta le regole senza modificare ripetutamente posizioni estranee."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/general_settings.html"
+            }
+          ]
+        },
+        {
+          "heading": "Limita la verifica",
+          "paragraphs": [
+            "Con il consenso del proprietario, confronta solo la cartella prevista e annota lo stato iniziale. Non eliminare o spostare file, cancellare il database multimediale o concedere ampi permessi nuovi per riempire la lista. Oscura nomi privati e indirizzi dei flussi nelle schermate. Trex IPTV 8K permette una connessione simultanea: mantieni una sessione. Segnala separatamente l’accesso del fornitore senza comprare un altro piano per correggere una scansione locale."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "nl": {
+      "title": "Trex IPTV-media scannen: lokale mappen zijn geen aanbiedercatalogus",
+      "excerpt": "Lees welke mappen VLC scant voordat je een lege lokale bibliotheek als verdwenen dienstinhoud ziet. Bewaar bestanden, rechten en opgeslagen toegang.",
+      "seo_title": "Trex IPTV-media scannen: lokale mappen zijn geen aanbiedercatalogus",
+      "seo_description": "Lees welke mappen VLC scant voordat je een lege lokale bibliotheek als verdwenen dienstinhoud ziet. Bewaar bestanden, rechten en opgeslagen toegang.",
+      "sections": [
+        {
+          "heading": "Bepaal welke lijst je bekijkt",
+          "paragraphs": [
+            "Begin een controle van Trex IPTV-media scannen bij de locatie van de lijst. Toont VLC voor Android telefoonbestanden of open je een bestaande verbinding met de aanbieder? Noteer versie en schermnaam. Een lege lokale lijst bewijst geen verlopen abonnement of verwijderde programma’s. Gebruik een eigen of toegestaan bestand voor lokale herkenning."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lees eerst de mapselectie",
+          "paragraphs": [
+            "VideoLAN beschrijft mediabibliotheekmappen als locaties die VLC scant. De afzonderlijke automatische herscan zoekt bij het starten naar nieuwe of verwijderde apparaatbestanden. Deze instellingen betreffen lokale herkenning, geen vernieuwing van een aanbiedercatalogus. Lees de geselecteerde mappen voordat je iets wijzigt. Een geselecteerde bovenliggende map beïnvloedt ook submappen; raadpleeg de regels in plaats van willekeurig andere locaties te wijzigen."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/general_settings.html"
+            }
+          ]
+        },
+        {
+          "heading": "Houd de controle beperkt",
+          "paragraphs": [
+            "Vergelijk met toestemming alleen de bedoelde map en noteer de oorspronkelijke stand. Verwijder of verplaats geen bestanden, wis geen database en geef geen ruime nieuwe rechten alleen om de lijst te vullen. Houd privémappen en streamadressen buiten screenshots. Trex IPTV 8K staat één gelijktijdige verbinding toe; houd één afspeelsessie. Beschrijf een probleem met aanbiederstoegang apart in plaats van een extra plan te kopen voor een lokale scan."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "pt": {
+      "title": "Pesquisa multimédia Trex IPTV: pastas locais não são catálogo do fornecedor",
+      "excerpt": "Leia as pastas analisadas pelo VLC antes de confundir biblioteca local vazia com conteúdo perdido. Preserve ficheiros, permissões e acesso guardado.",
+      "seo_title": "Pesquisa multimédia Trex IPTV: pastas locais não são catálogo do fornecedor",
+      "seo_description": "Leia as pastas analisadas pelo VLC antes de confundir biblioteca local vazia com conteúdo perdido. Preserve ficheiros, permissões e acesso guardado.",
+      "sections": [
+        {
+          "heading": "Identifique a lista observada",
+          "paragraphs": [
+            "A verificação da pesquisa multimédia Trex IPTV começa pela localização da lista. O VLC para Android mostra ficheiros do telefone ou está a abrir uma ligação existente do fornecedor? Anote versão e ecrã. Uma lista local vazia não prova assinatura expirada nem programas removidos. Use um ficheiro próprio ou autorizado para verificar a descoberta local."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leia primeiro as pastas escolhidas",
+          "paragraphs": [
+            "A VideoLAN descreve as pastas da biblioteca como locais incluídos na pesquisa VLC. A análise automática separada procura ficheiros novos ou eliminados ao iniciar a aplicação. São controlos de descoberta local, não de atualização do catálogo do fornecedor. Leia as pastas selecionadas antes de alterar. Escolher uma pasta principal afeta subpastas; consulte as regras em vez de mudar repetidamente locais alheios."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/general_settings.html"
+            }
+          ]
+        },
+        {
+          "heading": "Limite a verificação",
+          "paragraphs": [
+            "Com autorização, compare só a pasta pretendida e registe o estado original. Não apague ou mova ficheiros, limpe a base multimédia nem conceda permissões amplas novas para encher a lista. Oculte pastas privadas e endereços de emissão nas capturas. Trex IPTV 8K permite uma ligação simultânea; mantenha uma sessão. Descreva problemas do fornecedor à parte, sem comprar outro plano para corrigir uma análise local."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ru": {
+      "title": "Сканирование медиа Trex IPTV: локальные папки не каталог поставщика",
+      "excerpt": "Прочитайте выбор папок VLC, прежде чем считать пустую локальную библиотеку потерянным контентом услуги. Сохраните файлы, разрешения и доступ.",
+      "seo_title": "Сканирование медиа Trex IPTV: локальные папки не каталог поставщика",
+      "seo_description": "Прочитайте выбор папок VLC, прежде чем считать пустую локальную библиотеку потерянным контентом услуги. Сохраните файлы, разрешения и доступ.",
+      "sections": [
+        {
+          "heading": "Определите просматриваемый список",
+          "paragraphs": [
+            "Проверку сканирования медиа Trex IPTV начните с расположения списка. VLC для Android показывает файлы телефона или вы открываете существующее подключение поставщика? Запишите версию и название экрана. Пустой локальный список не доказывает истечение подписки или удаление программ поставщиком. Для местной проверки используйте свой или разрешённый файл."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Сначала прочитайте выбор папок",
+          "paragraphs": [
+            "VideoLAN описывает папки медиабиблиотеки как места, включённые в сканирование VLC. Отдельная автоматическая проверка ищет новые или удалённые файлы при запуске. Это локальное обнаружение, а не обновление каталога поставщика. Прочитайте текущий выбор до изменений. Выбранная родительская папка влияет на вложенные; изучите правила вместо переключения посторонних мест."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/general_settings.html"
+            }
+          ]
+        },
+        {
+          "heading": "Ограничьте проверку",
+          "paragraphs": [
+            "С согласия владельца сравните только нужную папку и запишите исходное состояние. Не удаляйте и не перемещайте файлы, не очищайте медиабазу и не давайте широкие разрешения ради заполнения списка. Скройте частные папки и адреса потоков на снимках. Trex IPTV 8K разрешает одно одновременное подключение; оставьте одну сессию. Проблему доступа поставщика опишите отдельно, не покупая другой план ради локального сканирования."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ur": {
+      "title": "Trex IPTV کی میڈیا تلاش: مقامی فولڈر فراہم کنندہ کا کیٹلاگ نہیں",
+      "excerpt": "مقامی لائبریری خالی ہونے کو سروس کا مواد غائب سمجھنے سے پہلے VLC کے منتخب فولڈر دیکھیں۔ فائلیں، اجازتیں اور محفوظ رسائی برقرار رکھیں۔",
+      "seo_title": "Trex IPTV کی میڈیا تلاش: مقامی فولڈر فراہم کنندہ کا کیٹلاگ نہیں",
+      "seo_description": "مقامی لائبریری خالی ہونے کو سروس کا مواد غائب سمجھنے سے پہلے VLC کے منتخب فولڈر دیکھیں۔ فائلیں، اجازتیں اور محفوظ رسائی برقرار رکھیں۔",
+      "sections": [
+        {
+          "heading": "دیکھی جانے والی فہرست پہچانیں",
+          "paragraphs": [
+            "Trex IPTV کی میڈیا تلاش کی جانچ فہرست کی جگہ سے شروع کریں۔ کیا Android کا VLC فون کی فائلیں دکھاتا ہے یا آپ فراہم کنندہ کا موجودہ رابطہ کھول رہے ہیں؟ پلیئر ورژن اور اسکرین کا نام لکھیں۔ مقامی فہرست خالی ہونا سبسکرپشن ختم ہونے یا پروگرام ہٹنے کا ثبوت نہیں۔ مقامی تلاش دیکھنے کے لیے اپنی یا مجاز فائل استعمال کریں۔"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "منتخب فولڈر پہلے پڑھیں",
+          "paragraphs": [
+            "VideoLAN کے مطابق میڈیا لائبریری فولڈر وہ جگہیں ہیں جنہیں VLC تلاش میں شامل کرتا ہے۔ الگ خودکار دوبارہ تلاش، ایپ شروع ہونے پر نئی یا حذف شدہ مقامی فائلیں دیکھتی ہے۔ یہ مقامی تلاش ہے، فراہم کنندہ کے کیٹلاگ کی تازہ کاری نہیں۔ تبدیلی سے پہلے موجودہ فولڈر پڑھیں۔ مرکزی فولڈر منتخب ہونے سے ذیلی فولڈر بھی متاثر ہوتے ہیں؛ غیر متعلق جگہیں بدلنے کے بجائے انتخاب کی ہدایت دیکھیں۔"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/general_settings.html"
+            }
+          ]
+        },
+        {
+          "heading": "جانچ محدود رکھیں",
+          "paragraphs": [
+            "مالک کی اجازت سے صرف مطلوب فولڈر کا موازنہ کریں اور اصل حالت لکھیں۔ فہرست بھرنے کے لیے فائل حذف یا منتقل نہ کریں، میڈیا ڈیٹابیس صاف نہ کریں اور نئی وسیع اجازت نہ دیں۔ تصاویر میں نجی فولڈر نام اور اسٹریم پتے نہ دکھائیں۔ Trex IPTV 8K ایک بیک وقت کنکشن دیتا ہے؛ ایک نشست رکھیں۔ اصل مسئلہ فراہم کنندہ کی رسائی ہو تو اسے الگ بتائیں، مقامی تلاش درست کرنے کے لیے دوسرا پلان نہ خریدیں۔"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ar": {
+      "title": "فحص وسائط Trex IPTV: المجلدات المحلية ليست كتالوج المزود",
+      "excerpt": "اقرأ اختيارات مجلدات VLC قبل اعتبار المكتبة المحلية الفارغة محتوى خدمة مفقوداً. حافظ على الملفات والأذونات والوصول المحفوظ.",
+      "seo_title": "فحص وسائط Trex IPTV: المجلدات المحلية ليست كتالوج المزود",
+      "seo_description": "اقرأ اختيارات مجلدات VLC قبل اعتبار المكتبة المحلية الفارغة محتوى خدمة مفقوداً. حافظ على الملفات والأذونات والوصول المحفوظ.",
+      "sections": [
+        {
+          "heading": "حدد القائمة المعروضة",
+          "paragraphs": [
+            "ابدأ فحص وسائط Trex IPTV بمكان القائمة. هل يعرض VLC على Android ملفات الهاتف أم تفتح اتصالاً موجوداً للمزود؟ سجّل الإصدار واسم الشاشة. خلو القائمة المحلية لا يثبت انتهاء الاشتراك أو حذف المزود للبرامج. استخدم ملفاً تملكه أو مسموحاً لك به عند فحص الاكتشاف المحلي."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "اقرأ اختيار المجلدات أولاً",
+          "paragraphs": [
+            "تصف VideoLAN مجلدات مكتبة الوسائط بأنها المواقع الداخلة في فحص VLC. ويبحث خيار إعادة الفحص التلقائي المنفصل عن ملفات الجهاز الجديدة أو المحذوفة عند بدء التطبيق. هذه ضوابط اكتشاف محلي لا تحديث كتالوج المزود. اقرأ المجلدات الحالية قبل تعديلها. يؤثر اختيار المجلد الأب في المجلدات الفرعية؛ راجع القواعد بدلاً من تبديل مواقع غير مرتبطة."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/general_settings.html"
+            }
+          ]
+        },
+        {
+          "heading": "اجعل الفحص محدوداً",
+          "paragraphs": [
+            "بموافقة المالك، قارن المجلد المقصود فقط وسجّل حالته الأصلية. لا تحذف الملفات أو تنقلها ولا تمسح قاعدة الوسائط ولا تمنح أذونات واسعة جديدة لمجرد ملء القائمة. أخف أسماء المجلدات الخاصة وعناوين البث من الصور. يسمح Trex IPTV 8K باتصال متزامن واحد؛ أبق جلسة واحدة. إن كانت المشكلة وصول المزود فصفها منفصلة، ولا تشتر خطة أخرى لإصلاح فحص محلي."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "hi": {
+      "title": "Trex IPTV मीडिया स्कैनिंग: स्थानीय फ़ोल्डर प्रदाता का कैटलॉग नहीं",
+      "excerpt": "स्थानीय लाइब्रेरी खाली होने को सेवा का सामग्री नुकसान मानने से पहले VLC के फ़ोल्डर देखें। फ़ाइलें, अनुमतियाँ और सहेजी पहुँच बचाएँ।",
+      "seo_title": "Trex IPTV मीडिया स्कैनिंग: स्थानीय फ़ोल्डर प्रदाता का कैटलॉग नहीं",
+      "seo_description": "स्थानीय लाइब्रेरी खाली होने को सेवा का सामग्री नुकसान मानने से पहले VLC के फ़ोल्डर देखें। फ़ाइलें, अनुमतियाँ और सहेजी पहुँच बचाएँ।",
+      "sections": [
+        {
+          "heading": "देखी जा रही सूची पहचानें",
+          "paragraphs": [
+            "Trex IPTV मीडिया स्कैनिंग की जाँच सूची की जगह से शुरू करें। क्या Android का VLC फ़ोन की फ़ाइलें दिखाता है या आप प्रदाता का मौजूदा कनेक्शन खोल रहे हैं? प्लेयर संस्करण और स्क्रीन नाम लिखें। खाली स्थानीय सूची सदस्यता समाप्त होने या प्रदाता द्वारा कार्यक्रम हटाने का प्रमाण नहीं। स्थानीय खोज के लिए अपनी या अनुमत फ़ाइल लें।"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "पहले चुने फ़ोल्डर पढ़ें",
+          "paragraphs": [
+            "VideoLAN मीडिया लाइब्रेरी फ़ोल्डर को VLC की खोज में शामिल स्थान बताता है। अलग स्वचालित दोबारा स्कैन ऐप खुलने पर नई या हटाई स्थानीय फ़ाइलें खोजता है। ये स्थानीय खोज के नियंत्रण हैं, प्रदाता का कैटलॉग ताज़ा करना नहीं। बदलाव से पहले मौजूदा चयन पढ़ें। मूल फ़ोल्डर चुनने का असर उसके भीतर के फ़ोल्डर पर भी है; असंबंधित स्थान बदलने के बजाय नियम देखें।"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "VideoLAN",
+              "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/general_settings.html"
+            }
+          ]
+        },
+        {
+          "heading": "जाँच सीमित रखें",
+          "paragraphs": [
+            "मालिक की अनुमति से केवल सही फ़ोल्डर की तुलना करें और मूल स्थिति लिखें। सूची भरने के लिए फ़ाइलें न मिटाएँ या खिसकाएँ, मीडिया डेटाबेस साफ न करें और नई व्यापक अनुमति न दें। स्क्रीनशॉट में निजी फ़ोल्डर नाम और स्ट्रीम पते न दिखाएँ। Trex IPTV 8K एक साथ एक कनेक्शन देता है; एक सत्र रखें। प्रदाता की पहुँच का मुद्दा अलग बताएँ, स्थानीय खोज ठीक करने के लिए दूसरा प्लान न खरीदें।"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "label": "VideoLAN",
+      "url": "https://docs.videolan.me/vlc-user/android/3.X/en/more/settings/general_settings.html"
+    }
+  ]
+}

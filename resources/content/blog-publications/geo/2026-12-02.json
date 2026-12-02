@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "site_key": "geo",
+  "publishing_date": "2026-12-02",
+  "topic": "Find an existing Apple TV player in Home Screen folders and distinguish moving its icon from deleting the app or changing Geo IPTV access.",
+  "primary_keyword": "Geo IPTV player folder",
+  "slug": "geo-apple-tv-player-folders-move-versus-delete",
+  "translations": {
+    "en": {
+      "title": "Geo IPTV player folder: find the installed app before reinstalling",
+      "excerpt": "An Apple TV folder can change where a player appears without changing the service. Identify the actual app and preserve its saved setup.",
+      "seo_title": "Geo IPTV player folder: find the installed app before reinstalling",
+      "seo_description": "An Apple TV folder can change where a player appears without changing the service. Identify the actual app and preserve its saved setup.",
+      "sections": [
+        {
+          "heading": "Look inside the existing layout",
+          "paragraphs": [
+            "A Geo IPTV player folder check starts with the installed player’s real name. Look through the Apple TV Home Screen and its existing folders before concluding that the app disappeared. Note the device model, software version and where the icon is found. A folder label describes the owner’s organisation; it does not identify the provider, prove an active order or establish that every app inside supports the same service."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Read Apple’s move controls",
+          "paragraphs": [
+            "Apple’s Apple TV 4K guide describes moving an app into a folder and moving it back to the Home Screen. An empty folder disappears after its last app is moved out. This is an arrangement action rather than a request to delete the player. Read the available menu carefully and use guidance for the actual remote and software version. Do not select a deletion command to perform a move."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-asia/guide/tv/atvbad14dc6a/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Change only what the owner wants",
+          "paragraphs": [
+            "If the owner wants easier access, agree the intended icon location before moving that app alone. Leave other household apps and restrictions intact, and check that the same player opens afterward. There is no need to enable Home Screen syncing, create another account or reset Apple TV merely to locate an icon. Keep saved player access private. A folder change neither renews Geo IPTV nor repairs a separate playback error; describe any remaining error on its own."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "es": {
+      "title": "Carpeta del reproductor de Geo IPTV: busca la aplicación antes de reinstalar",
+      "excerpt": "Una carpeta de Apple TV cambia dónde aparece el reproductor, no el servicio. Identifica la aplicación real y conserva su configuración guardada.",
+      "seo_title": "Carpeta del reproductor de Geo IPTV: busca la aplicación antes de reinstalar",
+      "seo_description": "Una carpeta de Apple TV cambia dónde aparece el reproductor, no el servicio. Identifica la aplicación real y conserva su configuración guardada.",
+      "sections": [
+        {
+          "heading": "Mira la distribución existente",
+          "paragraphs": [
+            "La revisión de la carpeta del reproductor de Geo IPTV empieza por su nombre real. Mira la pantalla de inicio y las carpetas existentes antes de concluir que desapareció. Anota modelo, sistema y ubicación del icono. El nombre de una carpeta describe la organización del propietario; no identifica proveedor, confirma pedido ni demuestra compatibilidad de todas sus aplicaciones."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lee los controles de traslado",
+          "paragraphs": [
+            "La guía de Apple TV 4K explica cómo mover una aplicación a una carpeta y devolverla al inicio. La carpeta desaparece al sacar su última aplicación. Es una acción de organización, no una petición para borrar el reproductor. Lee el menú y usa la guía del mando y sistema reales. No elijas eliminar para efectuar un traslado."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-asia/guide/tv/atvbad14dc6a/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Cambia solo lo autorizado",
+          "paragraphs": [
+            "Si el propietario quiere acceso más cómodo, acuerda la ubicación y mueve solo esa aplicación. Conserva otras aplicaciones y restricciones; verifica que abre el mismo reproductor. Localizar un icono no exige activar sincronización del inicio, crear cuenta ni restablecer Apple TV. Protege el acceso guardado. Cambiar una carpeta no renueva Geo IPTV ni arregla otro error de reproducción: describe ese error por separado."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "fr": {
+      "title": "Dossier du lecteur Geo IPTV : retrouver l’application avant de réinstaller",
+      "excerpt": "Un dossier Apple TV change l’emplacement du lecteur, pas le service. Identifiez l’application réelle et conservez sa configuration enregistrée.",
+      "seo_title": "Dossier du lecteur Geo IPTV : retrouver l’application avant de réinstaller",
+      "seo_description": "Un dossier Apple TV change l’emplacement du lecteur, pas le service. Identifiez l’application réelle et conservez sa configuration enregistrée.",
+      "sections": [
+        {
+          "heading": "Examiner la disposition actuelle",
+          "paragraphs": [
+            "La vérification du dossier du lecteur Geo IPTV commence par son vrai nom. Examinez l’accueil Apple TV et ses dossiers avant de conclure à une disparition. Notez modèle, version du système et emplacement de l’icône. Un nom de dossier reflète le rangement du propriétaire ; il n’identifie pas le fournisseur, ne confirme pas une commande et ne prouve pas la compatibilité de toutes ses apps."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lire les commandes de déplacement",
+          "paragraphs": [
+            "Le guide Apple TV 4K décrit le déplacement dans un dossier puis vers l’accueil. Un dossier vide disparaît quand sa dernière app en sort. C’est un rangement, pas une demande de suppression du lecteur. Lisez le menu et suivez les instructions de la télécommande et du logiciel réels. Ne choisissez pas Supprimer pour déplacer."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-asia/guide/tv/atvbad14dc6a/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Ne changer que le choix du propriétaire",
+          "paragraphs": [
+            "Si le propriétaire veut un accès plus simple, convenez de l’emplacement et déplacez cette seule app. Préservez les autres apps et restrictions ; vérifiez que le même lecteur s’ouvre ensuite. Trouver une icône ne nécessite ni synchronisation de l’accueil, ni nouveau compte, ni réinitialisation. Gardez les accès privés. Déplacer un dossier ne renouvelle pas Geo IPTV et ne répare pas une autre erreur de lecture ; décrivez-la séparément."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "it": {
+      "title": "Cartella del lettore Geo IPTV: trova l’app prima di reinstallarla",
+      "excerpt": "Una cartella Apple TV cambia dove appare il lettore, non il servizio. Identifica l’app effettiva e conserva la configurazione salvata.",
+      "seo_title": "Cartella del lettore Geo IPTV: trova l’app prima di reinstallarla",
+      "seo_description": "Una cartella Apple TV cambia dove appare il lettore, non il servizio. Identifica l’app effettiva e conserva la configurazione salvata.",
+      "sections": [
+        {
+          "heading": "Controlla la disposizione esistente",
+          "paragraphs": [
+            "Il controllo della cartella del lettore Geo IPTV parte dal nome effettivo dell’app. Guarda la schermata Home Apple TV e le cartelle prima di ritenerla scomparsa. Annota modello, versione e posizione dell’icona. Il nome della cartella descrive l’organizzazione del proprietario; non identifica il fornitore, conferma ordini o dimostra che tutte le app supportino lo stesso servizio."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leggi i comandi di spostamento",
+          "paragraphs": [
+            "La guida Apple TV 4K descrive come spostare un’app in una cartella e riportarla alla Home. La cartella vuota scompare quando viene spostata l’ultima app. È un’operazione di disposizione, non di eliminazione del lettore. Leggi il menu e usa istruzioni per telecomando e software effettivi. Non scegliere un comando di eliminazione per spostare."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-asia/guide/tv/atvbad14dc6a/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Cambia solo ciò che il proprietario desidera",
+          "paragraphs": [
+            "Se vuole accesso più comodo, concorda la posizione e sposta solo quell’app. Lascia intatte altre app e restrizioni; controlla che apra lo stesso lettore. Trovare un’icona non richiede sincronizzazione della Home, nuovi account o ripristino di Apple TV. Mantieni privati gli accessi. Spostare una cartella non rinnova Geo IPTV né risolve altri errori di riproduzione: descrivili separatamente."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "nl": {
+      "title": "Geo IPTV-spelermap: zoek de geïnstalleerde app vóór herinstallatie",
+      "excerpt": "Een Apple TV-map verandert waar de speler staat, niet de dienst. Herken de echte app en behoud de opgeslagen installatie en toegang.",
+      "seo_title": "Geo IPTV-spelermap: zoek de geïnstalleerde app vóór herinstallatie",
+      "seo_description": "Een Apple TV-map verandert waar de speler staat, niet de dienst. Herken de echte app en behoud de opgeslagen installatie en toegang.",
+      "sections": [
+        {
+          "heading": "Bekijk de bestaande indeling",
+          "paragraphs": [
+            "Begin een Geo IPTV-spelermapcontrole met de werkelijke appnaam. Bekijk het Apple TV-beginscherm en bestaande mappen voordat je denkt dat de app verdwenen is. Noteer model, softwareversie en vindplaats. Een mapnaam beschrijft de indeling van de eigenaar; die identificeert geen aanbieder, bevestigt geen bestelling en bewijst geen gelijke ondersteuning door alle apps erin."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lees Apples verplaatsopties",
+          "paragraphs": [
+            "Apple beschrijft voor Apple TV 4K hoe je een app naar een map en terug naar het beginscherm verplaatst. Een lege map verdwijnt wanneer de laatste app eruit is gehaald. Dit is ordenen, geen opdracht om de speler te verwijderen. Lees het menu en gebruik aanwijzingen voor de aanwezige afstandsbediening en software. Kies geen verwijderopdracht om te verplaatsen."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-asia/guide/tv/atvbad14dc6a/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Wijzig alleen wat de eigenaar wil",
+          "paragraphs": [
+            "Spreek bij gewenste snellere toegang eerst de locatie af en verplaats alleen die app. Laat andere apps en beperkingen staan en controleer of dezelfde speler opent. Een icoon vinden vereist geen beginschermsynchronisatie, extra account of reset van Apple TV. Houd toegang privé. Een mapwijziging verlengt Geo IPTV niet en herstelt geen afzonderlijke afspeelfout; beschrijf die apart."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "pt": {
+      "title": "Pasta do leitor Geo IPTV: encontre a aplicação antes de reinstalar",
+      "excerpt": "Uma pasta Apple TV muda onde aparece o leitor, não o serviço. Identifique a aplicação real e preserve a configuração guardada.",
+      "seo_title": "Pasta do leitor Geo IPTV: encontre a aplicação antes de reinstalar",
+      "seo_description": "Uma pasta Apple TV muda onde aparece o leitor, não o serviço. Identifique a aplicação real e preserve a configuração guardada.",
+      "sections": [
+        {
+          "heading": "Veja a organização existente",
+          "paragraphs": [
+            "A verificação da pasta do leitor Geo IPTV começa pelo nome real da aplicação. Consulte o ecrã principal Apple TV e as pastas antes de concluir que desapareceu. Anote modelo, versão e localização do ícone. O nome da pasta descreve a organização do proprietário; não identifica fornecedor, comprova encomenda nem garante que todas as aplicações suportem o serviço."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leia os controlos de movimento",
+          "paragraphs": [
+            "A guia Apple TV 4K descreve mover uma aplicação para uma pasta e devolvê-la ao ecrã principal. A pasta vazia desaparece quando sai a última aplicação. É organização, não eliminação do leitor. Leia o menu e siga instruções para o comando e sistema reais. Não escolha eliminar para efetuar um movimento."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-asia/guide/tv/atvbad14dc6a/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Altere só o que o proprietário quer",
+          "paragraphs": [
+            "Se pretende acesso mais simples, combine a localização e mova apenas essa aplicação. Preserve outras aplicações e restrições; confirme que abre o mesmo leitor. Encontrar um ícone não exige sincronizar o ecrã principal, criar conta ou repor Apple TV. Mantenha acessos privados. Mudar uma pasta não renova Geo IPTV nem resolve outro erro de reprodução: descreva-o à parte."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ru": {
+      "title": "Папка проигрывателя Geo IPTV: найдите приложение до переустановки",
+      "excerpt": "Папка Apple TV меняет расположение проигрывателя, а не услугу. Определите настоящее приложение и сохраните его существующую настройку.",
+      "seo_title": "Папка проигрывателя Geo IPTV: найдите приложение до переустановки",
+      "seo_description": "Папка Apple TV меняет расположение проигрывателя, а не услугу. Определите настоящее приложение и сохраните его существующую настройку.",
+      "sections": [
+        {
+          "heading": "Посмотрите текущую раскладку",
+          "paragraphs": [
+            "Проверку папки проигрывателя Geo IPTV начните с настоящего имени приложения. Просмотрите главный экран Apple TV и папки до вывода об исчезновении. Запишите модель, версию и место значка. Имя папки отражает порядок владельца; оно не определяет поставщика, не подтверждает заказ и не доказывает поддержку услуги всеми приложениями внутри."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Прочитайте команды перемещения",
+          "paragraphs": [
+            "Руководство Apple TV 4K описывает перенос приложения в папку и обратно на главный экран. Пустая папка исчезает после переноса последнего приложения. Это упорядочивание, а не удаление проигрывателя. Прочитайте меню и инструкции своего пульта и системы. Не выбирайте удаление для перемещения."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-asia/guide/tv/atvbad14dc6a/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "Меняйте только желаемое владельцем",
+          "paragraphs": [
+            "Если нужен удобный доступ, согласуйте место значка и переместите только это приложение. Не меняйте другие приложения и ограничения; проверьте открытие того же проигрывателя. Для поиска значка не нужны синхронизация главного экрана, новый аккаунт или сброс Apple TV. Храните доступ конфиденциально. Перестановка папки не продлевает Geo IPTV и не исправляет другую ошибку воспроизведения: опишите её отдельно."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ur": {
+      "title": "Geo IPTV پلیئر کا فولڈر: دوبارہ نصب کرنے سے پہلے ایپ تلاش کریں",
+      "excerpt": "Apple TV کا فولڈر پلیئر کی جگہ بدل سکتا ہے، سروس نہیں۔ اصل ایپ پہچانیں اور اس کی محفوظ ترتیب اور رسائی برقرار رکھیں۔",
+      "seo_title": "Geo IPTV پلیئر کا فولڈر: دوبارہ نصب کرنے سے پہلے ایپ تلاش کریں",
+      "seo_description": "Apple TV کا فولڈر پلیئر کی جگہ بدل سکتا ہے، سروس نہیں۔ اصل ایپ پہچانیں اور اس کی محفوظ ترتیب اور رسائی برقرار رکھیں۔",
+      "sections": [
+        {
+          "heading": "موجودہ ترتیب دیکھیں",
+          "paragraphs": [
+            "Geo IPTV پلیئر کے فولڈر کی جانچ اصل نصب ایپ کے نام سے شروع کریں۔ ایپ غائب سمجھنے سے پہلے Apple TV کا مرکزی صفحہ اور موجودہ فولڈر دیکھیں۔ ماڈل، نظام کا ورژن اور آئیکن کی جگہ لکھیں۔ فولڈر کا نام مالک کی ترتیب ہے؛ یہ فراہم کنندہ، فعال آرڈر یا اندر کی ہر ایپ کی یکساں مطابقت کا ثبوت نہیں۔"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "منتقل کرنے کے کنٹرول پڑھیں",
+          "paragraphs": [
+            "Apple TV 4K کی ہدایت ایپ کو فولڈر میں اور واپس مرکزی صفحے پر منتقل کرنا بتاتی ہے۔ آخری ایپ باہر منتقل ہونے پر خالی فولڈر ختم ہو جاتا ہے۔ یہ ترتیب بدلنا ہے، پلیئر حذف کرنے کی درخواست نہیں۔ مینو غور سے پڑھیں اور اصل ریموٹ اور نظام کی ہدایت استعمال کریں۔ منتقل کرنے کے لیے حذف کا حکم نہ چنیں۔"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-asia/guide/tv/atvbad14dc6a/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "صرف مالک کی مطلوب تبدیلی کریں",
+          "paragraphs": [
+            "مالک آسان رسائی چاہے تو پہلے جگہ طے کرکے صرف وہی ایپ منتقل کریں۔ دوسری گھریلو ایپس اور پابندیاں برقرار رکھیں، پھر دیکھیں وہی پلیئر کھلتا ہے۔ آئیکن ڈھونڈنے کے لیے مرکزی صفحے کی ہم وقتی چالو کرنا، نیا اکاؤنٹ بنانا یا Apple TV ری سیٹ کرنا ضروری نہیں۔ محفوظ رسائی نجی رکھیں۔ فولڈر بدلنا Geo IPTV کی تجدید یا الگ ویڈیو خرابی کی مرمت نہیں؛ باقی خرابی الگ بتائیں۔"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ar": {
+      "title": "مجلد مشغل Geo IPTV: اعثر على التطبيق قبل إعادة تثبيته",
+      "excerpt": "قد يغير مجلد Apple TV مكان ظهور المشغل دون تغيير الخدمة. حدد التطبيق الحقيقي واحتفظ بإعداده ووصوله المحفوظين.",
+      "seo_title": "مجلد مشغل Geo IPTV: اعثر على التطبيق قبل إعادة تثبيته",
+      "seo_description": "قد يغير مجلد Apple TV مكان ظهور المشغل دون تغيير الخدمة. حدد التطبيق الحقيقي واحتفظ بإعداده ووصوله المحفوظين.",
+      "sections": [
+        {
+          "heading": "راجع الترتيب الحالي",
+          "paragraphs": [
+            "ابدأ فحص مجلد مشغل Geo IPTV باسم التطبيق المثبت الحقيقي. راجع شاشة Apple TV الرئيسية ومجلداتها قبل افتراض اختفائه. سجّل الطراز والإصدار ومكان الأيقونة. اسم المجلد يصف تنظيم المالك؛ لا يحدد المزود أو يؤكد طلباً أو يثبت توافق جميع التطبيقات فيه مع الخدمة."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "اقرأ ضوابط النقل",
+          "paragraphs": [
+            "يشرح دليل Apple TV 4K نقل التطبيق إلى مجلد وإعادته للشاشة الرئيسية. يختفي المجلد الفارغ بعد نقل آخر تطبيق منه. هذا ترتيب وليس طلب حذف المشغل. اقرأ القائمة واتبع تعليمات الريموت والإصدار الفعليين. لا تختر أمر الحذف لتنفيذ نقل."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-asia/guide/tv/atvbad14dc6a/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "غير ما يريده المالك فقط",
+          "paragraphs": [
+            "إن أراد المالك وصولاً أسهل فاتفق على المكان وانقل ذلك التطبيق وحده. أبق بقية التطبيقات والقيود وتحقق أن المشغل نفسه يفتح. لا تحتاج تشغيل مزامنة الشاشة أو إنشاء حساب آخر أو ضبط Apple TV لمجرد العثور على أيقونة. أبق الوصول المحفوظ خاصاً. نقل مجلد لا يجدد Geo IPTV ولا يصلح خطأ تشغيل منفصلاً؛ صف الخطأ المتبقي وحده."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "hi": {
+      "title": "Geo IPTV प्लेयर का फ़ोल्डर: दोबारा लगाने से पहले ऐप खोजें",
+      "excerpt": "Apple TV का फ़ोल्डर प्लेयर की जगह बदल सकता है, सेवा नहीं। वास्तविक ऐप पहचानें और उसका सहेजा सेटअप व पहुँच बनाए रखें।",
+      "seo_title": "Geo IPTV प्लेयर का फ़ोल्डर: दोबारा लगाने से पहले ऐप खोजें",
+      "seo_description": "Apple TV का फ़ोल्डर प्लेयर की जगह बदल सकता है, सेवा नहीं। वास्तविक ऐप पहचानें और उसका सहेजा सेटअप व पहुँच बनाए रखें।",
+      "sections": [
+        {
+          "heading": "मौजूदा व्यवस्था देखें",
+          "paragraphs": [
+            "Geo IPTV प्लेयर के फ़ोल्डर की जाँच असली स्थापित ऐप के नाम से शुरू करें। ऐप गायब मानने से पहले Apple TV का होम स्क्रीन और मौजूदा फ़ोल्डर देखें। मॉडल, संस्करण और आइकन की जगह लिखें। फ़ोल्डर नाम मालिक की व्यवस्था है; वह प्रदाता, सक्रिय ऑर्डर या भीतर के हर ऐप की अनुकूलता का प्रमाण नहीं।"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "स्थानांतरण के नियंत्रण पढ़ें",
+          "paragraphs": [
+            "Apple TV 4K गाइड ऐप को फ़ोल्डर में और वापस होम स्क्रीन पर ले जाना बताती है। आखिरी ऐप निकालने पर खाली फ़ोल्डर गायब हो जाता है। यह व्यवस्था बदलना है, प्लेयर हटाने का अनुरोध नहीं। मेनू ध्यान से पढ़ें और असली रिमोट व संस्करण के निर्देश लें। स्थान बदलने के लिए मिटाने का आदेश न चुनें।"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Apple Support",
+              "url": "https://support.apple.com/en-asia/guide/tv/atvbad14dc6a/tvos"
+            }
+          ]
+        },
+        {
+          "heading": "केवल मालिक का चाहा बदलाव करें",
+          "paragraphs": [
+            "मालिक आसान पहुँच चाहे तो पहले जगह तय करके सिर्फ वही ऐप खिसकाएँ। अन्य घरेलू ऐप और रोक यथावत रखें, फिर वही प्लेयर खुलना देखें। आइकन खोजने के लिए होम स्क्रीन सिंक, नया खाता या Apple TV रीसेट जरूरी नहीं। सहेजी पहुँच निजी रखें। फ़ोल्डर बदलना Geo IPTV का नवीनीकरण या अलग वीडियो त्रुटि का समाधान नहीं; शेष त्रुटि अलग बताएँ।"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "label": "Apple Support",
+      "url": "https://support.apple.com/en-asia/guide/tv/atvbad14dc6a/tvos"
+    }
+  ]
+}

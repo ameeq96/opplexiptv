@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "site_key": "5g",
+  "publishing_date": "2026-12-02",
+  "topic": "Read Android connected-network metered Wi-Fi policy separately from mobile Data Saver, carrier data allowances and 5G Live IPTV simultaneous access.",
+  "primary_keyword": "5G Live IPTV metered Wi-Fi",
+  "slug": "5g-android-metered-wifi-network-policy-and-data-allowance",
+  "translations": {
+    "en": {
+      "title": "5G Live IPTV metered Wi-Fi: a network policy is not a data allowance",
+      "excerpt": "Read Android’s policy for the connected Wi-Fi network before a long session. Keep carrier limits, active viewing and subscription connections separate.",
+      "seo_title": "5G Live IPTV metered Wi-Fi: a network policy is not a data allowance",
+      "seo_description": "Read Android’s policy for the connected Wi-Fi network before a long session. Keep carrier limits, active viewing and subscription connections separate.",
+      "sections": [
+        {
+          "heading": "Identify the connection and its limit",
+          "paragraphs": [
+            "A 5G Live IPTV metered Wi-Fi check begins with the network currently carrying data. A phone can be connected to Wi-Fi that itself comes from a capped mobile hotspot. Ask the owner what data allowance and charges apply rather than assuming every Wi-Fi connection is unlimited. Record the phone model and Android version without sharing the network name, password or account details."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Read the network-specific preference",
+          "paragraphs": [
+            "Google documents a Network usage choice for a connected Wi-Fi network, including Treat as metered. Menu availability varies, and some instructions require Android 12 or later. This setting helps Android manage usage on a limited network; it is different from the separate mobile Data Saver screen. Read the current network policy before changing it. The label does not add data to a carrier plan or certify how much a particular video will consume."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/android/answer/9654714?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Plan the session around real terms",
+          "paragraphs": [
+            "If the owner wants a policy change, agree it for that specific connection and keep the previous state noted. Do not remove limits merely to make downloads proceed. A short permitted viewing check can still use billable data, so consult the actual allowance and the device’s usage information before continuing. Keep 5G Live IPTV’s one simultaneous connection. A network marked metered neither changes the service package nor proves that a playback pause is provider-wide."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "es": {
+      "title": "Wi-Fi de uso medido de 5G Live IPTV: no es una cuota de datos",
+      "excerpt": "Lee la política de la red Wi-Fi conectada antes de una sesión larga. Separa límites del operador, visualización activa y conexiones del servicio.",
+      "seo_title": "Wi-Fi de uso medido de 5G Live IPTV: no es una cuota de datos",
+      "seo_description": "Lee la política de la red Wi-Fi conectada antes de una sesión larga. Separa límites del operador, visualización activa y conexiones del servicio.",
+      "sections": [
+        {
+          "heading": "Identifica conexión y límite",
+          "paragraphs": [
+            "La revisión del Wi-Fi de uso medido de 5G Live IPTV empieza por la red que lleva los datos. El teléfono puede usar Wi-Fi procedente de un punto móvil con cuota. Pregunta al propietario qué límite y cargos rigen; no supongas que todo Wi-Fi es ilimitado. Anota modelo y versión de Android sin compartir red, contraseña ni cuenta."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lee la preferencia de esa red",
+          "paragraphs": [
+            "Google documenta Uso de red para la Wi-Fi conectada, con Tratar como red de uso medido. La disponibilidad varía y algunos pasos requieren Android 12 o posterior. Ayuda a gestionar el uso de redes limitadas; es distinto de Ahorro de datos móviles. Lee la política actual antes de modificarla. La etiqueta no añade datos al plan del operador ni certifica el consumo de un vídeo."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/android/answer/9654714?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Planifica según las condiciones reales",
+          "paragraphs": [
+            "Si el propietario quiere un cambio, acuérdalo para esa conexión y anota el estado previo. No quites límites para forzar descargas. Una comprobación breve autorizada también puede generar consumo facturable; consulta cuota real y datos de uso del dispositivo antes de seguir. Mantén una conexión simultánea de 5G Live IPTV. Marcar la red como medida no cambia el paquete ni prueba que una pausa afecte a todo el proveedor."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "fr": {
+      "title": "Wi-Fi limité de 5G Live IPTV : une règle réseau n’ajoute pas de données",
+      "excerpt": "Lisez la politique du Wi-Fi connecté avant une longue séance. Séparez limite de l’opérateur, lecture active et connexions de l’abonnement.",
+      "seo_title": "Wi-Fi limité de 5G Live IPTV : une règle réseau n’ajoute pas de données",
+      "seo_description": "Lisez la politique du Wi-Fi connecté avant une longue séance. Séparez limite de l’opérateur, lecture active et connexions de l’abonnement.",
+      "sections": [
+        {
+          "heading": "Identifier la connexion et sa limite",
+          "paragraphs": [
+            "La vérification du Wi-Fi limité de 5G Live IPTV commence par le réseau transportant les données. Le téléphone peut utiliser le Wi-Fi d’un partage mobile plafonné. Demandez au propriétaire quota et frais applicables au lieu de supposer tout Wi-Fi illimité. Notez modèle et version Android sans partager nom du réseau, mot de passe ou compte."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lire la préférence propre au réseau",
+          "paragraphs": [
+            "Google décrit Utilisation du réseau pour le Wi-Fi connecté, avec une option de réseau limité. La disponibilité varie et certaines étapes exigent Android 12 ou ultérieur. Ce réglage aide à gérer un réseau plafonné ; il diffère de l’économiseur de données mobiles. Lisez la règle actuelle avant modification. L’étiquette n’ajoute pas de données au forfait et ne certifie pas la consommation d’une vidéo."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/android/answer/9654714?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Prévoir selon les conditions réelles",
+          "paragraphs": [
+            "Si le propriétaire souhaite changer la politique, convenez-en pour cette connexion et notez l’état précédent. Ne retirez pas les limites pour forcer des téléchargements. Une courte vérification autorisée peut consommer des données facturables : consultez quota et usage du téléphone avant de continuer. Gardez l’unique connexion simultanée de 5G Live IPTV. Un réseau limité ne modifie pas l’offre et ne prouve pas une panne générale du fournisseur."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "it": {
+      "title": "Wi-Fi a consumo di 5G Live IPTV: una regola non aggiunge dati",
+      "excerpt": "Leggi la politica della rete Wi-Fi connessa prima di una sessione lunga. Separa limiti dell’operatore, visione attiva e connessioni del piano.",
+      "seo_title": "Wi-Fi a consumo di 5G Live IPTV: una regola non aggiunge dati",
+      "seo_description": "Leggi la politica della rete Wi-Fi connessa prima di una sessione lunga. Separa limiti dell’operatore, visione attiva e connessioni del piano.",
+      "sections": [
+        {
+          "heading": "Identifica connessione e limite",
+          "paragraphs": [
+            "Il controllo del Wi-Fi a consumo di 5G Live IPTV parte dalla rete che trasporta i dati. Il telefono può usare il Wi-Fi di un hotspot mobile con quota. Chiedi al proprietario limiti e costi anziché presumere ogni Wi-Fi illimitato. Annota modello e versione Android senza condividere nome rete, password o account."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leggi la preferenza della rete",
+          "paragraphs": [
+            "Google documenta Utilizzo rete per il Wi-Fi collegato, con Tratta come rete a consumo. La disponibilità varia e alcuni passaggi richiedono Android 12 o successivi. Il controllo aiuta a gestire reti limitate; è diverso dal Risparmio dati mobili. Leggi la politica attuale prima di modificarla. L’etichetta non aggiunge dati al piano dell’operatore né certifica quanto consumerà un video."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/android/answer/9654714?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Pianifica con le condizioni effettive",
+          "paragraphs": [
+            "Se il proprietario desidera modifiche, concordale per quella connessione e annota lo stato precedente. Non rimuovere limiti per forzare download. Una breve verifica consentita può comunque consumare dati a pagamento: consulta quota reale e utilizzo del dispositivo prima di continuare. Mantieni l’unica connessione simultanea di 5G Live IPTV. Una rete a consumo non cambia il pacchetto né dimostra un’interruzione generale del fornitore."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "nl": {
+      "title": "5G Live IPTV-wifi met datalimiet: netwerkbeleid is geen databundel",
+      "excerpt": "Lees het beleid van het verbonden wifinetwerk voor een lange sessie. Houd providerlimieten, actief kijken en abonnementsverbindingen apart.",
+      "seo_title": "5G Live IPTV-wifi met datalimiet: netwerkbeleid is geen databundel",
+      "seo_description": "Lees het beleid van het verbonden wifinetwerk voor een lange sessie. Houd providerlimieten, actief kijken en abonnementsverbindingen apart.",
+      "sections": [
+        {
+          "heading": "Bepaal verbinding en limiet",
+          "paragraphs": [
+            "Begin een controle van 5G Live IPTV-wifi met datalimiet bij het netwerk dat de data draagt. Wifi kan afkomstig zijn van een mobiele hotspot met beperkte bundel. Vraag de eigenaar naar echte limieten en kosten; ga niet uit van onbeperkte wifi. Noteer telefoonmodel en Android-versie zonder netwerknaam, wachtwoord of account te delen."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Lees de netwerkspecifieke voorkeur",
+          "paragraphs": [
+            "Google beschrijft Netwerkgebruik voor verbonden wifi, inclusief behandelen als netwerk met datalimiet. Beschikbaarheid verschilt; sommige stappen vereisen Android 12 of nieuwer. Deze voorkeur helpt Android een beperkt netwerk beheren en verschilt van mobiele Databesparing. Lees eerst de huidige stand. Het label voegt geen data toe aan de bundel en bevestigt geen exact videoverbruik."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/android/answer/9654714?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Plan volgens werkelijke voorwaarden",
+          "paragraphs": [
+            "Spreek een gewenste wijziging met de eigenaar af voor die specifieke verbinding en noteer de vorige stand. Verwijder geen limieten om downloads te forceren. Een korte toegestane kijkcontrole kan betaalde data gebruiken; bekijk bundel en apparaatgebruik voordat je doorgaat. Houd één gelijktijdige 5G Live IPTV-verbinding. Een netwerk met datalimiet verandert het dienstpakket niet en bewijst geen algemene storing bij de aanbieder."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "pt": {
+      "title": "Wi-Fi limitado de 5G Live IPTV: uma política não acrescenta dados",
+      "excerpt": "Leia a política da rede Wi-Fi ligada antes de uma sessão longa. Separe limites da operadora, visualização ativa e ligações da assinatura.",
+      "seo_title": "Wi-Fi limitado de 5G Live IPTV: uma política não acrescenta dados",
+      "seo_description": "Leia a política da rede Wi-Fi ligada antes de uma sessão longa. Separe limites da operadora, visualização ativa e ligações da assinatura.",
+      "sections": [
+        {
+          "heading": "Identifique ligação e limite",
+          "paragraphs": [
+            "A verificação do Wi-Fi limitado de 5G Live IPTV começa pela rede que transporta dados. O telefone pode usar Wi-Fi vindo de um hotspot móvel com quota. Pergunte ao proprietário limites e custos, sem presumir que todo o Wi-Fi é ilimitado. Anote modelo e versão Android sem divulgar rede, palavra-passe ou conta."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Leia a preferência dessa rede",
+          "paragraphs": [
+            "A Google documenta Utilização da rede para o Wi-Fi ligado, incluindo Tratar como rede limitada. A disponibilidade varia e alguns passos requerem Android 12 ou posterior. Ajuda a gerir redes com quota; difere da Poupança de dados móveis. Leia o estado atual antes de alterar. A designação não acrescenta dados ao plano nem certifica o consumo de um vídeo."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/android/answer/9654714?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Planeie pelas condições reais",
+          "paragraphs": [
+            "Se o proprietário quiser alterar a política, combine para essa ligação e anote o estado anterior. Não remova limites para forçar transferências. Uma breve verificação permitida pode consumir dados pagos; consulte quota real e utilização do aparelho antes de continuar. Mantenha a única ligação simultânea de 5G Live IPTV. Marcar uma rede limitada não muda o pacote nem comprova falha geral do fornecedor."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ru": {
+      "title": "Лимитный Wi-Fi 5G Live IPTV: правило сети не добавляет трафик",
+      "excerpt": "Прочитайте правило подключённого Wi-Fi до долгого просмотра. Разделяйте лимит оператора, активную передачу видео и подключения подписки.",
+      "seo_title": "Лимитный Wi-Fi 5G Live IPTV: правило сети не добавляет трафик",
+      "seo_description": "Прочитайте правило подключённого Wi-Fi до долгого просмотра. Разделяйте лимит оператора, активную передачу видео и подключения подписки.",
+      "sections": [
+        {
+          "heading": "Определите соединение и лимит",
+          "paragraphs": [
+            "Проверку лимитного Wi-Fi 5G Live IPTV начните с сети передачи данных. Wi-Fi телефона может поступать от мобильной точки с ограниченной квотой. Узнайте у владельца реальные лимиты и расходы, не считая любой Wi-Fi безлимитным. Запишите модель и Android без названия сети, пароля или данных аккаунта."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "Прочитайте настройку этой сети",
+          "paragraphs": [
+            "Google описывает использование подключённой сети с возможностью считать её лимитной. Доступность отличается; некоторые шаги требуют Android 12 и новее. Настройка помогает управлять ограниченной сетью и отличается от экономии мобильного трафика. Сначала прочитайте текущее правило. Такая отметка не добавляет данные к тарифу и не определяет точный расход конкретного видео."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/android/answer/9654714?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "Учитывайте фактические условия",
+          "paragraphs": [
+            "Если владелец хочет изменить правило, согласуйте конкретную сеть и запишите прежнее состояние. Не снимайте лимиты ради принудительных загрузок. Даже короткая разрешённая проверка может тратить оплачиваемый трафик; проверьте квоту и статистику устройства до продолжения. Сохраните одно одновременное подключение 5G Live IPTV. Лимитная сеть не меняет пакет услуги и не доказывает общий сбой поставщика."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ur": {
+      "title": "5G Live IPTV کا محدود وائی فائی: نیٹ ورک پالیسی ڈیٹا کی مقدار نہیں",
+      "excerpt": "طویل مشاہدے سے پہلے جڑے وائی فائی کی پالیسی پڑھیں۔ موبائل کمپنی کی حد، چلتی ویڈیو اور سبسکرپشن کے کنکشن الگ رکھیں۔",
+      "seo_title": "5G Live IPTV کا محدود وائی فائی: نیٹ ورک پالیسی ڈیٹا کی مقدار نہیں",
+      "seo_description": "طویل مشاہدے سے پہلے جڑے وائی فائی کی پالیسی پڑھیں۔ موبائل کمپنی کی حد، چلتی ویڈیو اور سبسکرپشن کے کنکشن الگ رکھیں۔",
+      "sections": [
+        {
+          "heading": "رابطہ اور حد پہچانیں",
+          "paragraphs": [
+            "5G Live IPTV کے محدود وائی فائی کی جانچ اس نیٹ ورک سے شروع کریں جو ڈیٹا دے رہا ہے۔ فون کا وائی فائی خود محدود موبائل ہاٹ اسپاٹ سے آ سکتا ہے۔ ہر وائی فائی لامحدود سمجھنے کے بجائے مالک سے اصل حد اور خرچ پوچھیں۔ فون ماڈل اور Android ورژن لکھیں مگر نیٹ ورک نام، پاس ورڈ یا اکاؤنٹ نہ بتائیں۔"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "اسی نیٹ ورک کی ترجیح پڑھیں",
+          "paragraphs": [
+            "Google جڑے وائی فائی کے نیٹ ورک استعمال میں اسے محدود سمجھنے کا انتخاب بیان کرتا ہے۔ دستیابی مختلف ہے اور بعض ہدایات Android 12 یا بعد کے لیے ہیں۔ یہ محدود نیٹ ورک کا استعمال سنبھالنے میں مدد کرتا ہے؛ موبائل ڈیٹا سیور سے الگ ہے۔ بدلنے سے پہلے موجودہ پالیسی پڑھیں۔ یہ نام موبائل پلان میں ڈیٹا نہیں بڑھاتا اور کسی ویڈیو کا خرچ بھی ثابت نہیں کرتا۔"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/android/answer/9654714?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "اصل شرائط کے مطابق نشست بنائیں",
+          "paragraphs": [
+            "مالک تبدیلی چاہے تو اسی رابطے کے لیے رضامندی لیں اور سابقہ حالت لکھیں۔ صرف ڈاؤن لوڈ چلانے کے لیے حد نہ ہٹائیں۔ مختصر مجاز مشاہدہ بھی قابلِ ادائیگی ڈیٹا خرچ کر سکتا ہے؛ جاری رکھنے سے پہلے اصل حد اور آلے کا استعمال دیکھیں۔ 5G Live IPTV کا ایک بیک وقت کنکشن برقرار رکھیں۔ محدود نیٹ ورک سروس پیکیج نہیں بدلتا اور وقفہ پوری سروس کی بندش ثابت نہیں کرتا۔"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "ar": {
+      "title": "شبكة Wi-Fi المحدودة في 5G Live IPTV: السياسة ليست حصة بيانات",
+      "excerpt": "اقرأ سياسة شبكة Wi-Fi المتصلة قبل جلسة طويلة. افصل حدود شركة الهاتف والمشاهدة الفعلية واتصالات الاشتراك بعضها عن بعض.",
+      "seo_title": "شبكة Wi-Fi المحدودة في 5G Live IPTV: السياسة ليست حصة بيانات",
+      "seo_description": "اقرأ سياسة شبكة Wi-Fi المتصلة قبل جلسة طويلة. افصل حدود شركة الهاتف والمشاهدة الفعلية واتصالات الاشتراك بعضها عن بعض.",
+      "sections": [
+        {
+          "heading": "حدد الاتصال وحده",
+          "paragraphs": [
+            "ابدأ فحص شبكة Wi-Fi المحدودة في 5G Live IPTV بالشبكة الناقلة للبيانات. قد يأتي Wi-Fi الهاتف من نقطة اتصال محمولة ذات حصة. اسأل المالك عن الحد والتكلفة بدلاً من افتراض أن كل Wi-Fi غير محدود. سجّل الطراز وإصدار Android دون اسم الشبكة أو كلمة المرور أو الحساب."
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "اقرأ تفضيل الشبكة المحددة",
+          "paragraphs": [
+            "توثق Google خيار استخدام الشبكة لشبكة Wi-Fi المتصلة، بما فيه معاملتها كمحدودة. تختلف الإتاحة وبعض الخطوات تتطلب Android 12 أو أحدث. يساعد ذلك على إدارة شبكة ذات حصة، ويختلف عن موفر بيانات الهاتف. اقرأ السياسة الحالية قبل تعديلها. التسمية لا تضيف بيانات إلى باقة الشركة ولا تؤكد استهلاك فيديو معين."
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/android/answer/9654714?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "خطط وفق الشروط الحقيقية",
+          "paragraphs": [
+            "إن أراد المالك تغيير السياسة فاتفقا على هذا الاتصال وسجّل الحالة السابقة. لا تزل الحدود لمجرد دفع التنزيلات للاستمرار. حتى فحص مشاهدة قصير مسموح قد يستهلك بيانات مدفوعة؛ راجع الحصة وإحصاءات الجهاز قبل المواصلة. التزم باتصال 5G Live IPTV المتزامن الواحد. وسم الشبكة كمحدودة لا يغير باقة الخدمة ولا يثبت أن وقفة التشغيل عطل عام بالمزود."
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    },
+    "hi": {
+      "title": "5G Live IPTV का सीमित वाई-फ़ाई: नेटवर्क नीति डेटा की मात्रा नहीं",
+      "excerpt": "लंबे सत्र से पहले जुड़े वाई-फ़ाई की नीति पढ़ें। मोबाइल कंपनी की सीमा, चलती वीडियो और सदस्यता कनेक्शन अलग रखें।",
+      "seo_title": "5G Live IPTV का सीमित वाई-फ़ाई: नेटवर्क नीति डेटा की मात्रा नहीं",
+      "seo_description": "लंबे सत्र से पहले जुड़े वाई-फ़ाई की नीति पढ़ें। मोबाइल कंपनी की सीमा, चलती वीडियो और सदस्यता कनेक्शन अलग रखें।",
+      "sections": [
+        {
+          "heading": "कनेक्शन और सीमा पहचानें",
+          "paragraphs": [
+            "5G Live IPTV के सीमित वाई-फ़ाई की जाँच डेटा देने वाले नेटवर्क से शुरू करें। फ़ोन का वाई-फ़ाई खुद सीमित मोबाइल हॉटस्पॉट से आ सकता है। हर वाई-फ़ाई असीमित मानने के बजाय मालिक से असली सीमा और शुल्क पूछें। मॉडल और Android संस्करण लिखें, नेटवर्क नाम, पासवर्ड या खाता नहीं।"
+          ],
+          "items": [],
+          "links": []
+        },
+        {
+          "heading": "उस नेटवर्क की पसंद पढ़ें",
+          "paragraphs": [
+            "Google जुड़े वाई-फ़ाई के नेटवर्क उपयोग में मीटर्ड मानने का विकल्प बताता है। उपलब्धता बदलती है; कुछ चरण Android 12 या बाद के हैं। यह सीमित नेटवर्क का उपयोग संभालने में मदद करता है और मोबाइल डेटा सेवर से अलग है। बदलने से पहले मौजूदा नीति पढ़ें। नाम मोबाइल प्लान में डेटा नहीं जोड़ता और किसी वीडियो का खर्च साबित नहीं करता।"
+          ],
+          "items": [],
+          "links": [
+            {
+              "label": "Google Support",
+              "url": "https://support.google.com/android/answer/9654714?hl=en"
+            }
+          ]
+        },
+        {
+          "heading": "असली शर्तों के अनुसार योजना बनाएँ",
+          "paragraphs": [
+            "मालिक बदलाव चाहे तो उसी कनेक्शन की सहमति लें और पुरानी स्थिति लिखें। केवल डाउनलोड चलाने के लिए सीमा न हटाएँ। छोटा अनुमत वीडियो परीक्षण भी भुगतान वाला डेटा खर्च कर सकता है; आगे बढ़ने से पहले असली सीमा और उपकरण का उपयोग देखें। 5G Live IPTV का एक साथ एक कनेक्शन रखें। सीमित नेटवर्क सेवा पैकेज नहीं बदलता और विराम पूरे प्रदाता की खराबी साबित नहीं करता।"
+          ],
+          "items": [],
+          "links": []
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "label": "Google Support",
+      "url": "https://support.google.com/android/answer/9654714?hl=en"
+    }
+  ]
+}
